@@ -1,0 +1,69 @@
+# Last release of the old package "foundryvtt-aumyr-it" (see legacy/README.md).
+# Triggered by a tag like legacy-v1.1.0. The GitHub release is NOT marked as latest, so
+# releases/latest keeps pointing to the "aumyr" module.
+name: Release legacy package
+
+on:
+  push:
+    tags: ["legacy-v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Tag must match module.json
+        run: |
+          VERSION=$(jq -r .version module.json)
+          if [ "legacy-v$VERSION" != "$TAG" ]; then echo "::error::Tag $TAG does not match module.json version $VERSION"; exit 1; fi
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+
+      - run: npm ci
+
+      - name: Build
+        run: npm run build:legacy
+
+      - name: Package
+        run: |
+          cd dist-legacy
+          zip -qr ../foundryvtt-aumyr-it.zip .
+          cd ..
+          ls -lh foundryvtt-aumyr-it.zip
+
+      - name: GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" module.json foundryvtt-aumyr-it.zip --latest=false \
+            --title "Aumyr (IT) $VERSION – replaced by Aumyr" \
+            --notes "Last release of foundryvtt-aumyr-it: same contents as 1.0, plus a notice for the GM. Install the new **Aumyr** module (id \`aumyr\`)."
+
+      - name: Publish on foundryvtt.com
+        env:
+          FOUNDRY_RELEASE_TOKEN: ${{ secrets.FOUNDRY_LEGACY_RELEASE_TOKEN }}
+        run: |
+          if [ -z "$FOUNDRY_RELEASE_TOKEN" ]; then echo "::warning::FOUNDRY_LEGACY_RELEASE_TOKEN not set, skipping foundryvtt.com"; exit 0; fi
+          REPO="https://github.com/${{ github.repository }}"
+          BODY=$(jq -n \
+            --arg id "$(jq -r .id module.json)" \
+            --arg version "$VERSION" \
+            --arg manifest "$REPO/releases/download/$TAG/module.json" \
+            --arg notes "$REPO/releases/tag/$TAG" \
+            --arg minimum "$(jq -r .compatibility.minimum module.json)" \
+            --arg verified "$(jq -r .compatibility.verified module.json)" \
+            '{id: $id, release: {version: $version, manifest: $manifest, notes: $notes, compatibility: {minimum: $minimum, verified: $verified, maximum: ""}}}')
+          RESPONSE=$(curl -sS -w "\n%{http_code}" -X POST "https://foundryvtt.com/_api/packages/release_version/" \
+            -H "Content-Type: application/json" -H "Authorization: $FOUNDRY_RELEASE_TOKEN" -d "$BODY")
+          echo "$RESPONSE"
+          [ "$(echo "$RESPONSE" | tail -n1)" = "200" ]

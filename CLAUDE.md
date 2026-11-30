@@ -1,0 +1,68 @@
+# Aumyr – modulo Foundry VTT
+
+Modulo `aumyr` per Foundry VTT 14+: l'ambientazione [aumyr.world](https://www.aumyr.world) in IT/EN/FR,
+indipendente dal sistema di gioco (oggetti e PNG solo per dnd5e).
+
+I contenuti **non si scrivono in Foundry**: i diari si generano dal Markdown del sito
+`../aumyr-rpg-setting/docs` (repo `bertolinimarco/aumyr-rpg-setting`, VuePress, IT in radice, `en/`, `fr/`).
+
+## Comandi
+
+- Node 24 (`.nvmrc`). `npm ci` per installare.
+- `npm run check`: genera tutto senza LevelDB, segnala lingue non allineate, link rotti, ID nuovi non committati; esce con 1 se ci sono avvisi. Report in `build/report.json`.
+- `npm run build`: genera `packs/` (LevelDB), `assets/site/` (immagini webp dal sito), `dist/` (modulo installabile) e aggiorna `content/ids.json`. **Va lanciato con il mondo Foundry chiuso**: Foundry tiene aperti i LevelDB.
+- `npm run pull [-- <compendio>]`: riporta in `src/` le modifiche fatte in Foundry a `aumyr-maps-it`, `aumyr-items`, `aumyr-npcs`.
+- `npm run compare`: confronta il lore generato con i compendi v1 (`src/legacy`).
+- `npm run build:legacy`: ultima release del vecchio pacchetto `foundryvtt-aumyr-it` (vedi `legacy/README.md`).
+- Sviluppo: `~/Documents/FoundryVTT/Data/modules/aumyr` è un symlink a `dist/`. Modifiche a `scripts/`, `styles/`, `templates/` si vedono ricaricando la pagina; a manifest o compendi serve chiudere e rilanciare il mondo.
+
+## Struttura
+
+- `src/module.json`: manifest sorgente. Il build aggiunge i compendi per lingua, versione (da `package.json`) e URL di release in `dist/module.json`.
+- **`module.json` nella radice è il manifest del vecchio pacchetto `foundryvtt-aumyr-it`**: le vecchie installazioni cercano aggiornamenti lì. Non trasformarlo nel manifest di `aumyr`.
+- `content/structure.yml`: quali file del sito diventano diari e come si dividono in pagine/categorie.
+- `content/ids.json`: ID stabili dei documenti (chiave strutturale → ID). **Si committa sempre**: un ID che cambia rompe note, link e documenti già importati dagli utenti.
+- `content/legacy.yml`: rinomine e reindirizzamenti rispetto alla v1.
+- `content/scenes.yml`: nomi e immagini di sfondo delle scene per lingua.
+- `src/scenes`, `src/dnd5e/{items,npcs}`: dati esportati da Foundry (si modificano in Foundry + `npm run pull`).
+- `tools/build/`: generatore (`parse` → `render` → `ids` → `scenes` → `dist`).
+- `scripts/` (pannello, import, foglio diario), `styles/aumyr.css`, `templates/`, `lang/`.
+
+## Flussi di lavoro
+
+### Testi dell'ambientazione (il caso normale)
+1. Modifica il Markdown nel repo del sito, in qualunque lingua; push (Netlify aggiorna il sito).
+2. `npm run check` nel modulo.
+3. Se ci sono luoghi o sezioni nuove: `npm run build` e **committa `content/ids.json`**.
+4. Release (sotto).
+
+Regole:
+- Un luogo = un `### Titolo` sotto una sezione `## Categoria`; deve stare nella stessa posizione in tutte le lingue. Una lingua senza traduzione usa l'italiano per quelle pagine (il check lo segnala).
+- `###` senza testo proprio prima dei `####` (es. "Distretti") viene fuso nella pagina precedente.
+- Dopo `#` serve uno spazio normale (non uno spazio non separabile: non sarebbe un titolo).
+- Un nuovo file del sito si aggiunge in `content/structure.yml`.
+- Rinominare un luogo cambia il suo ID: se note o link lo usano, aggiungi una riga a `content/legacy.yml`.
+- Ancore nei link: `{#ancora}` esplicite sono supportate se servono.
+
+### Mappe, note, oggetti, PNG
+1. In Foundry sblocca il compendio (`aumyr-maps-it`, `aumyr-items`, `aumyr-npcs`) e modifica.
+2. Chiudi il mondo, `npm run pull`, controlla `git diff`, committa.
+Le scene si modificano solo nella versione IT: EN/FR si rigenerano da quella con `content/scenes.yml`.
+La mappa del mondo IT è in `assets/maps/world-map-it-full.webp` (le note sono posizionate su quella); le altre immagini arrivano dal sito.
+
+### Nuova lingua
+1. Aggiungi la lingua al sito (`docs/<lang>/`).
+2. Aggiungila in `LANGUAGES` (`tools/build/config.mjs` e `scripts/settings.js`), crea `lang/<lang>.json` (stringhe di pannello e compendi) e i nomi in `content/scenes.yml`.
+3. `npm run check`, poi release. I compendi nel manifest si generano da soli.
+
+### Release
+1. `npm version patch|minor|major` (commit `chore: release vX.Y.Z` + tag), poi `git push --follow-tags`.
+2. La GitHub Action `release.yml` scarica il sito (ultimo commit di `master`), ripete il check, builda, crea la release GitHub (`module.json` + `aumyr.zip`, con nelle note il commit del sito usato) e pubblica su foundryvtt.com con il secret `FOUNDRY_RELEASE_TOKEN`.
+3. Gli utenti aggiornano da Foundry; chi ha importato i contenuti li aggiorna con **Importa** nel pannello Aumyr (sostituisce i documenti mantenendo ID e permessi).
+
+## Convenzioni
+
+- Commit: conventional commit in inglese, una riga, minuscolo; direttamente su `main` (niente branch).
+- Codice e commenti in inglese; testi utente tradotti in `lang/*.json`.
+- Asul solo per i titoli dentro le pagine dei diari, mai per l'interfaccia di Foundry.
+- Verificare in Foundry (porta 30000, utente GM "Claude" senza password nei mondi di test) e lasciare i mondi come li si è trovati.

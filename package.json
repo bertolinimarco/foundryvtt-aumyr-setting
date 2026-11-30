@@ -7,10 +7,11 @@
     "node": ">=24"
   },
   "scripts": {
-    "snapshot": "node tools/snapshot.mjs",
     "build": "node tools/build/index.mjs",
     "compare": "node tools/compare.mjs",
-    "check": "node tools/build/index.mjs --no-pack --check"
+    "check": "node tools/build/index.mjs --no-pack --check",
+    "pull": "node tools/pull.mjs",
+    "build:legacy": "node tools/build-legacy.mjs"
   },
   "devDependencies": {
     "@foundryvtt/foundryvtt-cli": "^3.0.0",

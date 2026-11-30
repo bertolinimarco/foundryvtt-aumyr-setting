@@ -91,6 +91,27 @@
   Poi ho ripristinato il mondo com'era: contenuti eliminati e modulo disattivato.
 - Nota: attivando il modulo, Foundry crea nel mondo la cartella compendi "Aumyr" (da `packFolders`). È il comportamento previsto.
 
+**Fase 7 fatta** (codice pronto e verificato in locale; la prima release si fa con i passi elencati sotto)
+- `src/module.json` è il manifest sorgente. Il build genera `dist/`, il modulo installabile: `module.json` con versione da `package.json`, compendi per lingua generati, URL `releases/latest` e zip della versione, più i link a scripts, styles, templates, lang, assets e packs. In Foundry `Data/modules/aumyr` punta a `dist/`.
+- Il `module.json` nella radice è il manifest legacy di `foundryvtt-aumyr-it` 1.1.0: le vecchie installazioni cercano aggiornamenti lì.
+  - La 1.1.0 contiene i contenuti v1 (`src/legacy`, `legacy/assets`) più un avviso al GM, `legacy/notice.js`.
+  - Verificato in Foundry: l'avviso compare e i compendi v1 si caricano.
+- `npm run check` esce con errore se ci sono ID nuovi non committati.
+- `npm run pull`: provato su oggetti e PNG (nessuna differenza) e sulle scene. Ora `src/scenes` ha le note già in formato v2, con le stesse 178 note generate.
+- GitHub Actions:
+  - `check.yml` a ogni push;
+  - `release.yml` sul tag `v*`: check, build, controllo `ids.json`, zip, release con note (traduzioni e commit del sito), pubblicazione su foundryvtt.com;
+  - `release-legacy.yml` sul tag `legacy-v*`: release non marcata come latest.
+- `.npmrc`: `npm version` crea commit `chore: release vX.Y.Z`.
+- `CLAUDE.md` con i flussi di lavoro e README aggiornato.
+
+**Passi per la prima release**
+1. Secret GitHub `FOUNDRY_RELEASE_TOKEN` e `FOUNDRY_LEGACY_RELEASE_TOKEN`.
+2. Push del repo del sito: la Action legge il sito da GitHub, e senza le correzioni locali il check fallirebbe.
+3. Push del modulo, `main`.
+4. Tag `legacy-v1.1.0`: il `module.json` nella radice punta già al suo zip.
+5. Tag `v2.0.0`. La versione è già 2.0.0, quindi niente `npm version` per la prima release.
+
 ## 1. Situazione attuale
 
 **Il modulo**

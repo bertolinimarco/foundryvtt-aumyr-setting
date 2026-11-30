@@ -6,7 +6,7 @@
   "AUMYR.Packs.Spells": "Spells",
   "AUMYR.Packs.Bestiary": "Bestiary",
   "AUMYR.Packs.NPCs": "NPCs",
-  "AUMYR.Packs.Maps": "Maps",
+  "AUMYR.Packs.Maps": "Aumyr – Maps",
   "AUMYR.Folders.World": "World",
   "AUMYR.Folders.Topics": "Setting",
   "AUMYR.Sheet.Label": "Aumyr Journal",
@@ -37,5 +37,6 @@
   "AUMYR.Panel.Switch.Title": "Change content language",
   "AUMYR.Panel.Switch.Confirm": "Replace the Aumyr journals and maps of this world with the {language} version? Changes made to those documents will be lost; ownership and ids stay the same.",
   "AUMYR.Panel.Switch.Done": "Aumyr: {count} documents converted to {language}.",
-  "AUMYR.Category.Overview": "Overview"
+  "AUMYR.Category.Overview": "Overview",
+  "AUMYR.Packs.Lore": "Aumyr – Setting"
 }

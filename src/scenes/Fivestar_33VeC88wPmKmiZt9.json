@@ -4,7 +4,7 @@
   "navigation": false,
   "navOrder": 0,
   "navName": "",
-  "thumb": "worlds/aumyr-it/assets/scenes/L5kYkhsyDe2KW54Z-thumb.webp",
+  "thumb": "modules/aumyr/assets/site/thumbs/33VeC88wPmKmiZt9-it.webp",
   "width": 980,
   "height": 980,
   "padding": 0.25,
@@ -82,7 +82,11 @@
     "default": 0,
     "ljiIY9Ecdw03yIbP": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -103,7 +107,7 @@
       "name": "Fivestar",
       "background": {
         "color": "#999999",
-        "src": "modules/aumyr/assets/maps/fivestar_ld.webp",
+        "src": "modules/aumyr/assets/site/maps/map-fivestar.webp",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
@@ -156,6 +160,6 @@
     "duration": 1500,
     "activeOnly": false
   },
-  "_key": "!scenes!33VeC88wPmKmiZt9",
-  "templates": []
+  "templates": [],
+  "_key": "!scenes!33VeC88wPmKmiZt9"
 }

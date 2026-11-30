@@ -3,8 +3,8 @@
   "name": "Multiverso",
   "navigation": false,
   "navOrder": 0,
-  "navName": "Multiverso",
-  "thumb": "worlds/aumyr-it/assets/scenes/eOIBNz9GujGkFO74-thumb.webp",
+  "navName": "",
+  "thumb": "modules/aumyr/assets/site/thumbs/QRmpL8Jc307jP8mF-it.webp",
   "width": 980,
   "height": 1450,
   "padding": 0.25,
@@ -82,7 +82,11 @@
     "default": 0,
     "ljiIY9Ecdw03yIbP": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -103,7 +107,7 @@
       "name": "Multiverso",
       "background": {
         "color": "#999999",
-        "src": "modules/aumyr/assets/maps/multiverse.webp",
+        "src": "modules/aumyr/assets/site/maps/multiverse.webp",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
@@ -156,6 +160,6 @@
     "duration": 1500,
     "activeOnly": false
   },
-  "_key": "!scenes!QRmpL8Jc307jP8mF",
-  "templates": []
+  "templates": [],
+  "_key": "!scenes!QRmpL8Jc307jP8mF"
 }

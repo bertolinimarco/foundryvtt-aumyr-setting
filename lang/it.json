@@ -6,7 +6,7 @@
   "AUMYR.Packs.Spells": "Incantesimi",
   "AUMYR.Packs.Bestiary": "Bestiario",
   "AUMYR.Packs.NPCs": "Personaggi",
-  "AUMYR.Packs.Maps": "Mappe",
+  "AUMYR.Packs.Maps": "Aumyr – Mappe",
   "AUMYR.Folders.World": "Mondo",
   "AUMYR.Folders.Topics": "Ambientazione",
   "AUMYR.Sheet.Label": "Diario Aumyr",
@@ -37,5 +37,6 @@
   "AUMYR.Panel.Switch.Title": "Cambia lingua dei contenuti",
   "AUMYR.Panel.Switch.Confirm": "Sostituire diari e mappe Aumyr del mondo con la versione in {language}? Le modifiche fatte a quei documenti andranno perse; permessi e ID restano invariati.",
   "AUMYR.Panel.Switch.Done": "Aumyr: {count} documenti convertiti in {language}.",
-  "AUMYR.Category.Overview": "Panoramica"
+  "AUMYR.Category.Overview": "Panoramica",
+  "AUMYR.Packs.Lore": "Aumyr – Ambientazione"
 }

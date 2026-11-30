@@ -1,10 +1,10 @@
 {
-  "id": "aumyr",
-  "title": "Aumyr",
-  "description": "Aumyr è un'ambientazione fantasy per giochi di ruolo pronta per le tue avventure: regioni, città, divinità, società e mappe, in italiano, inglese e francese. Scopri di più su https://www.aumyr.world",
-  "version": "2.0.0",
+  "id": "foundryvtt-aumyr-it",
+  "title": "Aumyr (IT) – sostituito da Aumyr",
+  "description": "<p><strong>Questo modulo è stato sostituito da <em>Aumyr</em></strong> (id <code>aumyr</code>): italiano, inglese e francese, Foundry 14, qualsiasi sistema di gioco. Installalo da <em>Moduli aggiuntivi → Installa modulo</em> cercando \"Aumyr\". Questa versione non riceverà altri aggiornamenti.</p><p><strong>This module has been replaced by <em>Aumyr</em></strong> (id <code>aumyr</code>), now in Italian, English and French. Install it from <em>Add-on Modules → Install Module</em>.</p>",
+  "version": "1.1.0",
   "compatibility": {
-    "minimum": "14",
+    "minimum": "13",
     "verified": "14.371"
   },
   "media": [
@@ -24,93 +24,13 @@
   ],
   "packs": [
     {
-      "name": "aumyr-lore-it",
-      "label": "Aumyr – Ambientazione (IT)",
-      "path": "packs/aumyr-lore-it",
+      "name": "aumyr-world",
+      "label": "Aumyr",
+      "path": "packs/aumyr-world",
       "type": "JournalEntry",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
-      },
-      "flags": {
-        "aumyr": {
-          "lang": "it"
-        }
-      }
-    },
-    {
-      "name": "aumyr-lore-en",
-      "label": "Aumyr – Setting (EN)",
-      "path": "packs/aumyr-lore-en",
-      "type": "JournalEntry",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "flags": {
-        "aumyr": {
-          "lang": "en"
-        }
-      }
-    },
-    {
-      "name": "aumyr-lore-fr",
-      "label": "Aumyr – Univers (FR)",
-      "path": "packs/aumyr-lore-fr",
-      "type": "JournalEntry",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "flags": {
-        "aumyr": {
-          "lang": "fr"
-        }
-      }
-    },
-    {
-      "name": "aumyr-maps-it",
-      "label": "Aumyr – Mappe (IT)",
-      "path": "packs/aumyr-maps-it",
-      "type": "Scene",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "flags": {
-        "aumyr": {
-          "lang": "it"
-        }
-      }
-    },
-    {
-      "name": "aumyr-maps-en",
-      "label": "Aumyr – Maps (EN)",
-      "path": "packs/aumyr-maps-en",
-      "type": "Scene",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "flags": {
-        "aumyr": {
-          "lang": "en"
-        }
-      }
-    },
-    {
-      "name": "aumyr-maps-fr",
-      "label": "Aumyr – Cartes (FR)",
-      "path": "packs/aumyr-maps-fr",
-      "type": "Scene",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "flags": {
-        "aumyr": {
-          "lang": "fr"
-        }
       }
     },
     {
@@ -134,52 +54,36 @@
         "ASSISTANT": "OWNER"
       },
       "system": "dnd5e"
+    },
+    {
+      "name": "aumyr-maps",
+      "label": "Mappe",
+      "path": "packs/aumyr-maps",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "url": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting",
   "manifest": "https://raw.githubusercontent.com/bertolinimarco/foundryvtt-aumyr-setting/main/module.json",
-  "download": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting/archive/master.zip",
-  "languages": [
-    {
-      "lang": "it",
-      "name": "Italiano",
-      "path": "lang/it.json"
-    },
-    {
-      "lang": "en",
-      "name": "English",
-      "path": "lang/en.json"
-    },
-    {
-      "lang": "fr",
-      "name": "Français",
-      "path": "lang/fr.json"
-    }
-  ],
+  "download": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting/releases/download/legacy-v1.1.0/foundryvtt-aumyr-it.zip",
+  "languages": [],
   "esmodules": [
-    "scripts/main.js"
+    "scripts/notice.js"
   ],
   "relationships": {
-    "systems": [],
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "3",
+          "verified": "6.1.2"
+        }
+      }
+    ],
     "requires": []
-  },
-  "packFolders": [
-    {
-      "name": "Aumyr",
-      "sorting": "m",
-      "packs": [
-        "aumyr-lore-it",
-        "aumyr-lore-en",
-        "aumyr-lore-fr",
-        "aumyr-maps-it",
-        "aumyr-maps-en",
-        "aumyr-maps-fr",
-        "aumyr-items",
-        "aumyr-npcs"
-      ]
-    }
-  ],
-  "styles": [
-    "styles/aumyr.css"
-  ]
+  }
 }

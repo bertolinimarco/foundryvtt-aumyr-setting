@@ -3,8 +3,8 @@
   "name": "Atanis",
   "navigation": false,
   "navOrder": 0,
-  "navName": "Atanis",
-  "thumb": "worlds/aumyr-it/assets/scenes/aqdk3M5Up1PJz8qk-thumb.webp",
+  "navName": "",
+  "thumb": "modules/aumyr/assets/site/thumbs/GVNxo6nN8GlssPaA-it.webp",
   "width": 980,
   "height": 980,
   "padding": 0.25,
@@ -82,7 +82,11 @@
     "default": 0,
     "ljiIY9Ecdw03yIbP": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -103,7 +107,7 @@
       "name": "Atanis",
       "background": {
         "color": "#999999",
-        "src": "modules/aumyr/assets/maps/atanis_ld.webp",
+        "src": "modules/aumyr/assets/site/maps/map-atanis.webp",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
@@ -156,6 +160,6 @@
     "duration": 1500,
     "activeOnly": false
   },
-  "_key": "!scenes!GVNxo6nN8GlssPaA",
-  "templates": []
+  "templates": [],
+  "_key": "!scenes!GVNxo6nN8GlssPaA"
 }

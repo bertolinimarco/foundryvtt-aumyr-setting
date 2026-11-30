@@ -1,0 +1,56 @@
+{
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "name": "Teschio di Ossidiana",
+  "type": "loot",
+  "_id": "3ppYH4WQf4OoIFSV",
+  "img": "icons/commodities/bones/skull-hollow-brown.webp",
+  "system": {
+    "description": {
+      "value": "<p>Teschio di ossidiana parlante, rappresenta un cranio umano leggermente allungato. Nella parte laterale del teschio sono visibili alcune iscrizioni incise con precisione nella pietra. Può essere interpellato con alcune domande su eventi futuri che riguardano chi lo usa. Le risposte sono criptiche e si possono facilmente fraintendere, ma dice sempre la verità. Può essere fatta una domanda al giorno da qualsiasi creatura in qualsiasi linguaggio, il teschio risponderà sempre, possiede una volontà neutrale e non può essere distrutto (almeno non in modo convenzionale).</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr"
+    },
+    "identified": true,
+    "unidentified": {
+      "description": "<p>Teschio di ossidiana: rappresenta un cranio umano leggermente allungato. Nella parte laterale del teschio sono visibili alcune iscrizioni incise con precisione nella pietra.</p>"
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "properties": [
+      "mgc"
+    ],
+    "type": {
+      "value": "treasure",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556743659,
+    "modifiedTime": 1719556743659,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!items!3ppYH4WQf4OoIFSV"
+}

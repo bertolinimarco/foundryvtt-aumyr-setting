@@ -1,0 +1,33 @@
+# Builds the compendiums from the website and fails on misaligned translations, broken links
+# or ids missing from content/ids.json.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout website sources
+        uses: actions/checkout@v4
+        with:
+          repository: bertolinimarco/aumyr-rpg-setting
+          path: site
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check contents
+        run: npm run check
+        env:
+          AUMYR_SITE: ${{ github.workspace }}/site/docs

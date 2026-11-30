@@ -17,6 +17,7 @@ import { createRenderer, headingSlug, slugify } from "./render.mjs";
 import { createIdRegistry } from "./ids.mjs";
 import { convertImages } from "./assets.mjs";
 import { loadSceneSources, buildScenes } from "./scenes.mjs";
+import { writeDist } from "./dist.mjs";
 
 const { values: args } = parseArgs({ options: { lang: { type: "string" }, "no-pack": { type: "boolean" }, check: { type: "boolean" } } });
 const languages = C.LANGUAGES.filter(l => !args.lang || l.lang === args.lang);
@@ -222,7 +223,9 @@ for ( const lang of languages ) {
   // Scenes of this language
   const scenePack = C.packName(sceneConfig.pack, lang.lang);
   const scenes = buildScenes({ sources: sceneSources, config: sceneConfig, lang: lang.lang,
-    target: id => targets.get(id) ?? null, images, warn: msg => warn(lang.lang, msg) });
+    // Notes already pointing to a current page (scenes pulled from Foundry) are kept, v1 notes are redirected
+    target: note => (note.pageId && pageTargets.get(note.pageId)) || targets.get(note.entryId) || null,
+    images, warn: msg => warn(lang.lang, msg) });
   await writePack(scenePack, scenes);
   const notes = scenes.reduce((n, d) => n + (d.notes?.length ?? 0), 0);
   console.log(`${scenePack}: ${scenes.filter(d => d._key.startsWith("!scenes!")).length} scenes, ${notes} notes`);
@@ -241,7 +244,13 @@ if ( !args["no-pack"] ) {
 // 4. Images, ids, report ---------------------------------------------------------------------
 const converted = await convertImages(images, warnings);
 console.log(`assets: ${new Set(images.map(i => i.output)).size} images (${converted} converted)`);
-await ids.save();
+await writeDist();
+console.log(`dist: module.json v${C.PACKAGE.version}`);
+// In check mode ids are not written: new ones mean content/ids.json must be updated and committed
+if ( args.check ) {
+  if ( ids.added.length ) warnings.push(`[ids] ${ids.added.length} new ids (${ids.added.slice(0, 5).join(", ")}${ids.added.length > 5 ? ", …" : ""}): run "npm run build" and commit content/ids.json`);
+}
+else await ids.save();
 await fs.writeFile(path.join(C.ROOT, "build/report.json"), `${JSON.stringify({ report, warnings }, null, 2)}\n`);
 if ( args.check ) {
   for ( const [lang, r] of Object.entries(report) ) {

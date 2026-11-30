@@ -1,0 +1,44 @@
+/**
+ * dist/ is the installable module: Foundry's Data/modules/aumyr points here during development and
+ * the release zip is made from it. It holds the generated module.json and links to the module folders.
+ */
+import fs from "node:fs/promises";
+import path from "node:path";
+import * as C from "./config.mjs";
+
+const LINKED = ["scripts", "styles", "templates", "lang", "assets", "packs"];
+const LANG_CODE = lang => lang.toUpperCase();
+
+/** module.json for a version: language compendiums generated from LANGUAGES, release URLs */
+export async function buildManifest(version = C.PACKAGE.version) {
+  const manifest = structuredClone(C.MODULE);
+  const own = { PLAYER: "OBSERVER", ASSISTANT: "OWNER" };
+  const languagePacks = [];
+  for ( const kind of ["lore", "maps"] ) {
+    for ( const { lang } of C.LANGUAGES ) {
+      const i18n = JSON.parse(await fs.readFile(path.join(C.ROOT, "lang", `${lang}.json`), "utf8"));
+      const key = kind === "lore" ? "AUMYR.Packs.Lore" : "AUMYR.Packs.Maps";
+      languagePacks.push({
+        name: C.packName(kind, lang),
+        label: `${i18n[key] ?? `Aumyr ${kind}`} (${LANG_CODE(lang)})`,
+        path: `packs/${C.packName(kind, lang)}`,
+        type: kind === "lore" ? "JournalEntry" : "Scene",
+        ownership: own,
+        flags: { aumyr: { lang } }
+      });
+    }
+  }
+  manifest.packs = [...languagePacks, ...manifest.packs];
+  manifest.packFolders = [{ name: "Aumyr", sorting: "m", packs: manifest.packs.map(p => p.name) }];
+  manifest.version = version;
+  manifest.manifest = `${C.REPO_URL}/releases/latest/download/module.json`;
+  manifest.download = `${C.REPO_URL}/releases/download/v${version}/${C.MODULE_ID}.zip`;
+  return manifest;
+}
+
+export async function writeDist() {
+  await fs.rm(C.OUT_DIST, { recursive: true, force: true });
+  await fs.mkdir(C.OUT_DIST, { recursive: true });
+  await fs.writeFile(path.join(C.OUT_DIST, "module.json"), `${JSON.stringify(await buildManifest(), null, 2)}\n`);
+  for ( const dir of LINKED ) await fs.symlink(path.join("..", dir), path.join(C.OUT_DIST, dir));
+}

@@ -14,7 +14,7 @@ export async function loadSceneSources() {
  * @param {object[]} o.sources              documents from src/scenes
  * @param {object} o.config                 content/scenes.yml
  * @param {string} o.lang
- * @param {(id:string)=>({entryId:string, pageId:string|null}|null)} o.target  v1 note target → lore document
+ * @param {(note:object)=>({entryId:string, pageId:string|null}|null)} o.target  note → lore document it points to
  * @param {object[]} o.images               ImageJob list to append to
  * @param {(msg:string)=>void} o.warn
  */
@@ -47,9 +47,9 @@ export function buildScenes({ sources, config, lang, target, images, warn }) {
 
     // Notes → page of the lore pack in the same language (ids are shared by all languages)
     doc.notes = (doc.notes ?? []).flatMap(note => {
-      const t = note.entryId ? target(note.entryId) : null;
+      const t = note.entryId ? target(note) : null;
       if ( note.entryId && !t ) {
-        warn(`scene "${doc.name}": note ${note._id} points to unknown v1 entry ${note.entryId}, dropped`);
+        warn(`scene "${doc.name}": note ${note._id} points to unknown entry ${note.entryId}, dropped`);
         return [];
       }
       if ( t ) Object.assign(note, { entryId: t.entryId, pageId: t.pageId });

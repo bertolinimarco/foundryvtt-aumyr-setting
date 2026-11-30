@@ -6,7 +6,7 @@
   "AUMYR.Packs.Spells": "Sorts",
   "AUMYR.Packs.Bestiary": "Bestiaire",
   "AUMYR.Packs.NPCs": "PNJ",
-  "AUMYR.Packs.Maps": "Cartes",
+  "AUMYR.Packs.Maps": "Aumyr – Cartes",
   "AUMYR.Folders.World": "Monde",
   "AUMYR.Folders.Topics": "Univers",
   "AUMYR.Sheet.Label": "Journal Aumyr",
@@ -37,5 +37,6 @@
   "AUMYR.Panel.Switch.Title": "Changer la langue des contenus",
   "AUMYR.Panel.Switch.Confirm": "Remplacer les journaux et cartes Aumyr de ce monde par la version en {language} ? Les modifications apportées à ces documents seront perdues ; permissions et identifiants restent inchangés.",
   "AUMYR.Panel.Switch.Done": "Aumyr : {count} documents convertis en {language}.",
-  "AUMYR.Category.Overview": "Aperçu"
+  "AUMYR.Category.Overview": "Aperçu",
+  "AUMYR.Packs.Lore": "Aumyr – Univers"
 }

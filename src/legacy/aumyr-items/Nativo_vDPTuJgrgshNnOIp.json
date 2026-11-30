@@ -1,0 +1,22 @@
+{
+  "name": "Nativo",
+  "sorting": "a",
+  "folder": "bJGuMGW6bHY5vG6c",
+  "type": "Item",
+  "_id": "vDPTuJgrgshNnOIp",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556744977,
+    "modifiedTime": 1719556744977,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!folders!vDPTuJgrgshNnOIp"
+}

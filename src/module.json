@@ -1,0 +1,79 @@
+{
+  "id": "aumyr",
+  "title": "Aumyr",
+  "description": "Aumyr è un'ambientazione fantasy per giochi di ruolo pronta per le tue avventure: regioni, città, divinità, società e mappe, in italiano, inglese e francese. Scopri di più su https://www.aumyr.world",
+  "version": "(from package.json)",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/bertolinimarco/foundryvtt-aumyr-setting/main/cover.webp",
+      "thumbnail": "https://raw.githubusercontent.com/bertolinimarco/foundryvtt-aumyr-setting/main/cover.webp"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Marco Bertolini",
+      "email": "info@marcobertolini.net",
+      "url": "https://www.aumyr.world",
+      "discord": "devberto"
+    }
+  ],
+  "packs": [
+    {
+      "name": "aumyr-items",
+      "label": "Aumyr – Oggetti D&D 5e (IT)",
+      "path": "packs/aumyr-items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e"
+    },
+    {
+      "name": "aumyr-npcs",
+      "label": "Aumyr – Personaggi D&D 5e (IT)",
+      "path": "packs/aumyr-npcs",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e"
+    }
+  ],
+  "url": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting",
+  "manifest": "(set by the build)",
+  "download": "(set by the build)",
+  "languages": [
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "lang/it.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "relationships": {
+    "systems": [],
+    "requires": []
+  },
+  "styles": [
+    "styles/aumyr.css"
+  ]
+}

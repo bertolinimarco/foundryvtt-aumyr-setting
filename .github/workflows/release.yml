@@ -1,0 +1,95 @@
+# Release of the "aumyr" module. Triggered by a version tag:
+#   npm version minor && git push --follow-tags
+# Builds from the latest website sources, creates the GitHub release (module.json + aumyr.zip)
+# and publishes the version on foundryvtt.com when the FOUNDRY_RELEASE_TOKEN secret is set.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      AUMYR_SITE: ${{ github.workspace }}/site/docs
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout website sources
+        uses: actions/checkout@v4
+        with:
+          repository: bertolinimarco/aumyr-rpg-setting
+          path: site
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Tag must match package.json
+        run: |
+          VERSION=$(jq -r .version package.json)
+          if [ "v$VERSION" != "$TAG" ]; then echo "::error::Tag $TAG does not match package.json version $VERSION"; exit 1; fi
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+
+      - run: npm ci
+
+      - name: Check contents
+        run: npm run check
+
+      - name: Build
+        run: npm run build
+
+      - name: Ids must be committed
+        run: git diff --exit-code content/ids.json
+
+      - name: Package
+        run: |
+          cd dist
+          zip -qr ../aumyr.zip .
+          cd ..
+          ls -lh aumyr.zip
+
+      - name: Release notes
+        run: |
+          SITE_SHA=$(git -C site rev-parse HEAD)
+          {
+            echo "## Aumyr $VERSION"
+            echo
+            echo "Foundry VTT $(jq -r .compatibility.minimum dist/module.json)+ (verified $(jq -r .compatibility.verified dist/module.json))."
+            echo
+            echo "### Translations"
+            jq -r '.report | to_entries[] | "- \(.key | ascii_upcase): \(.value.translated)/\(.value.pages) pages"' build/report.json
+            echo
+            echo "Website content: [bertolinimarco/aumyr-rpg-setting@${SITE_SHA:0:7}](https://github.com/bertolinimarco/aumyr-rpg-setting/commit/$SITE_SHA)"
+          } > release-notes.md
+          cat release-notes.md
+
+      - name: GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$TAG" dist/module.json aumyr.zip --title "Aumyr $VERSION" --notes-file release-notes.md --latest
+
+      - name: Publish on foundryvtt.com
+        env:
+          FOUNDRY_RELEASE_TOKEN: ${{ secrets.FOUNDRY_RELEASE_TOKEN }}
+        run: |
+          if [ -z "$FOUNDRY_RELEASE_TOKEN" ]; then echo "::warning::FOUNDRY_RELEASE_TOKEN not set, skipping foundryvtt.com"; exit 0; fi
+          REPO="https://github.com/${{ github.repository }}"
+          BODY=$(jq -n \
+            --arg id "$(jq -r .id dist/module.json)" \
+            --arg version "$VERSION" \
+            --arg manifest "$REPO/releases/download/$TAG/module.json" \
+            --arg notes "$REPO/releases/tag/$TAG" \
+            --arg minimum "$(jq -r .compatibility.minimum dist/module.json)" \
+            --arg verified "$(jq -r .compatibility.verified dist/module.json)" \
+            '{id: $id, release: {version: $version, manifest: $manifest, notes: $notes, compatibility: {minimum: $minimum, verified: $verified, maximum: ""}}}')
+          RESPONSE=$(curl -sS -w "\n%{http_code}" -X POST "https://foundryvtt.com/_api/packages/release_version/" \
+            -H "Content-Type: application/json" -H "Authorization: $FOUNDRY_RELEASE_TOKEN" -d "$BODY")
+          echo "$RESPONSE"
+          [ "$(echo "$RESPONSE" | tail -n1)" = "200" ]

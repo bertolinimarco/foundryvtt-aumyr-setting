@@ -51,12 +51,12 @@ export async function createIdRegistry() {
   const legacy = await loadLegacy();
   const bridge = YAML.parse(await fs.readFile(path.join(ROOT, "content/legacy.yml"), "utf8").catch(() => "")) ?? {};
   const renames = bridge.renames ?? {};
-  let changed = false;
+  const added = [];
 
   const claim = (key, id) => {
     ids[key] = id;
     used.add(id);
-    changed = true;
+    added.push(key);
     return id;
   };
 
@@ -96,8 +96,10 @@ export async function createIdRegistry() {
     bridge,
     /** v1 entries, to report what the generator does not cover yet */
     legacy,
+    /** Keys that got a new id in this run (they must be committed with content/ids.json) */
+    added,
     async save() {
-      if ( !changed ) return;
+      if ( !added.length ) return;
       const sorted = Object.fromEntries(Object.entries(ids).sort(([a], [b]) => a.localeCompare(b)));
       await fs.writeFile(IDS_FILE, `${JSON.stringify(sorted, null, 2)}\n`);
     }

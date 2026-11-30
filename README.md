@@ -1,32 +1,46 @@
 <img src="https://raw.githubusercontent.com/bertolinimarco/foundryvtt-aumyr-setting/main/cover.webp">
 
-# Aumyr FoundryVTT Module (IT)
+# Aumyr – Foundry VTT
 
-Modulo ufficiale per l'Ambientazione Fantasy per giochi di ruolo, in lingua italiana.
+Modulo ufficiale dell'ambientazione fantasy [Aumyr](https://www.aumyr.world) per Foundry VTT 14+,
+in **italiano, inglese e francese**, utilizzabile con **qualsiasi sistema di gioco**.
 
-Scopri di più su https://www.aumyr.world
+Official module of the [Aumyr](https://www.aumyr.world) fantasy setting for Foundry VTT 14+,
+in **Italian, English and French**, for **any game system**.
 
-## Installazione
+## Contenuti / Contents
 
-Per installare il modulo, copia il seguente URL e incollalo nella casella di installazione dei moduli di FoundryVTT:
+- 17 regioni con capitali, città e luoghi; divinità, società e organizzazioni, cronologia e multiverso.
+- Mappe del mondo e delle città, con note collegate a ogni luogo.
+- Oggetti e personaggi per D&D 5e (solo nei mondi dnd5e).
+- **Pannello Aumyr**: scegli la lingua dei contenuti indipendentemente da quella di Foundry e importa tutto nel mondo in un clic.
+
+## Installazione / Installation
+
+In Foundry: *Add-on Modules → Install Module*, search for **Aumyr**. Or paste the manifest URL:
 
 ```text
-https://raw.githubusercontent.com/bertolinimarco/foundryvtt-aumyr-setting/main/module.json
+https://github.com/bertolinimarco/foundryvtt-aumyr-setting/releases/latest/download/module.json
 ```
 
-## Contribuire
+> Il vecchio pacchetto `foundryvtt-aumyr-it` è stato sostituito da `aumyr` (vedi [legacy/README.md](legacy/README.md)).
 
-Se vuoi contribuire, puoi farlo in due modi:
+## Sviluppo / Development
 
-- Aprire una issue con la tua proposta
-- Forkare il repository, fare le modifiche e aprire una pull request
-- Contattarmi su Discord (devberto)
+I diari sono generati dal Markdown del sito [aumyr-rpg-setting](https://github.com/bertolinimarco/aumyr-rpg-setting).
+Flussi di lavoro e comandi: [CLAUDE.md](CLAUDE.md).
 
-## Crediti
+```bash
+npm ci
+npm run check   # validate contents and translations
+npm run build   # build compendiums into dist/
+```
 
-bertolinimarco (Discord: devberto)
+## Crediti / Credits
 
-## Licenza
+Marco Bertolini (Discord: devberto). Font Asul by Mariela Monsalve (SIL Open Font License).
+
+## Licenza / License
 
 MIT License
 
@@ -49,15 +63,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-
-
-## Build (LevelDB Packs from JSON)
-
-1. Install Node.js 18+.
-2. Run:
-   ```bash
-   npm install
-   npm run build
-   ```
-This will pack JSON files under `data-json/<packName>/*.json` into LevelDB packs under `packs/<packName>/` using `foundryvtt-cli`.
