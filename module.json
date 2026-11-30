@@ -1,8 +1,8 @@
 {
   "id": "foundryvtt-aumyr-it",
-  "title": "Aumyr (IT) – sostituito da Aumyr",
-  "description": "<p><strong>Questo modulo è stato sostituito da <em>Aumyr</em></strong> (id <code>aumyr</code>): italiano, inglese e francese, Foundry 14, qualsiasi sistema di gioco. Installalo da <em>Moduli aggiuntivi → Installa modulo</em> cercando \"Aumyr\". Questa versione non riceverà altri aggiornamenti.</p><p><strong>This module has been replaced by <em>Aumyr</em></strong> (id <code>aumyr</code>), now in Italian, English and French. Install it from <em>Add-on Modules → Install Module</em>.</p>",
-  "version": "1.1.0",
+  "title": "Aumyr (IT) – vecchio pacchetto",
+  "description": "<p><strong>Aumyr ora si chiama semplicemente <em>Aumyr</em>.</strong> Questo è il vecchio pacchetto (<code>foundryvtt-aumyr-it</code>): l'ambientazione continua nel pacchetto <strong>Aumyr</strong> (id <code>aumyr</code>), ora in italiano, inglese e francese, per Foundry 14 e qualsiasi sistema di gioco. Installalo da <em>Moduli aggiuntivi → Installa modulo</em> cercando \"Aumyr\". Questo pacchetto non riceverà altri aggiornamenti.</p><p><strong>Aumyr is now simply called <em>Aumyr</em>.</strong> This is the old package (<code>foundryvtt-aumyr-it</code>): the setting continues in the <strong>Aumyr</strong> package (id <code>aumyr</code>), now in Italian, English and French. Install it from <em>Add-on Modules → Install Module</em>.</p>",
+  "version": "1.1.1",
   "compatibility": {
     "minimum": "13",
     "verified": "14.371"
@@ -68,7 +68,7 @@
   ],
   "url": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting",
   "manifest": "https://raw.githubusercontent.com/bertolinimarco/foundryvtt-aumyr-setting/main/module.json",
-  "download": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting/releases/download/legacy-v1.1.0/foundryvtt-aumyr-it.zip",
+  "download": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting/releases/download/legacy-v1.1.1/foundryvtt-aumyr-it.zip",
   "languages": [],
   "esmodules": [
     "scripts/notice.js"
