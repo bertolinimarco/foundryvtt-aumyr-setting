@@ -50,7 +50,11 @@ Regole:
 1. In Foundry sblocca il compendio IT (`aumyr-maps-it`, `aumyr-items-it`, `aumyr-npcs-it`) e modifica statistiche, attività, immagini, posizioni delle note.
 2. Chiudi il mondo, `npm run pull`, controlla `git diff`, committa.
 Si modifica solo la versione IT: EN/FR si rigenerano da quella. Nomi e descrizioni di oggetti e PNG invece si cambiano **nel sito** (almanacco), non in Foundry: il build li sovrascrive.
-Un oggetto nuovo: crealo in `aumyr-items-it` con lo stesso nome del suo titolo nell'almanacco IT (o aggiungilo a `describedBy` in `content/system.yml`).
+Oggetti e personaggi nuovi:
+1. Prima la voce nel sito (almanacco: `items.md`, `characters.md`, `creatures.md`, `backgrounds.md`).
+2. Poi la scheda in `aumyr-items-it` / `aumyr-npcs-it` con **lo stesso nome del titolo IT** (o una riga in `describedBy` di `content/system.yml`), `npm run pull`, commit.
+3. La scheda nasce **solo descrittiva**: tipo, immagine, fonte "Aumyr", nessuna Activity, nessun effetto, nessun potere di sistema. Le meccaniche 5e si aggiungono in un secondo momento, a parte (solo contenuti SRD, vedi `docs/proposta-meccaniche-5e.md`).
+Il sito decide solo nome e descrizione: le meccaniche definite in Foundry non vengono mai toccate dal build.
 La mappa del mondo IT è in `assets/maps/world-map-it-full.webp` (le note sono posizionate su quella); le altre immagini arrivano dal sito.
 
 ### Nuova lingua
