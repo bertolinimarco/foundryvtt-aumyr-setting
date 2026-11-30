@@ -108,7 +108,7 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
         const target = lookup(where.file, used.anchor ?? used.text);
         html = target ? `<p>@UUID[${target.uuid}${target.anchor ? `#${target.anchor}` : ""}]{${used.text}}</p>` : "";
       }
-      else html = renderer(where.file).render(pageMarkdown(node ? loc : ref, page));
+      else html = renderer(where.file).render(pageMarkdown(node ? loc : ref, page), { selfName: used.text });
       doc.name = where.names?.[lang.lang] ?? used.text;
       foundry_set(doc, pack.field, html);
       doc.flags = { ...doc.flags, [C.MODULE_ID]: { lang: lang.lang, source: where.file } };
@@ -128,7 +128,8 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
         folder = stubId(`stub:${stub.kind}:${stub.source}@${slug(h2.text)}`);
         const localH2 = localNode(ref, loc, [i]);
         result.docs.push({ _id: folder, name: (localH2 ?? h2).text, type: stub.kind === "items" ? "Item" : "Actor",
-          folder: stub.folder, sorting: "a", sort: (i + 1) * 1000, color: null, description: "", flags: {},
+          folder: stub.folder, sorting: "a", sort: (i + 1) * 1000, color: null, description: "",
+          flags: { [C.MODULE_ID]: { stub: true } },
           ...STATS, _key: `!folders!${folder}` });
       }
       for ( const p of sections ) {
@@ -138,7 +139,7 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
         const node = localNode(ref, loc, p);
         const id = stubId(`stub:${stub.kind}:${stub.source}#${slug(refNode.text)}`);
         const page = { main: p, parts: [{ path: p, deep: true, heading: false }] };
-        const html = renderer(stub.source).render(pageMarkdown(node ? loc : ref, page));
+        const html = renderer(stub.source).render(pageMarkdown(node ? loc : ref, page), { selfName: (node ?? refNode).text });
         const image = firstImage(refNode);
         const name = (node ?? refNode).text;
         result.total++;

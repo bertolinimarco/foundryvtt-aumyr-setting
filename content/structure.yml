@@ -20,6 +20,10 @@
 
 pack: lore
 
+# Names linked automatically where they are mentioned (first mention per page, case-sensitive):
+# every page of these files (characters, creatures, items of the almanac).
+autolink: [almanac/characters.md, almanac/creatures.md, almanac/items.md]
+
 folders:
   world: { key: AUMYR.Folders.World, sort: 100 }
   topics: { key: AUMYR.Folders.Topics, sort: 200 }

@@ -176,10 +176,20 @@ for ( const lang of languages ) {
     return { url: `${C.SITE_URL}${url.pathname}${url.hash}` };
   };
 
+  // Names linked automatically wherever they are mentioned: pages of the files in structure.autolink
+  const mentions = [];
+  for ( const plan of plans.filter(p => (structure.autolink ?? []).includes(p.cfg.source)) ) {
+    plan.local.sources.forEach(({ tree, page }, p) => {
+      if ( !page.main.length ) return;   // not the overview page
+      mentions.push({ name: nodeAt(tree, page.main).text, uuid: uuid(plan.entryId, plan.pageIds[p]) });
+    });
+  }
+
   /** Markdown renderer for a website file: links resolved from that file, images copied into the module */
   const rendererFor = source => createRenderer({
     link: resolveLink(source),
-    image: src => src?.startsWith("/images/") ? siteAsset(src) : src
+    image: src => src?.startsWith("/images/") ? siteAsset(src) : src,
+    mentions
   });
 
   // Documents
@@ -207,7 +217,7 @@ for ( const lang of languages ) {
       name: nodeAt(sources[p].tree, sources[p].page.main).text,
       type: "text",
       title: { show: true, level: 1 },
-      text: { content: renderer.render(pageMarkdown(sources[p].tree, sources[p].page)), format: 1 },
+      text: { content: renderer.render(pageMarkdown(sources[p].tree, sources[p].page), { self: uuid(e, plan.pageIds[p]) }), format: 1 },
       category: refPage.category === null ? overviewId : plan.categoryIds[refPage.category],
       sort: (p + 1) * 1000,
       ownership: { default: -1 },

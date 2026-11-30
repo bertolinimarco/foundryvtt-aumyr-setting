@@ -26,6 +26,7 @@ export const headingSlug = text => text.match(ANCHOR)?.[1] ?? slugify(text.repla
  * @param {object} hooks
  * @param {(href:string)=>({uuid:string, anchor?:string}|{url:string}|null)} hooks.link
  * @param {(src:string)=>string} hooks.image
+ * @param {{name:string, uuid:string}[]} [hooks.mentions]  names linked automatically (first mention per page)
  */
 export function createRenderer(hooks) {
   const md = new MarkdownIt({ html: true, linkify: false, typographer: false });
@@ -94,6 +95,41 @@ export function createRenderer(hooks) {
     }
   });
 
+  // Mentions → @UUID: first occurrence of a known name in each rendered page --
+  const mentions = (hooks.mentions ?? []).filter(m => m.name.length >= 4).sort((a, b) => b.name.length - a.name.length);
+  const byName = new Map(mentions.map(m => [m.name, m]));
+  const escape = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const pattern = mentions.length
+    ? new RegExp(`(?<![\\p{L}\\p{N}])(?:${mentions.map(m => escape(m.name)).join("|")})(?![\\p{L}\\p{N}])`, "gu")
+    : null;
+  md.core.ruler.push("aumyr_mentions", state => {
+    if ( !pattern ) return;
+    const env = state.env;
+    env.used ??= new Set();
+    state.tokens.forEach((block, b) => {
+      if ( (block.type !== "inline") || !block.children ) return;
+      if ( state.tokens[b - 1]?.type === "heading_open" ) return;   // never in headings
+      let inLink = 0;
+      block.children = block.children.map(t => {
+        if ( t.type === "link_open" ) inLink++;
+        if ( t.type === "link_close" ) inLink--;
+        if ( (t.type !== "text") || inLink || t.content.includes("@UUID[") ) return t;
+        let changed = false;
+        const content = t.content.replace(pattern, name => {
+          const m = byName.get(name);
+          if ( !m || env.used.has(m.uuid) || (m.uuid === env.self) || (name === env.selfName) ) return name;
+          env.used.add(m.uuid);
+          changed = true;
+          return `@UUID[${m.uuid}]{${name}}`;
+        });
+        if ( !changed ) return t;
+        const text = new state.Token("text", "", 0);
+        text.content = content;
+        return text;
+      });
+    });
+  });
+
   // Images -------------------------------------------------------------------
   const defaultImage = md.renderer.rules.image;
   md.renderer.rules.image = (tokens, idx, options, env, self) => {
@@ -104,8 +140,9 @@ export function createRenderer(hooks) {
   };
 
   return {
-    render(markdown) {
-      let html = md.render(markdown);
+    /** @param {{self?:string, selfName?:string}} [env]  the page or document being rendered (never linked to itself) */
+    render(markdown, env = {}) {
+      let html = md.render(markdown, { ...env });
       // Inline HTML images written by hand in the Markdown
       html = html.replace(/(<img\b[^>]*\bsrc=")([^"]+)(")/g, (_, a, src, b) => a + hooks.image(src) + b);
       return html;

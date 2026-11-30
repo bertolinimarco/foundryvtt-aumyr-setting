@@ -6,6 +6,7 @@ import { importContent, switchLanguage } from "./importer.js";
 
 Hooks.once("init", () => {
   registerSettings();
+  registerLanguages();
   game.settings.registerMenu(MODULE_ID, "panel", {
     name: "AUMYR.Panel.Title",
     label: "AUMYR.Panel.Open",
@@ -51,3 +52,11 @@ Hooks.on("renderCompendiumDirectory", (app, html) => {
     (html.querySelector(".directory-footer") ?? html.querySelector(".directory-header") ?? html).append(button);
   }
 });
+
+/** Aumyr languages for dnd5e worlds: Askari, the language of the Ancients (exotic) */
+function registerLanguages() {
+  const exotic = CONFIG.DND5E?.languages?.exotic;
+  if ( !exotic ) return;
+  exotic.children ??= {};
+  exotic.children.askari = "AUMYR.Languages.Askari";
+}
