@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Una serie di paramenti arcani di grande pregio, spesso tessuti tramite la magia e donati come onorificenza a grandi maghi o incantatori. Data la loro natura arcana possono essere indossati solo da coloro che praticano la magia. Conferiscono un bonus alla difesa, rendendo difficile colpire chi li indossa. Permettono di ignorare l’uso di componenti materiali per il lancio gli incantesimi.</p>",
+      "value": "<p>Una serie di paramenti arcani di grande pregio, spesso tessuti tramite la magia e donati come onorificenza a grandi maghi o incantatori. Data la loro natura arcana possono essere indossati solo da coloro che praticano la magia. Conferiscono un bonus alla difesa, rendendo difficile colpire chi li indossa. Permettono di ignorare l’uso di componenti materiali per il lancio gli incantesimi.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Solo un incantatore può sintonizzarsi. Il bonus di +2 alla CA vale solo se non indossi armature. Puoi ignorare le componenti materiali senza costo dei tuoi incantesimi.</p>\n</aside>",
       "chat": ""
     },
     "source": {

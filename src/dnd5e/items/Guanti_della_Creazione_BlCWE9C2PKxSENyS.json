@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Guanti pelle sconosciuta con numerosi rinforzi in una lega metallica simile al rame. Manufatto di origine Askari, attualmente disperso e oggetto di molteplici speculazioni arcane e divine. Si pensa che sia un dispositivo per manipolare la materia del creato.</p>",
+      "value": "<p>Guanti pelle sconosciuta con numerosi rinforzi in una lega metallica simile al rame. Manufatto di origine Askari, attualmente disperso e oggetto di molteplici speculazioni arcane e divine. Si pensa che sia un dispositivo per manipolare la materia del creato.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p><em>Mending</em> a volontà; <em>Stone Shape</em> e <em>Fabricate</em> una volta ciascuno per alba.</p>\n</aside>",
       "chat": ""
     },
     "source": {

@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Una piccola lanterna di ottone e ferro, il cui chiarore sembra alimentato da una forma di energia piuttosto che dal fuoco. La strana luce verde della lanterna identifica oggetti, scopre porte segrete, rivela illusioni, rivela esseri invisibili o sul piano etereo. E’ tuttavia un oggetto maledetto. Ogni volta che si accende qualcuno muore. Ce la possibilità che si tratti di una persona vicina a chi la accende. Può venire usata come focus per incantesimi necromantici, aumentando la potenza degli stessi in modo considerevole.</p>",
+      "value": "<p>Una piccola lanterna di ottone e ferro, il cui chiarore sembra alimentato da una forma di energia piuttosto che dal fuoco. La strana luce verde della lanterna identifica oggetti, scopre porte segrete, rivela illusioni, rivela esseri invisibili o sul piano etereo. E’ tuttavia un oggetto maledetto. Ogni volta che si accende qualcuno muore. Ce la possibilità che si tratti di una persona vicina a chi la accende. Può venire usata come focus per incantesimi necromantici, aumentando la potenza degli stessi in modo considerevole.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p><strong>Maledetta.</strong> Accesa (un'azione, una volta per alba), per 10 minuti emana una luce verde in un raggio di 9 metri: nella luce vedi creature invisibili ed eteree (<em>See Invisibility</em>), le illusioni sono rivelate, le porte segrete visibili e gli oggetti identificati (<em>Identify</em>). <strong>Ogni volta che viene accesa, una creatura entro 9 metri scelta dal DM muore.</strong> Come focus per incantesimi di necromanzia, la CD aumenta di 1.</p>\n</aside>",
       "chat": ""
     },
     "identifier": "lanterna-della-morte",
@@ -182,6 +182,46 @@
           "requireIdentification": false,
           "requireMagic": false
         }
+      },
+      "B6IC17PsgnBsiwkm": {
+        "_id": "B6IC17PsgnBsiwkm",
+        "type": "utility",
+        "name": "Accendi",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "choice": false
+          },
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "override": false,
+          "prompt": true
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "lanternaLuceVerd",
+            "uuid": null,
+            "level": {}
+          }
+        ]
       }
     },
     "rarities": [
@@ -205,7 +245,99 @@
     "proficient": null,
     "strength": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "lanternaLuceVerd",
+      "name": "Luce verde",
+      "img": "icons/magic/light/hand-sparks-glow-green.webp",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "token.light.bright",
+            "value": 30,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "4hzmGd8iMnZ9CZKf",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.dim",
+            "value": 30,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "SR5yfFyTE1QELS1B",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.color",
+            "value": "#59ff7a",
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "e5MttqaatKXRw8tu",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.alpha",
+            "value": 0.4,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "uJNhj382bhDO5ONE",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796052481446,
+        "modifiedTime": 1796052481446,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!pFDGrIb3jgvEE7GR.lanternaLuceVerd"
+    }
+  ],
   "ownership": {
     "default": 0,
     "lGsD2c8lZAS7O1Pr": 3
@@ -215,7 +347,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796051178440,
-    "modifiedTime": 1796051178440,
+    "modifiedTime": 1796052481446,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "compendiumSource": null,
     "duplicateSource": null,

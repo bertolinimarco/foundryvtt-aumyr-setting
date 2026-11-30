@@ -520,7 +520,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>Kartaros é un antico dragone rosso, probabilmente fu una delle creature più potenti del pianeta dai tempi degli antichi Askari. Il suo risveglio dalle viscere della terra fu devastante, nell'anno 1113 EC. Il drago invase la città di Kartar, distruggendo quasi completamente tutte le abitazioni e creò la propria tana in un complesso di grotte e caverne sotterranee. Il drago verrà sconfitto dopo varie battaglie, da un manipolo di eroi inviati dalla Società di Dorne. Qualche membro del Circolo sostiene che la sua essenza sia immortale, altri temono che qualche rituale perduto possa, un giorno, riportarlo in vita.</p>",
+        "value": "<p>Kartaros é un antico dragone rosso, probabilmente fu una delle creature più potenti del pianeta dai tempi degli antichi Askari. Il suo risveglio dalle viscere della terra fu devastante, nell'anno 1113 EC. Il drago invase la città di Kartar, distruggendo quasi completamente tutte le abitazioni e creò la propria tana in un complesso di grotte e caverne sotterranee. Il drago verrà sconfitto dopo varie battaglie, da un manipolo di eroi inviati dalla Società di Dorne. Qualche membro del Circolo sostiene che la sua essenza sia immortale, altri temono che qualche rituale perduto possa, un giorno, riportarlo in vita.</p>\n",
         "public": ""
       },
       "alignment": "Chaotic Evil",
@@ -4731,6 +4731,10 @@
   "flags": {
     "dnd5e": {
       "showTokenPortrait": false
+    },
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/creatures.md"
     }
   },
   "sort": 100000,

@@ -107,11 +107,12 @@
       "revision": 1
     },
     "description": {
-      "value": "",
+      "value": "<p>Rappresentano l’incarnazione del perfetto avventuriero: un esploratore indomito e un saggio osservatore, preparato per sopravvivere in territori estremi. Pochi di loro si dedicano ad una vita stanziale, preferendo un panorama denso di rovine e territori da esplorare. Ogni nuova rovina e ogni nuova scoperta sono per un Esploratore un momento degno di significato, mistero ed opportunità.</p>\n<p>Chiunque è in grado di compiere un viaggio verso una meta sconosciuta, ma non tutti diventano degli Esploratori. La loro passione per l’ignoto sfida ogni costrizione fisica o mentale, contribuendo a prepararli per azioni spesso sconsiderate e audaci. Guide preparate e spesso esperti a tutto campo, molti di loro si dedicano ad una vita densa di azione e pericoli, esplorando dungeon dimenticati, mappando zone remote o scoprendo nuove forme di vita animale o vegetale in qualche avamposto sperduto tra le montagne. Il loro obiettivo è spesso il gusto della conoscenza ottenuta tramite la scoperta di reperti archeologici, o tesori perduti. La curiosità che li spinge può avere varie origini che spaziano dalla pura sapienza accademica fino alla mera ricchezza materiale. Preferiscono viaggiare da soli o in gruppi ristretti. Per via del loro unico set di abilità, sono sempre i benvenuti in qualsiasi compagnia di avventurieri.</p>\n",
       "chat": ""
     },
     "identifier": "esploratore-di-dorne",
-    "startingEquipment": []
+    "startingEquipment": [],
+    "wealth": "50"
   },
   "effects": [],
   "sort": 0,

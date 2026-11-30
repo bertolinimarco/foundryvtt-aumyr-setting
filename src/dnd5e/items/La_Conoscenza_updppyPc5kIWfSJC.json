@@ -22,88 +22,88 @@
       "revision": 1
     },
     "requirements": "",
-    "activities": {
-      "u3bSmZ4BLdx11Oyi": {
-        "_id": "u3bSmZ4BLdx11Oyi",
-        "type": "cast",
-        "activation": {
-          "type": "action",
-          "override": false
-        },
-        "spell": {
-          "uuid": "Compendium.dnd5e.spells24.Item.phbsplIdentify00",
-          "challenge": {
-            "override": false
-          },
-          "spellbook": true,
-          "properties": []
-        },
-        "uses": {
-          "max": "1",
-          "spent": 0,
-          "recovery": [
-            {
-              "period": "lr",
-              "type": "recoverAll"
-            }
-          ]
-        },
-        "consumption": {
-          "targets": [
-            {
-              "type": "activityUses",
-              "value": "1",
-              "target": "",
-              "scaling": {}
-            }
-          ],
-          "spellSlot": false,
-          "scaling": {
-            "allowed": false
-          }
-        },
-        "img": null,
-        "sort": 0,
-        "behaviors": [],
-        "description": {
-          "value": ""
-        },
-        "duration": {
-          "units": "inst",
-          "expiry": null,
-          "concentration": false,
-          "override": false
-        },
-        "flags": {},
-        "range": {
-          "units": "self",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "contiguous": false,
-            "stationary": false,
-            "units": "m"
-          },
-          "affects": {
-            "choice": false
-          },
-          "override": false,
-          "prompt": true
-        },
-        "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
-        }
-      }
-    },
+    "activities": {},
     "uses": {
       "spent": 0,
       "recovery": []
     },
-    "advancement": {},
+    "advancement": {
+      "gnosisCantrip000": {
+        "_id": "gnosisCantrip000",
+        "type": "ItemChoice",
+        "configuration": {
+          "allowDrops": true,
+          "choices": {
+            "0": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "pool": [],
+          "restriction": {
+            "list": [
+              "class:cleric",
+              "class:druid",
+              "class:wizard"
+            ],
+            "level": "0"
+          },
+          "spell": {
+            "ability": [
+              "int",
+              "wis",
+              "cha"
+            ],
+            "method": "",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 0
+          },
+          "type": "spell"
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "title": "",
+        "hint": ""
+      },
+      "gnosisIdentify00": {
+        "_id": "gnosisIdentify00",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplIdentify00",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "sorting": "m",
+          "spell": {
+            "ability": [
+              "int",
+              "wis",
+              "cha"
+            ],
+            "method": "spell",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "title": "Identify",
+        "hint": ""
+      }
+    },
     "identifier": "la-conoscenza",
     "crewed": false,
     "enchant": {},

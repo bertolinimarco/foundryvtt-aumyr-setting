@@ -22,152 +22,73 @@
       "revision": 1
     },
     "requirements": "",
-    "activities": {
-      "MpBLGyBfSDbNqHEW": {
-        "_id": "MpBLGyBfSDbNqHEW",
-        "type": "cast",
-        "activation": {
-          "type": "action",
-          "override": false
-        },
-        "spell": {
-          "uuid": "Compendium.dnd5e.spells24.Item.phbsplDruidcraft",
-          "ability": "wis",
-          "challenge": {
-            "override": false
-          },
-          "spellbook": true,
-          "properties": []
-        },
-        "img": null,
-        "sort": 0,
-        "behaviors": [],
-        "consumption": {
-          "scaling": {
-            "allowed": false
-          },
-          "spellSlot": true,
-          "targets": []
-        },
-        "description": {
-          "value": ""
-        },
-        "duration": {
-          "units": "inst",
-          "expiry": null,
-          "concentration": false,
-          "override": false
-        },
-        "flags": {},
-        "range": {
-          "units": "self",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "contiguous": false,
-            "stationary": false,
-            "units": "m"
-          },
-          "affects": {
-            "choice": false
-          },
-          "override": false,
-          "prompt": true
-        },
-        "uses": {
-          "spent": 0,
-          "recovery": []
-        },
-        "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
-        }
-      },
-      "5x7sTW5PdUS9sHdq": {
-        "_id": "5x7sTW5PdUS9sHdq",
-        "type": "cast",
-        "activation": {
-          "type": "action",
-          "override": false
-        },
-        "spell": {
-          "uuid": "Compendium.dnd5e.spells24.Item.phbsplSpeakwithA",
-          "ability": "wis",
-          "challenge": {
-            "override": false
-          },
-          "spellbook": true,
-          "properties": []
-        },
-        "uses": {
-          "max": "1",
-          "spent": 0,
-          "recovery": [
-            {
-              "period": "lr",
-              "type": "recoverAll"
-            }
-          ]
-        },
-        "consumption": {
-          "targets": [
-            {
-              "type": "activityUses",
-              "value": "1",
-              "target": "",
-              "scaling": {}
-            }
-          ],
-          "spellSlot": false,
-          "scaling": {
-            "allowed": false
-          }
-        },
-        "img": null,
-        "sort": 0,
-        "behaviors": [],
-        "description": {
-          "value": ""
-        },
-        "duration": {
-          "units": "inst",
-          "expiry": null,
-          "concentration": false,
-          "override": false
-        },
-        "flags": {},
-        "range": {
-          "units": "self",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "contiguous": false,
-            "stationary": false,
-            "units": "m"
-          },
-          "affects": {
-            "choice": false
-          },
-          "override": false,
-          "prompt": true
-        },
-        "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
-        }
-      }
-    },
+    "activities": {},
     "uses": {
       "spent": 0,
       "recovery": []
     },
-    "advancement": {},
+    "advancement": {
+      "voceGrantDruidc0": {
+        "_id": "voceGrantDruidc0",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplDruidcraft",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "sorting": "m",
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "",
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "prepared": 0
+          }
+        },
+        "value": {},
+        "title": "Druidcraft",
+        "hint": ""
+      },
+      "voceGrantSpeakAn": {
+        "_id": "voceGrantSpeakAn",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplSpeakwithA",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "sorting": "m",
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "title": "Speak with Animals",
+        "hint": ""
+      }
+    },
     "identifier": "voce-del-circolo",
     "crewed": false,
     "enchant": {},

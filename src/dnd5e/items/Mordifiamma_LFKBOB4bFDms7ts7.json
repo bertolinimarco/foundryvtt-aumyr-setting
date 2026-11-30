@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Maglio di lega d’argento. La testa del martello può emettere una fiamma infuocata e generare luce nel raggio di venti metri. Può essere utilizzata come maglio da fabbro: qualsiasi arma forgiata o riparata con essa acquista le proprietà di un’arma magica. E’ considerato da molti fabbri il più grande tesoro della metallurgia e della avanzata Conoscenza degli Askari.</p>",
+      "value": "<p>Maglio di lega d’argento. La testa del martello può emettere una fiamma infuocata e generare luce nel raggio di venti metri. Può essere utilizzata come maglio da fabbro: qualsiasi arma forgiata o riparata con essa acquista le proprietà di un’arma magica. E’ considerato da molti fabbri il più grande tesoro della metallurgia e della avanzata Conoscenza degli Askari.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Con un'azione bonus accendi o spegni la fiamma. Accesa, infligge 2d6 danni da fuoco extra a ogni colpo (attività <strong>Fiamma</strong>) ed emana luce intensa in un raggio di 12 metri e fioca per altri 12 metri. Le armi forgiate o riparate con il maglio diventano magiche: decide il DM.</p>\n</aside>",
       "chat": ""
     },
     "source": {
@@ -248,6 +248,44 @@
           "requireIdentification": false,
           "requireMagic": false
         }
+      },
+      "yjN6sUfAM6fH1iLX": {
+        "_id": "yjN6sUfAM6fH1iLX",
+        "type": "utility",
+        "name": "Accendi",
+        "activation": {
+          "type": "bonus",
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "choice": false
+          },
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "override": false,
+          "prompt": true
+        },
+        "range": {
+          "units": "self"
+        },
+        "duration": {
+          "units": "perm",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "mordifiammaFuoco",
+            "uuid": null,
+            "level": {}
+          }
+        ]
       }
     },
     "rarities": [
@@ -258,7 +296,109 @@
     },
     "ammunition": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "mordifiammaFuoco",
+      "name": "Fiamma",
+      "img": "icons/magic/fire/flame-burning-hand-orange.webp",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "token.light.bright",
+            "value": 40,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "cC811k94Dbe25Qx7",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.dim",
+            "value": 80,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "yyJ4oxgoHC2uOFID",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.color",
+            "value": "#ff9a3c",
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "i8xLFtrtgMKLWXIY",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.alpha",
+            "value": 0.4,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "5yfgRQ3h4R6G12Sr",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.animation.type",
+            "value": "torch",
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "VxpAWOP9thcfEBvg",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796052481424,
+        "modifiedTime": 1796052481424,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!LFKBOB4bFDms7ts7.mordifiammaFuoco"
+    }
+  ],
   "ownership": {
     "default": 0,
     "lGsD2c8lZAS7O1Pr": 3
@@ -268,7 +408,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796051178521,
-    "modifiedTime": 1796051208045,
+    "modifiedTime": 1796052481424,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "compendiumSource": null,
     "duplicateSource": null,

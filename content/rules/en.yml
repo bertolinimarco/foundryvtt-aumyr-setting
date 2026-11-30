@@ -2,50 +2,75 @@
 
 documents:
   # Items --------------------------------------------------------------------------------------
-  CFe3Xcg56tUh39Py:   # Askarian Staff
+  CFe3Xcg56tUh39Py:
+    # Askarian Staff
     rules: |
-      Indestructible. **Light**: closed, one tip sheds bright light in a 20-foot radius and dim light for an additional 20 feet until you put it out. **Extending Staff**: open, it extends up to 10 feet and works as a pole.
+      Indestructible. **Light**: closed, one tip sheds bright light in a 20-foot radius and dim light for an additional 20 feet (**Light** activity: apply the effect to the token; remove it to put the light out). **Extending Staff**: open, it extends up to 10 feet and works as a pole.
     activities: { I0QsoTyeTNEe8msz: Light, CPrVW90fZHmIVkTn: Extending Staff }
-  aWuhFnijG5tvJBZl:   # Chalice of Melian
+    effects:
+      astaLuceAskari00: Light
+  aWuhFnijG5tvJBZl:
+    # Chalice of Melian
     rules: |
-      **Holy Water**: as an action the Chalice fills with holy water (one flask), at will. It sheds bright light in a 30-foot radius and dim light for an additional 30 feet. *Raise Dead* can be used once per week (recharge the use manually) and only on a body that has been dead for no longer than one day. For a devotee of Melian it is a holy symbol. If desecrated with a sacrilegious ritual, its powers are reversed: the DM decides.
-    activities: { sAkabgs3js0YCinl: Holy Water }
-  taLCvqwb3x3DBIQF:   # Dogma
+      **Holy Water**: as an action the Chalice fills with @UUID[Compendium.dnd5e.equipment24.Item.nshr9PBVyB03T7wB]{holy water} (one flask), at will. It sheds bright light in a 30-foot radius and dim light for an additional 30 feet (**Light** activity). *Raise Dead* can be used once per week (recharge the use manually) and only on a body that has been dead for no longer than one day. For a devotee of Melian it is a holy symbol. If desecrated with a sacrilegious ritual, its powers are reversed: the DM decides.
+    activities: { sAkabgs3js0YCinl: Holy Water, EJsqj5NWiqZb9hOj: Light }
+    effects:
+      caliceLuceMelian: Light
+  taLCvqwb3x3DBIQF:
+    # Dogma
     rules: |
       You can't be put to sleep by magic. You take no damage from a dragon's Breath Weapon. The *Antimagic Field* is centered on you but protects only you and one creature of your choice within 5 feet.
     effects: { WuGYdcjx7qaLo4tY: Dogma }
-  PUaiHLkCtvecPKkK:   # Mirror Fragments
+  PUaiHLkCtvecPKkK:
+    # Mirror Fragments
     rules: |
       Touching a reflective surface with a fragment turns it into a portal to the Inverse Plane (*Plane Shift*, to that plane only); the fragment is consumed. Whoever returns from the Inverse Plane makes a DC 15 Wisdom saving throw: on a failure, they suffer a short-term madness.
     activities: { dtvAEwIpb5dAbWxA: Return from the Inverse Plane }
-  BlCWE9C2PKxSENyS:   # Gloves of Creation
+  BlCWE9C2PKxSENyS:
+    # Gloves of Creation
     rules: |
       *Mending* at will; *Stone Shape* and *Fabricate* once each per dawn.
-  NI0l6TPjPRlv2PBF:   # Blade of the Deep Night
+  NI0l6TPjPRlv2PBF:
+    # Blade of the Deep Night
     rules: |
       On a critical hit against a mortal creature (not a Construct, Undead, Fiend, or Celestial), the creature dies instantly.
-  pFDGrIb3jgvEE7GR:   # Death Lantern
+  pFDGrIb3jgvEE7GR:
+    # Death Lantern
     rules: |
-      **Cursed.** Lit (an action, once per dawn), for 10 minutes it sheds green light in a 30-foot radius: in the light you see invisible and ethereal creatures (*See Invisibility*), illusions are revealed, secret doors become visible and objects are identified (*Identify*). **Each time it is lit, a creature within 30 feet chosen by the DM dies.** Used as a focus for necromancy spells, their DC increases by 1.
-  SWGZmdmHfZAI0wzy:   # Eternal Light
+      **Cursed.** Lit (**Light Up** activity, together with *See Invisibility*, which uses the daily use), for 10 minutes it sheds green light in a 30-foot radius: in the light you see invisible and ethereal creatures, illusions are revealed, secret doors become visible and objects are identified (*Identify*). **Each time it is lit, a creature within 30 feet chosen by the DM dies.** Used as a focus for necromancy spells, their DC increases by 1.
+    activities:
+      B6IC17PsgnBsiwkm: Light Up
+    effects:
+      lanternaLuceVerd: Green Light
+  SWGZmdmHfZAI0wzy:
+    # Eternal Light
     rules: |
-      No ammunition needed: the bow shoots arrows of light that vanish after the hit. Against Undead and Fiends it deals an extra 2d6 Radiant damage. In darkness it sheds dim red light in a 10-foot radius.
-    activities: { dkzYOSdqVE0af8Xz: Against Undead and Fiends }
-  vFQdqXxhyPDXj6ps:   # Savas Mantle
+      No ammunition needed: the bow shoots arrows of light that vanish after the hit. Against Undead and Fiends it deals an extra 2d6 Radiant damage (**Against Undead and Fiends** activity). In darkness it sheds dim red light in a 10-foot radius (**Red Light** activity).
+    activities: { dkzYOSdqVE0af8Xz: Against Undead and Fiends, PKj8mTTTaDayzRsh: Red Light }
+    effects:
+      luceEternaRossa0: Red Light
+  vFQdqXxhyPDXj6ps:
+    # Savas Mantle
     rules: |
       Advantage on Dexterity (Stealth) checks in natural environments. You understand and speak all languages (as *Tongues*, permanent).
-  LFKBOB4bFDms7ts7:   # Flamebiter
+  LFKBOB4bFDms7ts7:
+    # Flamebiter
     rules: |
-      As a Bonus Action you ignite or extinguish the flame. While lit, it deals an extra 2d6 Fire damage on each hit (**Flame** activity) and sheds bright light in a 40-foot radius and dim light for an additional 40 feet. Weapons forged or repaired with the maul become magical: the DM decides.
-    activities: { X4NHQb7uJl1ix3Kj: Flame }
-  3ppYH4WQf4OoIFSV:   # Obsidian Skull
+      As a Bonus Action you ignite or extinguish the flame (**Ignite** activity: bright light in a 40-foot radius and dim light for an additional 40 feet). While lit, it deals an extra 2d6 Fire damage on each hit (**Flame** activity). Weapons forged or repaired with the maul become magical: the DM decides.
+    activities: { X4NHQb7uJl1ix3Kj: Flame, yjN6sUfAM6fH1iLX: Ignite }
+    effects:
+      mordifiammaFuoco: Flame
+  3ppYH4WQf4OoIFSV:
+    # Obsidian Skull
     rules: |
       Indestructible. One question per day about the future, from anyone and in any language (*Divination* without components): the answer is cryptic but always true.
-  9kxwiM7Gz8Xf0q8p:   # Vests of Knowledge
+  9kxwiM7Gz8Xf0q8p:
+    # Vests of Knowledge
     rules: |
       Only a spellcaster can attune to them. The +2 bonus to AC applies only while you wear no armor. You can ignore the Material components without a cost of your spells.
     effects: { f0o3Rb56bK71IqFl: Vests of Knowledge }
-  zGwiK0tndVPfIqnP:   # Native
+  zGwiK0tndVPfIqnP:
+    # Native
     effects: { nUk7ZkAhoH8NoRHr: Language of the Ancients }
 
   # Origin feats -------------------------------------------------------------------------------
@@ -73,6 +98,8 @@ documents:
 
       **Lore of the Veil.** You have Advantage on Intelligence (Religion) checks to recall information about Undead, Fiends, and cults.
     activities: { ppzEepBBmec3DuFp: Mark, 42mF6AwBK2aJP5cq: Mark Damage }
+    effects:
+      cacciatoreMarch0: Marked
   nW5w5k8vDpSWeVdH:
     name: Explorer's Stride
     description: |

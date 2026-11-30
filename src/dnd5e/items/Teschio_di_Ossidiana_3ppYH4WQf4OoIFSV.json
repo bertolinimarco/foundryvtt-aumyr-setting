@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Teschio di ossidiana parlante, rappresenta un cranio umano leggermente allungato. Nella parte laterale del teschio sono visibili alcune iscrizioni incise con precisione nella pietra. Può essere interpellato con alcune domande su eventi futuri che riguardano chi lo usa. Le risposte sono criptiche e si possono facilmente fraintendere, ma dice sempre la verità. Può essere fatta una domanda al giorno da qualsiasi creatura in qualsiasi linguaggio, il teschio risponderà sempre, possiede una volontà neutrale e non può essere distrutto (almeno non in modo convenzionale).</p>",
+      "value": "<p>Teschio di ossidiana parlante, rappresenta un cranio umano leggermente allungato. Nella parte laterale del teschio sono visibili alcune iscrizioni incise con precisione nella pietra. Può essere interpellato con alcune domande su eventi futuri che riguardano chi lo usa. Le risposte sono criptiche e si possono facilmente fraintendere, ma dice sempre la verità. Può essere fatta una domanda al giorno da qualsiasi creatura in qualsiasi linguaggio, il teschio risponderà sempre, possiede una volontà neutrale e non può essere distrutto (almeno non in modo convenzionale).</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Indistruttibile. Una domanda al giorno sul futuro, da chiunque e in qualsiasi lingua (<em>Divination</em> senza componenti): la risposta è criptica ma sempre vera.</p>\n</aside>",
       "chat": ""
     },
     "identifier": "teschio-di-ossidiana",

@@ -107,11 +107,12 @@
       "revision": 1
     },
     "description": {
-      "value": "",
+      "value": "<p>In ogni luogo di frontiera alcuni eroi proteggono gli avamposti della civiltà dalle incursioni delle creature delle terre selvagge. Costoro spesso fanno parte di un’organizzazione conosciuta come Guardia del Lupo. I Guardiani della Frontiera sono guide esperte e avventurieri tenaci.</p>\n<p>Molti Guardiani sono avventurieri o protettori di un piccolo villaggio. Le loro abilità sono molto richieste nei luoghi di frontiera e in tutti quelli dove lo sguardo della Confraternita non riesce ad arrivare. Alcuni di essi sono membri della Guardia del Lupo. Fare carriera all’interno dell’organizzazione è una strada in salita ma ricca di opportunità: grandi tesori, combattimenti in villaggi all’estremo del mondo, abbattimento di grandi bestie e creature mostruose.</p>\n",
       "chat": ""
     },
     "identifier": "guardiano-della-frontiera",
-    "startingEquipment": []
+    "startingEquipment": [],
+    "wealth": "50"
   },
   "effects": [],
   "sort": 0,

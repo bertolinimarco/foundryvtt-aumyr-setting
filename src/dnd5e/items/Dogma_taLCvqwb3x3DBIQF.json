@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Scudo Torre. Uno scudo all’apparenza logoro ma intagliato con grande maestria. La parte interna è dotata di un meccanismo a catena che consente di fissarlo all’armatura o al guanto d’arme in modo agevole. La parte esterna invece è formata da un intaglio a forma di testa di drago, nonché da una serie di cerchi avvolti attorno ad esso scritti in una lingua sconosciuta. Genera campo di antimagia che protegge una persona in più oltre al portatore. Rende chi lo brandisce immune dal soffio dei draghi e da condizionamenti mentali, sonno e paura.</p>",
+      "value": "<p>Scudo Torre. Uno scudo all’apparenza logoro ma intagliato con grande maestria. La parte interna è dotata di un meccanismo a catena che consente di fissarlo all’armatura o al guanto d’arme in modo agevole. La parte esterna invece è formata da un intaglio a forma di testa di drago, nonché da una serie di cerchi avvolti attorno ad esso scritti in una lingua sconosciuta. Genera campo di antimagia che protegge una persona in più oltre al portatore. Rende chi lo brandisce immune dal soffio dei draghi e da condizionamenti mentali, sonno e paura.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Non puoi essere addormentato dalla magia. Non subisci danni dal Soffio di un drago. Il campo di <em>Antimagic Field</em> è centrato su di te ma protegge solo te e una creatura a tua scelta entro 1,5 metri.</p>\n</aside>",
       "chat": ""
     },
     "source": {

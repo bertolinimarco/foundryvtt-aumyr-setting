@@ -519,7 +519,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>Nell'anno 188 EC, Aumyr venne invasa da un essere senziente senza precedenti, uno spaventoso abominio extraplanare generato dal caos e dalla follia, una creatura grande quanto una montagna. In lingua Askari, Mardok significa letteralmente Flagello del Mondo. A Nimirdaz, prima città invasa, le vittime furono migliaia, mentre la follia filtrava dal Vuoto al Piano Materiale. Un esercito formato da avventurieri ed eroi provenienti da ogni parte di Aumyr, e anche da altri mondi, fronteggiò unito la minaccia aliena e l'essenza di Mardok venne intrappolata all'interno del Cubo delle Ere, un potente artefatto Askari. L'epico scontro ebbe luogo in un territorio conosciuto oggi come Giungle di Mardok, a sud-est dell'isola di Inkari.</p>",
+        "value": "<p>Nell'anno 188 EC, Aumyr venne invasa da un essere senziente senza precedenti, uno spaventoso abominio extraplanare generato dal caos e dalla follia, una creatura grande quanto una montagna. In lingua Askari, Mardok significa letteralmente Flagello del Mondo. A Nimirdaz, prima città invasa, le vittime furono migliaia, mentre la follia filtrava dal Vuoto al Piano Materiale. Un esercito formato da avventurieri ed eroi provenienti da ogni parte di Aumyr, e anche da altri mondi, fronteggiò unito la minaccia aliena e l'essenza di Mardok venne intrappolata all'interno del @UUID[Compendium.aumyr.aumyr-lore-it.JournalEntry.261BHaA8FXLSF5fz.JournalEntryPage.gRptADHH19dr2qJ8]{Cubo delle Ere}, un potente artefatto Askari. L'epico scontro ebbe luogo in un territorio conosciuto oggi come Giungle di Mardok, a sud-est dell'isola di Inkari.</p>\n",
         "public": ""
       },
       "alignment": "Lawful Evil",
@@ -2543,7 +2543,12 @@
   ],
   "effects": [],
   "folder": "peQR2zSAYggr5lUa",
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/creatures.md"
+    }
+  },
   "sort": 100000,
   "ownership": {
     "default": 0,

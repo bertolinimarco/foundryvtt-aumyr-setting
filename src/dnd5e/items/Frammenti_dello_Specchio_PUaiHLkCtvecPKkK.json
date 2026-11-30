@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Piccoli pezzi di vetro colorato di varie dimensioni. Si dice che siano parte di un grande specchio distrutto e disperso, dai poteri leggendari. Se uno dei frammenti viene posto a contatto con una superficie a specchio, questo diventerà invece un portale per il Piano Inverso, una dimensione parallela al Piano Materiale ma opposta. Aprire un portale verso questa dimensione è rischioso: la conoscenza del Piano Inverso ha ucciso o reso folli molti avventurieri.</p>",
+      "value": "<p>Piccoli pezzi di vetro colorato di varie dimensioni. Si dice che siano parte di un grande specchio distrutto e disperso, dai poteri leggendari. Se uno dei frammenti viene posto a contatto con una superficie a specchio, questo diventerà invece un portale per il Piano Inverso, una dimensione parallela al Piano Materiale ma opposta. Aprire un portale verso questa dimensione è rischioso: la conoscenza del Piano Inverso ha ucciso o reso folli molti avventurieri.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Toccare una superficie riflettente con un frammento la trasforma in un portale per il Piano Inverso (<em>Plane Shift</em>, solo verso quel piano); il frammento si consuma. Chi torna dal Piano Inverso fa un tiro salvezza su Saggezza CD 15: se fallisce, subisce una follia a breve termine.</p>\n</aside>",
       "chat": ""
     },
     "identifier": "frammenti-dello-specchio",

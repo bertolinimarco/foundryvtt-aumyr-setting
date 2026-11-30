@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Arco Lungo Composito. Anatema dei Non-Morti ed Esterni. Appare come un intricato e ricurvo bastone nodoso, pervaso di tenue energia. Al buio risplende di luce rossa. Se viene impugnato al centro, si genera un fascio di energia rossastra e sottile collegata alle due estremità del bastone, costituendo un arco ricurvo. Si possono scagliare frecce di ogni tipo, oppure se viene utilizzato senza frecce, l’arco genera una propria freccia di luce. Le frecce così generate sono infinite e si dissolvono dopo aver colpito il bersaglio.</p>",
+      "value": "<p>Arco Lungo Composito. Anatema dei Non-Morti ed Esterni. Appare come un intricato e ricurvo bastone nodoso, pervaso di tenue energia. Al buio risplende di luce rossa. Se viene impugnato al centro, si genera un fascio di energia rossastra e sottile collegata alle due estremità del bastone, costituendo un arco ricurvo. Si possono scagliare frecce di ogni tipo, oppure se viene utilizzato senza frecce, l’arco genera una propria freccia di luce. Le frecce così generate sono infinite e si dissolvono dopo aver colpito il bersaglio.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Non servono munizioni: l'arco scaglia frecce di luce che svaniscono dopo il colpo. Contro non morti e immondi infligge 2d6 danni radiosi extra. Al buio emana luce rossa fioca in un raggio di 3 metri.</p>\n</aside>",
       "chat": ""
     },
     "source": {
@@ -246,6 +246,44 @@
           "requireIdentification": false,
           "requireMagic": false
         }
+      },
+      "PKj8mTTTaDayzRsh": {
+        "_id": "PKj8mTTTaDayzRsh",
+        "type": "utility",
+        "name": "Luce rossa",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "choice": false
+          },
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "override": false,
+          "prompt": true
+        },
+        "range": {
+          "units": "self"
+        },
+        "duration": {
+          "units": "perm",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "luceEternaRossa0",
+            "uuid": null,
+            "level": {}
+          }
+        ]
       }
     },
     "rarities": [
@@ -257,7 +295,99 @@
     "ammunition": {},
     "magicalBonus": "1"
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "luceEternaRossa0",
+      "name": "Luce rossa",
+      "img": "icons/magic/light/orb-shadow-red.webp",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "token.light.bright",
+            "value": 0,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "FDjO0afMwKGaNJJo",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.dim",
+            "value": 10,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "CcRqCJX6tWYzQj3O",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.color",
+            "value": "#ff3b3b",
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "VBrf6r7PUw8uCftF",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.alpha",
+            "value": 0.4,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "ulOClKlqJbDDcPJM",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796052481465,
+        "modifiedTime": 1796052481465,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!SWGZmdmHfZAI0wzy.luceEternaRossa0"
+    }
+  ],
   "ownership": {
     "default": 0,
     "lGsD2c8lZAS7O1Pr": 3
@@ -267,7 +397,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796051178464,
-    "modifiedTime": 1796051208045,
+    "modifiedTime": 1796052481465,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "compendiumSource": null,
     "duplicateSource": null,

@@ -107,11 +107,12 @@
       "revision": 1
     },
     "description": {
-      "value": "",
+      "value": "<p>Architetti esperti, sono in grado di progettare e costruire edifici, castelli o interi quartieri cittadini. La loro opera é spesso al servizio della Confraternita per lavori di costruzione e mantenimento di palazzi governativi o religiosi. Alcuni di loro divengono avventurieri, stanchi di una vita tra pergamene, legno e pietra.</p>\n<p>Anche se la maggior parte della gente pensa ai Maestri Costruttori come a un’organizzazione nanica, tutte le razze sono rappresentate in modo equilibrato all’interno dei vertici del potere. Questo porta diversi vantaggi anche per quanto riguarda la condivisione di conoscenze architettoniche o costruttive. Coloro che desiderano divenire avventurieri sono spesso grandi creativi, o studiosi in cerca di nuove idee o materiali per le loro creazioni.</p>\n<p>Spesso il desiderio più grande di un Maestro Costruttore é quello di vedere associato il proprio nome a una grande opera o a un’invenzione che faccia progredire la storia del mondo, o che scuota le fondamenta dello stesso. Non é raro che alcuni vecchi Maestri decidano di o isolarsi in qualche luogo remoto per realizzare qualcosa di unico, il frutto del lavoro di una vita, testimone eterno della loro sapienza tecnica.</p>\n",
       "chat": ""
     },
     "identifier": "maestro-costruttore",
-    "startingEquipment": []
+    "startingEquipment": [],
+    "wealth": "50"
   },
   "effects": [],
   "sort": 0,

@@ -2,50 +2,75 @@
 
 documents:
   # Objets -------------------------------------------------------------------------------------
-  CFe3Xcg56tUh39Py:   # Bâton d'Askari
+  CFe3Xcg56tUh39Py:
+    # Bâton d'Askari
     rules: |
-      Indestructible. **Lumière** : fermé, une extrémité diffuse une lumière vive dans un rayon de 6 mètres et une lumière faible sur 6 mètres de plus, jusqu'à ce que vous l'éteigniez. **Bâton extensible** : ouvert, il s'allonge jusqu'à 3 mètres et s'utilise comme une perche.
+      Indestructible. **Lumière** : fermé, une extrémité diffuse une lumière vive dans un rayon de 6 mètres et une lumière faible sur 6 mètres de plus (activité **Lumière** : appliquez l'effet au jeton ; retirez-le pour éteindre). **Bâton extensible** : ouvert, il s'allonge jusqu'à 3 mètres et s'utilise comme une perche.
     activities: { I0QsoTyeTNEe8msz: Lumière, CPrVW90fZHmIVkTn: Bâton extensible }
-  aWuhFnijG5tvJBZl:   # Calice de Melian
+    effects:
+      astaLuceAskari00: Lumière
+  aWuhFnijG5tvJBZl:
+    # Calice de Melian
     rules: |
-      **Eau bénite** : par une action, le Calice se remplit d'eau bénite (une fiole), à volonté. Il diffuse une lumière vive dans un rayon de 9 mètres et une lumière faible sur 9 mètres de plus. *Raise Dead* peut être utilisé une fois par semaine (rechargez l'utilisation à la main) et seulement sur un corps mort depuis un jour au plus. Pour un fidèle de Melian, c'est un symbole sacré. S'il est profané par un rituel sacrilège, ses pouvoirs s'inversent : le MD décide.
-    activities: { sAkabgs3js0YCinl: Eau bénite }
-  taLCvqwb3x3DBIQF:   # Dogme
+      **Eau bénite** : par une action, le Calice se remplit d'@UUID[Compendium.dnd5e.equipment24.Item.nshr9PBVyB03T7wB]{eau bénite} (une fiole), à volonté. Il diffuse une lumière vive dans un rayon de 9 mètres et une lumière faible sur 9 mètres de plus (activité **Lumière**). *Raise Dead* peut être utilisé une fois par semaine (rechargez l'utilisation à la main) et seulement sur un corps mort depuis un jour au plus. Pour un fidèle de Melian, c'est un symbole sacré. S'il est profané par un rituel sacrilège, ses pouvoirs s'inversent : le MD décide.
+    activities: { sAkabgs3js0YCinl: Eau bénite, EJsqj5NWiqZb9hOj: Lumière }
+    effects:
+      caliceLuceMelian: Lumière
+  taLCvqwb3x3DBIQF:
+    # Dogme
     rules: |
       Vous ne pouvez pas être endormi par la magie. Vous ne subissez aucun dégât du Souffle d'un dragon. Le champ d'*Antimagic Field* est centré sur vous mais ne protège que vous et une créature de votre choix à 1,5 mètre ou moins.
     effects: { WuGYdcjx7qaLo4tY: Dogme }
-  PUaiHLkCtvecPKkK:   # Éclats de miroir
+  PUaiHLkCtvecPKkK:
+    # Éclats de miroir
     rules: |
       Toucher une surface réfléchissante avec un éclat la transforme en portail vers le Plan Inverse (*Plane Shift*, vers ce plan seulement) ; l'éclat est consommé. Quiconque revient du Plan Inverse fait un jet de sauvegarde de Sagesse DD 15 : en cas d'échec, il subit une folie à court terme.
     activities: { dtvAEwIpb5dAbWxA: Retour du Plan Inverse }
-  BlCWE9C2PKxSENyS:   # Gants de création
+  BlCWE9C2PKxSENyS:
+    # Gants de création
     rules: |
       *Mending* à volonté ; *Stone Shape* et *Fabricate* une fois chacun par aube.
-  NI0l6TPjPRlv2PBF:   # Lame de la nuit profonde
+  NI0l6TPjPRlv2PBF:
+    # Lame de la nuit profonde
     rules: |
       Sur un coup critique contre une créature mortelle (ni Artificiel, ni Mort-vivant, ni Fiélon, ni Céleste), la créature meurt instantanément.
-  pFDGrIb3jgvEE7GR:   # Lanterne de la mort
+  pFDGrIb3jgvEE7GR:
+    # Lanterne de la mort
     rules: |
-      **Maudite.** Allumée (une action, une fois par aube), pendant 10 minutes elle diffuse une lumière verte dans un rayon de 9 mètres : dans la lumière vous voyez les créatures invisibles et éthérées (*See Invisibility*), les illusions sont révélées, les portes secrètes deviennent visibles et les objets sont identifiés (*Identify*). **Chaque fois qu'elle est allumée, une créature à 9 mètres ou moins choisie par le MD meurt.** Utilisée comme focaliseur pour les sorts de nécromancie, leur DD augmente de 1.
-  SWGZmdmHfZAI0wzy:   # Lumière éternelle
+      **Maudite.** Allumée (activité **Allumer**, avec *See Invisibility* qui consomme l'utilisation quotidienne), pendant 10 minutes elle diffuse une lumière verte dans un rayon de 9 mètres : dans la lumière vous voyez les créatures invisibles et éthérées, les illusions sont révélées, les portes secrètes deviennent visibles et les objets sont identifiés (*Identify*). **Chaque fois qu'elle est allumée, une créature à 9 mètres ou moins choisie par le MD meurt.** Utilisée comme focaliseur pour les sorts de nécromancie, leur DD augmente de 1.
+    activities:
+      B6IC17PsgnBsiwkm: Allumer
+    effects:
+      lanternaLuceVerd: Lumière verte
+  SWGZmdmHfZAI0wzy:
+    # Lumière éternelle
     rules: |
-      Pas besoin de munitions : l'arc tire des flèches de lumière qui disparaissent après le coup. Contre les morts-vivants et les fiélons, il inflige 2d6 dégâts radiants supplémentaires. Dans l'obscurité, il diffuse une faible lumière rouge dans un rayon de 3 mètres.
-    activities: { dkzYOSdqVE0af8Xz: Contre morts-vivants et fiélons }
-  vFQdqXxhyPDXj6ps:   # Manteau de Savas
+      Pas besoin de munitions : l'arc tire des flèches de lumière qui disparaissent après le coup. Contre les morts-vivants et les fiélons, il inflige 2d6 dégâts radiants supplémentaires (activité **Contre morts-vivants et fiélons**). Dans l'obscurité, il diffuse une faible lumière rouge dans un rayon de 3 mètres (activité **Lumière rouge**).
+    activities: { dkzYOSdqVE0af8Xz: Contre morts-vivants et fiélons, PKj8mTTTaDayzRsh: Lumière rouge }
+    effects:
+      luceEternaRossa0: Lumière rouge
+  vFQdqXxhyPDXj6ps:
+    # Manteau de Savas
     rules: |
       Avantage aux tests de Dextérité (Discrétion) en milieu naturel. Vous comprenez et parlez toutes les langues (comme *Tongues*, permanent).
-  LFKBOB4bFDms7ts7:   # Flamebite
+  LFKBOB4bFDms7ts7:
+    # Flamebite
     rules: |
-      Par une action bonus, vous allumez ou éteignez la flamme. Allumée, elle inflige 2d6 dégâts de feu supplémentaires à chaque coup (activité **Flamme**) et diffuse une lumière vive dans un rayon de 12 mètres et une lumière faible sur 12 mètres de plus. Les armes forgées ou réparées avec le maillet deviennent magiques : le MD décide.
-    activities: { X4NHQb7uJl1ix3Kj: Flamme }
-  3ppYH4WQf4OoIFSV:   # Crâne d'obsidienne
+      Par une action bonus, vous allumez ou éteignez la flamme (activité **Allumer** : lumière vive dans un rayon de 12 mètres et faible sur 12 mètres de plus). Allumée, elle inflige 2d6 dégâts de feu supplémentaires à chaque coup (activité **Flamme**). Les armes forgées ou réparées avec le maillet deviennent magiques : le MD décide.
+    activities: { X4NHQb7uJl1ix3Kj: Flamme, yjN6sUfAM6fH1iLX: Allumer }
+    effects:
+      mordifiammaFuoco: Flamme
+  3ppYH4WQf4OoIFSV:
+    # Crâne d'obsidienne
     rules: |
       Indestructible. Une question par jour sur l'avenir, de n'importe qui et dans n'importe quelle langue (*Divination* sans composantes) : la réponse est sibylline mais toujours vraie.
-  9kxwiM7Gz8Xf0q8p:   # Vêtements de la connaissance
+  9kxwiM7Gz8Xf0q8p:
+    # Vêtements de la connaissance
     rules: |
       Seul un lanceur de sorts peut s'y harmoniser. Le bonus de +2 à la CA ne s'applique que si vous ne portez pas d'armure. Vous pouvez ignorer les composantes matérielles sans coût de vos sorts.
     effects: { f0o3Rb56bK71IqFl: Vêtements de la connaissance }
-  zGwiK0tndVPfIqnP:   # Natif
+  zGwiK0tndVPfIqnP:
+    # Natif
     effects: { nUk7ZkAhoH8NoRHr: Langue des Anciens }
 
   # Dons d'origine -----------------------------------------------------------------------------
@@ -73,6 +98,8 @@ documents:
 
       **Savoir du voile.** Vous avez l'avantage aux tests d'Intelligence (Religion) pour vous souvenir d'informations sur les morts-vivants, les fiélons et les cultes.
     activities: { ppzEepBBmec3DuFp: Marque, 42mF6AwBK2aJP5cq: Dégâts de la marque }
+    effects:
+      cacciatoreMarch0: Marqué
   nW5w5k8vDpSWeVdH:
     name: Pas de l'Explorateur
     description: |

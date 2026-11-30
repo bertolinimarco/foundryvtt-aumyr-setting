@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Spada Lunga. Forgiata nei livelli più bassi di Gherzul e intrisa della sua energia magica. Se viene effettuato un colpo critico, il suo potere sacrilego uccide istantaneamente qualsiasi creatura purchè essa sia mortale.</p>",
+      "value": "<p>Spada Lunga. Forgiata nei livelli più bassi di Gherzul e intrisa della sua energia magica. Se viene effettuato un colpo critico, il suo potere sacrilego uccide istantaneamente qualsiasi creatura purchè essa sia mortale.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Su un colpo critico contro una creatura mortale (non Costrutto, Non morto, Immondo o Celestiale), la creatura muore all'istante.</p>\n</aside>",
       "chat": ""
     },
     "source": {

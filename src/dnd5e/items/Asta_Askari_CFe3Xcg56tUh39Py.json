@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Verga/Bastone, Indistruttibile. Si tratta di una piccola asta in lega metallica intarsiata da motivi sconosciuti. Il bastone possiede due forme, una chiusa e l’altra aperta. In base alla sua grandezza assume funzioni diverse. Quando viene chiusa è lunga quaranta centimetri e può essere utilizzata in modo simile ad una torcia (si illumina ad una estremità). Aperta, diventa un’asta che può essere allungata fino a due metri, risultando utile in particolar modo quando si tratta di scalare una parete di roccia o superare altri ostacoli.</p>",
+      "value": "<p>Verga/Bastone, Indistruttibile. Si tratta di una piccola asta in lega metallica intarsiata da motivi sconosciuti. Il bastone possiede due forme, una chiusa e l’altra aperta. In base alla sua grandezza assume funzioni diverse. Quando viene chiusa è lunga quaranta centimetri e può essere utilizzata in modo simile ad una torcia (si illumina ad una estremità). Aperta, diventa un’asta che può essere allungata fino a due metri, risultando utile in particolar modo quando si tratta di scalare una parete di roccia o superare altri ostacoli.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Indistruttibile. <strong>Luce</strong>: chiusa, una punta emette luce intensa in un raggio di 6 metri e luce fioca per altri 6 metri, finché non la spegni. <strong>Asta allungabile</strong>: aperta, si allunga fino a 3 metri e si usa come una pertica.</p>\n</aside>",
       "chat": ""
     },
     "source": {
@@ -64,12 +64,18 @@
           "value": ""
         },
         "duration": {
-          "units": "inst",
+          "units": "perm",
           "expiry": null,
           "concentration": false,
           "override": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "astaLuceAskari00",
+            "uuid": null,
+            "level": {}
+          }
+        ],
         "flags": {},
         "range": {
           "units": "self",
@@ -82,7 +88,8 @@
             "units": "m"
           },
           "affects": {
-            "choice": false
+            "choice": false,
+            "type": "self"
           },
           "override": false,
           "prompt": true
@@ -188,7 +195,99 @@
     "proficient": null,
     "strength": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "astaLuceAskari00",
+      "name": "Luce",
+      "img": "icons/magic/light/explosion-star-glow-blue.webp",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "token.light.bright",
+            "value": 20,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "d2mjujs8qt7MO8xX",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.dim",
+            "value": 40,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "ownCGpiZvJD7VkqO",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.color",
+            "value": "#dfefff",
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "jVTOBwmUlBGgjoY5",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.alpha",
+            "value": 0.4,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "9nLWcMgDnvjEz1PP",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796052481365,
+        "modifiedTime": 1796052481365,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!CFe3Xcg56tUh39Py.astaLuceAskari00"
+    }
+  ],
   "ownership": {
     "default": 0,
     "lGsD2c8lZAS7O1Pr": 3
@@ -198,7 +297,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796051148283,
-    "modifiedTime": 1796051148284,
+    "modifiedTime": 1796052481365,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "compendiumSource": null,
     "duplicateSource": null,

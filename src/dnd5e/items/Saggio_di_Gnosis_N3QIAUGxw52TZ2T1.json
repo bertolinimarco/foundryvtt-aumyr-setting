@@ -107,11 +107,12 @@
       "revision": 1
     },
     "description": {
-      "value": "",
+      "value": "<p>Sono visti dalla popolazione come eroi, nel bene o nel male. Data la loro profonda visione della Conoscenza sono chiamati a svolgere il ruolo di consiglieri alla Confraternita. Non si conosce il numero esatto degli appartenenti a questo ordine esclusivo, ma il loro numero è in costante aumento, segno che ogni giorno potenti forze si muovono in segreto.</p>\n<p>Sono individui enigmatici. In alcune regionivengono adorati come veri e propri araldi divini, o Prescelti. A volte la loro natura li rende eremiti, schivi e poco propensi al contatto con altra gente. La Conoscenza offre loro molti poteri, paragonabili a quelli di potenti incantatori o grandiosi combattenti. Il loro destino segue quello degli eroi e degli eventi del mondo. C’è chi pensa che in realtà siano una casta segreta di Askari ritornati e intenzionati a modificare il tempo e gli eventi di Aumyr. Spesso invece sono solamente individui benedetti o maledetti da poteri che perfino loro a volte stentano a comprendere a fondo.</p>\n",
       "chat": ""
     },
     "identifier": "saggio-di-gnosis",
-    "startingEquipment": []
+    "startingEquipment": [],
+    "wealth": "50"
   },
   "effects": [],
   "sort": 0,

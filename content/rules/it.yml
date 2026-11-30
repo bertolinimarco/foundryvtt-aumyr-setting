@@ -5,44 +5,56 @@
 # Le descrizioni e i nomi italiani dei talenti stanno nei documenti stessi (src/dnd5e/items).
 
 documents:
-  CFe3Xcg56tUh39Py:   # Asta Askari
+  CFe3Xcg56tUh39Py:
+    # Asta Askari
     rules: |
-      Indistruttibile. **Luce**: chiusa, una punta emette luce intensa in un raggio di 6 metri e luce fioca per altri 6 metri, finché non la spegni. **Asta allungabile**: aperta, si allunga fino a 3 metri e si usa come una pertica.
-  aWuhFnijG5tvJBZl:   # Calice di Melian
+      Indistruttibile. **Luce**: chiusa, una punta emette luce intensa in un raggio di 6 metri e luce fioca per altri 6 metri (attività **Luce**: applica l'effetto al token; rimuovilo per spegnerla). **Asta allungabile**: aperta, si allunga fino a 3 metri e si usa come una pertica.
+  aWuhFnijG5tvJBZl:
+    # Calice di Melian
     rules: |
-      **Acqua benedetta**: con un'azione il Calice si riempie di acqua benedetta (una fiala), a volontà. Emana luce intensa in un raggio di 9 metri e fioca per altri 9 metri. *Raise Dead* si può usare una volta a settimana (ricarica l'uso a mano) e solo su un corpo morto da non più di un giorno. Per un devoto di Melian è un simbolo sacro. Se viene sconsacrato con un rituale sacrilego, i suoi poteri si invertono: decide il DM.
-  taLCvqwb3x3DBIQF:   # Dogma
+      **Acqua benedetta**: con un'azione il Calice si riempie di @UUID[Compendium.dnd5e.equipment24.Item.nshr9PBVyB03T7wB]{acqua benedetta} (una fiala), a volontà. Emana luce intensa in un raggio di 9 metri e fioca per altri 9 metri (attività **Luce**). *Raise Dead* si può usare una volta a settimana (ricarica l'uso a mano) e solo su un corpo morto da non più di un giorno. Per un devoto di Melian è un simbolo sacro. Se viene sconsacrato con un rituale sacrilego, i suoi poteri si invertono: decide il DM.
+  taLCvqwb3x3DBIQF:
+    # Dogma
     rules: |
       Non puoi essere addormentato dalla magia. Non subisci danni dal Soffio di un drago. Il campo di *Antimagic Field* è centrato su di te ma protegge solo te e una creatura a tua scelta entro 1,5 metri.
     effects: { WuGYdcjx7qaLo4tY: Dogma }
-  PUaiHLkCtvecPKkK:   # Frammenti dello Specchio
+  PUaiHLkCtvecPKkK:
+    # Frammenti dello Specchio
     rules: |
       Toccare una superficie riflettente con un frammento la trasforma in un portale per il Piano Inverso (*Plane Shift*, solo verso quel piano); il frammento si consuma. Chi torna dal Piano Inverso fa un tiro salvezza su Saggezza CD 15: se fallisce, subisce una follia a breve termine.
     activities: { dtvAEwIpb5dAbWxA: Ritorno dal Piano Inverso }
-  BlCWE9C2PKxSENyS:   # Guanti della Creazione
+  BlCWE9C2PKxSENyS:
+    # Guanti della Creazione
     rules: |
       *Mending* a volontà; *Stone Shape* e *Fabricate* una volta ciascuno per alba.
-  NI0l6TPjPRlv2PBF:   # Lama della Notte Profonda
+  NI0l6TPjPRlv2PBF:
+    # Lama della Notte Profonda
     rules: |
       Su un colpo critico contro una creatura mortale (non Costrutto, Non morto, Immondo o Celestiale), la creatura muore all'istante.
-  pFDGrIb3jgvEE7GR:   # Lanterna della Morte
+  pFDGrIb3jgvEE7GR:
+    # Lanterna della Morte
     rules: |
-      **Maledetta.** Accesa (un'azione, una volta per alba), per 10 minuti emana una luce verde in un raggio di 9 metri: nella luce vedi creature invisibili ed eteree (*See Invisibility*), le illusioni sono rivelate, le porte segrete visibili e gli oggetti identificati (*Identify*). **Ogni volta che viene accesa, una creatura entro 9 metri scelta dal DM muore.** Come focus per incantesimi di necromanzia, la CD aumenta di 1.
-  SWGZmdmHfZAI0wzy:   # Luce Eterna
+      **Maledetta.** Accesa (attività **Accendi**, insieme a *See Invisibility* che consuma l'uso giornaliero), per 10 minuti emana una luce verde in un raggio di 9 metri: nella luce vedi creature invisibili ed eteree, le illusioni sono rivelate, le porte segrete visibili e gli oggetti identificati (*Identify*). **Ogni volta che viene accesa, una creatura entro 9 metri scelta dal DM muore.** Come focus per incantesimi di necromanzia, la CD aumenta di 1.
+  SWGZmdmHfZAI0wzy:
+    # Luce Eterna
     rules: |
-      Non servono munizioni: l'arco scaglia frecce di luce che svaniscono dopo il colpo. Contro non morti e immondi infligge 2d6 danni radiosi extra. Al buio emana luce rossa fioca in un raggio di 3 metri.
+      Non servono munizioni: l'arco scaglia frecce di luce che svaniscono dopo il colpo. Contro non morti e immondi infligge 2d6 danni radiosi extra (attività **Contro non morti e immondi**). Al buio emana luce rossa fioca in un raggio di 3 metri (attività **Luce rossa**).
     activities: { dkzYOSdqVE0af8Xz: Contro non morti e immondi }
-  vFQdqXxhyPDXj6ps:   # Manto di Savas
+  vFQdqXxhyPDXj6ps:
+    # Manto di Savas
     rules: |
       Vantaggio alle prove di Destrezza (Furtività) in ambienti naturali. Comprendi e parli tutte le lingue (come *Tongues*, permanente).
-  LFKBOB4bFDms7ts7:   # Mordifiamma
+  LFKBOB4bFDms7ts7:
+    # Mordifiamma
     rules: |
-      Con un'azione bonus accendi o spegni la fiamma. Accesa, infligge 2d6 danni da fuoco extra a ogni colpo (attività **Fiamma**) ed emana luce intensa in un raggio di 12 metri e fioca per altri 12 metri. Le armi forgiate o riparate con il maglio diventano magiche: decide il DM.
+      Con un'azione bonus accendi o spegni la fiamma (attività **Accendi**: luce intensa in un raggio di 12 metri e fioca per altri 12). Accesa, infligge 2d6 danni da fuoco extra a ogni colpo (attività **Fiamma**). Le armi forgiate o riparate con il maglio diventano magiche: decide il DM.
     activities: { X4NHQb7uJl1ix3Kj: Fiamma }
-  3ppYH4WQf4OoIFSV:   # Teschio di Ossidiana
+  3ppYH4WQf4OoIFSV:
+    # Teschio di Ossidiana
     rules: |
       Indistruttibile. Una domanda al giorno sul futuro, da chiunque e in qualsiasi lingua (*Divination* senza componenti): la risposta è criptica ma sempre vera.
-  9kxwiM7Gz8Xf0q8p:   # Vesti della Conoscenza
+  9kxwiM7Gz8Xf0q8p:
+    # Vesti della Conoscenza
     rules: |
       Solo un incantatore può sintonizzarsi. Il bonus di +2 alla CA vale solo se non indossi armature. Puoi ignorare le componenti materiali senza costo dei tuoi incantesimi.
     effects: { f0o3Rb56bK71IqFl: Vesti della Conoscenza }

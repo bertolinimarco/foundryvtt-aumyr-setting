@@ -13,7 +13,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Calice di legno con bordo dorato superiore. Data la sua natura umile e semplice, è difficile distinguerlo da un comune calice per le funzioni clericali; ciò lo rende uno degli oggetti più rari e desiderati da schiere di avventurieri e devoti a Melian. Permette di creare acqua benedetta a volontà, e L’acqua se bevuta guarisce da ogni ferita o malattia. Se usata su un corpo morto lo rianima come sotto l’effetto di Rianimare Morti, purchè morto da non più di un giorno. Nelle mani di un adoratore di Melian può essere usato come reliquia sacra. Emana luce diurna in un raggio di dieci metri. Il Calice può anche essere utilizzato come focus necromantico, se opportunamente sconsacrato tramite un complesso rituale sacrilego. In questo caso, il suo potere si manifesta in senso opposto: l’acqua generata si trasforma in un veleno incolore che uccide ogni creatura che lo beve e ferisce chi lo tocca, in più il calice stesso acquista altri poteri ignoti ed oscuri.</p>",
+      "value": "<p>Calice di legno con bordo dorato superiore. Data la sua natura umile e semplice, è difficile distinguerlo da un comune calice per le funzioni clericali; ciò lo rende uno degli oggetti più rari e desiderati da schiere di avventurieri e devoti a Melian. Permette di creare acqua benedetta a volontà, e L’acqua se bevuta guarisce da ogni ferita o malattia. Se usata su un corpo morto lo rianima come sotto l’effetto di Rianimare Morti, purchè morto da non più di un giorno. Nelle mani di un adoratore di Melian può essere usato come reliquia sacra. Emana luce diurna in un raggio di dieci metri. Il Calice può anche essere utilizzato come focus necromantico, se opportunamente sconsacrato tramite un complesso rituale sacrilego. In questo caso, il suo potere si manifesta in senso opposto: l’acqua generata si trasforma in un veleno incolore che uccide ogni creatura che lo beve e ferisce chi lo tocca, in più il calice stesso acquista altri poteri ignoti ed oscuri.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p><strong>Acqua benedetta</strong>: con un'azione il Calice si riempie di acqua benedetta (una fiala), a volontà. Emana luce intensa in un raggio di 9 metri e fioca per altri 9 metri. <em>Raise Dead</em> si può usare una volta a settimana (ricarica l'uso a mano) e solo su un corpo morto da non più di un giorno. Per un devoto di Melian è un simbolo sacro. Se viene sconsacrato con un rituale sacrilego, i suoi poteri si invertono: decide il DM.</p>\n</aside>",
       "chat": ""
     },
     "source": {
@@ -246,6 +246,45 @@
           "requireIdentification": false,
           "requireMagic": false
         }
+      },
+      "EJsqj5NWiqZb9hOj": {
+        "_id": "EJsqj5NWiqZb9hOj",
+        "type": "utility",
+        "name": "Luce",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "choice": false
+          },
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "override": false,
+          "prompt": true
+        },
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "duration": {
+          "units": "perm",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "caliceLuceMelian",
+            "uuid": null,
+            "level": {}
+          }
+        ]
       }
     },
     "rarities": [
@@ -273,7 +312,99 @@
     "proficient": null,
     "strength": null
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "caliceLuceMelian",
+      "name": "Luce",
+      "img": "icons/magic/light/orb-lightbulb-gray.webp",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "token.light.bright",
+            "value": 30,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "lNWHGdgZWidUx8Bu",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.dim",
+            "value": 60,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "8op9hXOizStiBKFV",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.color",
+            "value": "#ffe28a",
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "zTWt00BDzpfvAccn",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "token.light.alpha",
+            "value": 0.4,
+            "type": "override",
+            "phase": "initial",
+            "priority": null,
+            "_id": "HTa3grsOZfyNHS1V",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796052481400,
+        "modifiedTime": 1796052481400,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!aWuhFnijG5tvJBZl.caliceLuceMelian"
+    }
+  ],
   "ownership": {
     "default": 0,
     "lGsD2c8lZAS7O1Pr": 3
@@ -283,7 +414,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796051148303,
-    "modifiedTime": 1796051148304,
+    "modifiedTime": 1796052481400,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "compendiumSource": null,
     "duplicateSource": null,

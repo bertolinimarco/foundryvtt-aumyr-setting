@@ -107,11 +107,12 @@
       "revision": 1
     },
     "description": {
-      "value": "",
+      "value": "<p>Soltanto pochi individui nascono con il Dono della Vita, un potere innato che consente loro di curare le ferite tramite il tocco e guarire dalle malattie in modo miracoloso. Costoro formano un gruppo scelto di protettori conosciuto come Luci di Melian. Si dice che i loro sensi possano avvertire il male in ogni sua manifestazione, così come zone di energia negativa, o alterazioni del velo della non-morte.</p>\n<p>Nati con capacità divine innate, sono quasi sempre avviati verso carriere clericali. Sono individui positivi, intenti a seguire un proprio cammino di fede. Nei villaggi di frontiera sono sempre i benvenuti per via della loro empatia e capacità di guarire le ferite. Educati fin da giovani, il loro destino si snoda verso molteplici strade, una volta raggiunta l’età adulta. Alcuni decidono di insediarsi in villaggi o città. Altri svolgono la carriera di avventurieri itineranti, decisi a portare il potere del Dono a chiunque incroci la loro strada.</p>\n",
       "chat": ""
     },
     "identifier": "luce-di-melian",
-    "startingEquipment": []
+    "startingEquipment": [],
+    "wealth": "50"
   },
   "effects": [],
   "sort": 0,

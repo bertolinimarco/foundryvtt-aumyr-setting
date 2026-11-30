@@ -107,11 +107,12 @@
       "revision": 1
     },
     "description": {
-      "value": "",
+      "value": "<p>I sacerdoti di Vel-Shar si definiscono Mietitori. Rappresentano e amministrano il volere della dea sul piano materiale. Essi nascondono spesso la loro identità e la loro appartenenza al culto, per insinuarsi in ranghi politici, militari o governativi.</p>\n<p>Data la natura del loro credo, spesso intraprendono carriere diverse, ma sempre legate agli ordini del Volere di Vel-Shar. Non tutti risultano essere solo fanatici di caos e distruzione. Altri preferiscono utilizzare le loro capacità per unirsi ad un gruppo di avventurieri in cerca di tesori e scoperte. Anche se Vel-Shar pretende disciplina e devozione assoluti, a volte i Mietitori abbandonano ogni dipendenza dal culto per inseguire la propria strada personale. Ciò li porta a divenire abili ladri o assassini, abili ad infiltrarsi tra le fila di una gilda e corrompere potenti, così come a sparire in mezzo alla folla, rubare tesori e altre attività poco lecite.</p>\n",
       "chat": ""
     },
     "identifier": "mietitore",
-    "startingEquipment": []
+    "startingEquipment": [],
+    "wealth": "50"
   },
   "effects": [],
   "sort": 0,

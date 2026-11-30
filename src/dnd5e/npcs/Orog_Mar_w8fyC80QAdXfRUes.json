@@ -517,7 +517,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>Il gigantesco orco Orog-Mar fu leader di un numeroso clan di orchi, goblin e altre creature delle montagne di Nordavind. Sconfitto da Beonur, i suoi discendenti giurarono vendetta contro tutta la popolazione della regione e delle aree circostanti, prefiggendosi l'obiettivo di ristabilire il Nordavind come pura zona selvaggia. La Società di Dorne tiene sotto controllo il numero degli orchi del clan di Orog-Mar e dei suoi luogotenenti, diretti discendenti del gigantesco orco. La presenza di numerosi indizi tra i villaggi e gli avventurieri hanno convinto la Società che Orog-Mar fu in realtà anche un potente mago, poteri senza i quali non poté riuscire a unire in un solo esercito diverse creature tra cui giganti, draghi bianchi e razze del sottosuolo delle montagne.</p>",
+        "value": "<p>Il gigantesco orco Orog-Mar fu leader di un numeroso clan di orchi, goblin e altre creature delle montagne di Nordavind. Sconfitto da @UUID[Compendium.aumyr.aumyr-lore-it.JournalEntry.p33BCZJ1D9bCAkHD.JournalEntryPage.010qYTXp9XvzMbxC]{Beonur}, i suoi discendenti giurarono vendetta contro tutta la popolazione della regione e delle aree circostanti, prefiggendosi l'obiettivo di ristabilire il Nordavind come pura zona selvaggia. La Società di Dorne tiene sotto controllo il numero degli orchi del clan di Orog-Mar e dei suoi luogotenenti, diretti discendenti del gigantesco orco. La presenza di numerosi indizi tra i villaggi e gli avventurieri hanno convinto la Società che Orog-Mar fu in realtà anche un potente mago, poteri senza i quali non poté riuscire a unire in un solo esercito diverse creature tra cui giganti, draghi bianchi e razze del sottosuolo delle montagne.</p>\n",
         "public": ""
       },
       "alignment": "Neutral",
@@ -1948,7 +1948,12 @@
   ],
   "effects": [],
   "folder": "5m4LZFiMlly25LrZ",
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/creatures.md"
+    }
+  },
   "sort": 200000,
   "ownership": {
     "default": 0,

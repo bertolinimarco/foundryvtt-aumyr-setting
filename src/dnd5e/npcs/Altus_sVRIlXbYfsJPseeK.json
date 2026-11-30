@@ -519,7 +519,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p><img src=\"modules/aumyr/assets/site/characters/altus.webp\" alt=\"Altus\"></p>\n<p>In molti credono che Altus sia il più potente umano conosciuto. Arcimago, Saggio di Gnosis e Prescelto di Normod, i suoi metodi inquisitori e conservatorilo hanno reso popolare tra incantatori, maghi e stregoni, al punto tale da farsi eleggere Membro Anziano del Circolo Interno della Confraternita. Conservatore, è convinto che il sapere magico debba essere utilizzato solo da pochi eletti.</p>\n<p>Nel 2231 EC Altus è solo un altro povero orfano umano al servizio di Quiron Zandar, un vecchio mago perverso. Dopo molti anni passati in territori estremi alla ricerca di rari ingredienti arcani, unanotte, un potente rituale arcano uccide Zandar e Altus riesce a salvarsi scappando dalla sua Torre Nascosta. Per molti anni diviene avventuriero vagabondo e offre i suoi servizi come mercenario. Le sue imprese volte all’ampliamento della conoscenza magica in tutte le direzioni lo fanno divenire Prescelto di Normod, cosa che allunga la sua vita ma raffredda il suo carattere.</p>\n<p>Altus è inflessibile e ligio a perseguire un proprio codice di condotta personale. Ha dedicato la propria esistenza nello studio degli enigmi della magia arcana e divina, finendo per credere che essa, in quanto emanazione del sapere antico, debba essere utilizzata e conosciuta solo da pochi eletti, in ampio contrasto con la dottrina di Normod.</p>",
+        "value": "<p><img src=\"modules/aumyr/assets/site/characters/altus.webp\" alt=\"Altus\"></p>\n<p>In molti credono che Altus sia il più potente umano conosciuto. Arcimago, Saggio di Gnosis e Prescelto di Normod, i suoi metodi inquisitori e conservatorilo hanno reso popolare tra incantatori, maghi e stregoni, al punto tale da farsi eleggere Membro Anziano del Circolo Interno della Confraternita. Conservatore, è convinto che il sapere magico debba essere utilizzato solo da pochi eletti.</p>\n<p>Nel 2231 EC Altus è solo un altro povero orfano umano al servizio di Quiron Zandar, un vecchio mago perverso. Dopo molti anni passati in territori estremi alla ricerca di rari ingredienti arcani, unanotte, un potente rituale arcano uccide Zandar e Altus riesce a salvarsi scappando dalla sua Torre Nascosta. Per molti anni diviene avventuriero vagabondo e offre i suoi servizi come mercenario. Le sue imprese volte all’ampliamento della conoscenza magica in tutte le direzioni lo fanno divenire Prescelto di Normod, cosa che allunga la sua vita ma raffredda il suo carattere.</p>\n<p>Altus è inflessibile e ligio a perseguire un proprio codice di condotta personale. Ha dedicato la propria esistenza nello studio degli enigmi della magia arcana e divina, finendo per credere che essa, in quanto emanazione del sapere antico, debba essere utilizzata e conosciuta solo da pochi eletti, in ampio contrasto con la dottrina di Normod.</p>\n",
         "public": ""
       },
       "alignment": "Neutral",
@@ -7838,7 +7838,7 @@
       },
       "system": {
         "description": {
-          "value": "<p>Una serie di paramenti arcani di grande pregio, spesso tessuti tramite la magia e donati come onorificenza a grandi maghi o incantatori. Data la loro natura arcana possono essere indossati solo da coloro che praticano la magia. Conferiscono un bonus alla difesa, rendendo difficile colpire chi li indossa. Permettono di ignorare l’uso di componenti materiali per il lancio gli incantesimi.</p>",
+          "value": "<p>Una serie di paramenti arcani di grande pregio, spesso tessuti tramite la magia e donati come onorificenza a grandi maghi o incantatori. Data la loro natura arcana possono essere indossati solo da coloro che praticano la magia. Conferiscono un bonus alla difesa, rendendo difficile colpire chi li indossa. Permettono di ignorare l’uso di componenti materiali per il lancio gli incantesimi.</p>\n<aside class=\"aumyr-callout aumyr-callout-rules\"><p class=\"aumyr-callout-title\">Regole</p><p>Solo un incantatore può sintonizzarsi. Il bonus di +2 alla CA vale solo se non indossi armature. Puoi ignorare le componenti materiali senza costo dei tuoi incantesimi.</p>\n</aside>",
           "chat": ""
         },
         "source": {
@@ -8058,7 +8058,12 @@
     }
   ],
   "folder": "RJGFnukMkNcLQsjd",
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/characters.md"
+    }
+  },
   "sort": 100000,
   "ownership": {
     "default": 0,
