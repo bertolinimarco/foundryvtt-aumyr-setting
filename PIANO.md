@@ -43,7 +43,7 @@
   - importando diari e scena con ID mantenuti, tutte le 178 note aprono la pagina giusta.
 
   Poi ho eliminato dal mondo quello che avevo importato per il test.
-- Nel repo restano asset v1 non più usati (banner, 20 mappe `*_ld`, circa 20 MB). Servono ancora solo `assets/maps/world-map-it-full.webp` e `assets/npcs/altus.webp`.
+- Ho eliminato 37 immagini v1 non più usate (circa 20 MB): le immagini arrivano dal sito al momento del build. Restano nel repo solo `assets/maps/world-map-it-full.webp` e `assets/npcs/altus.webp`.
 
 **Correzioni fatte nel repo del sito** (non committate)
 - `Silversone` corretto in `Silverstone` (IT/EN/FR).
