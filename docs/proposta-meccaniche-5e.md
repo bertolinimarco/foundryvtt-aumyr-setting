@@ -201,9 +201,13 @@ incantatori.*
 - Puoi lanciare **Identify** (SRD) una volta senza spendere slot, poi recuperi questo uso con un
   riposo lungo; puoi lanciarlo anche con i tuoi slot.
 - **Lingua degli Antichi.** Sai leggere, scrivere e parlare l'**Askari**, il linguaggio degli
-  Antichi.
+  Antichi. Le iscrizioni Askari si rivelano solo a chi conosce la lingua: vedi e puoi leggere testi
+  e scritte Askari (su rovine, Portali, Osservatori, manufatti) che a chi non la conosce appaiono
+  come semplici decorazioni o restano del tutto invisibili.
 - *Foundry*: avanzamento a scelta del trucchetto + concessione di Identify con 1 uso al riposo lungo;
-  lingua "Askari" aggiunta come lingua personalizzata (effetto sulle lingue del personaggio).
+  lingua "Askari" aggiunta come lingua personalizzata (effetto sulle lingue del personaggio). La
+  rivelazione delle scritte è narrativa: il DM decide cosa mostrare a chi conosce l'Askari (per
+  esempio con note o pagine dei diari visibili solo a quei giocatori).
 
 ### Testi e traduzioni
 
