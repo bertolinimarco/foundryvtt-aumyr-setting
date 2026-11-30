@@ -1,6 +1,7 @@
 import { MODULE_ID, registerSettings, initDefaultLanguage, contentLanguage, packLanguage } from "./settings.js";
 import { AumyrPanel } from "./panel.js";
 import { AumyrJournalSheet } from "./sheet.js";
+import { AumyrWelcome } from "./welcome.js";
 import { importContent, switchLanguage } from "./importer.js";
 
 Hooks.once("init", () => {
@@ -19,12 +20,16 @@ Hooks.once("init", () => {
   });
   game.modules.get(MODULE_ID).api = {
     openPanel: () => new AumyrPanel().render({ force: true }),
+    openWelcome: () => new AumyrWelcome().render({ force: true }),
     importContent,
     switchLanguage
   };
 });
 
-Hooks.once("ready", initDefaultLanguage);
+Hooks.once("ready", async () => {
+  await initDefaultLanguage();
+  AumyrWelcome.maybeShow();
+});
 
 /** Compendium sidebar: hide the compendiums of the other content languages, add the panel button */
 Hooks.on("renderCompendiumDirectory", (app, html) => {

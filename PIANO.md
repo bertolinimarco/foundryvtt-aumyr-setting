@@ -129,6 +129,7 @@
   - "La Tomba Perduta" e "Ladri nel buio" IT, e "Religion" FR, al livello di titolo giusto;
   - "Cubo delle Ere" e "Seme del Mondo" IT: ripristinata la frase della v1 accanto all'avviso "voce non completa".
 - Verificato in Foundry (EN): 12 compendi, 0 non validi, 64 documenti importati, schede senza errori, 88 link e nessuno rotto.
+- **Finestra di benvenuto** al primo avvio, una volta per mondo, solo al GM e solo se non ci sono contenuti Aumyr: cover, due righe di testo, lingua dei contenuti, "Importa Aumyr nel mondo" (tutto ciò che è disponibile per il sistema del mondo), "Non mostrare più", link al pannello. Verificata in Foundry: non si apre se ci sono già contenuti, si apre a mano, e chiudendola il mondo resta intatto.
 - Adventure per lingua: non la faccio. Il pannello offre già l'import in un clic, mantenendo ID e note, ed è più flessibile (scelta della lingua e di cosa importare).
 - Da segnalare: nella cronologia FR i titoli usano "CE" mentre il testo usa "EC".
 

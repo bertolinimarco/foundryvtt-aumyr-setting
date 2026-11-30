@@ -39,5 +39,12 @@
   "AUMYR.Panel.Switch.Done": "Aumyr: {count} documenti convertiti in {language}.",
   "AUMYR.Category.Overview": "Panoramica",
   "AUMYR.Packs.Lore": "Aumyr – Ambientazione",
-  "AUMYR.Folders.Almanac": "Almanacco"
+  "AUMYR.Folders.Almanac": "Almanacco",
+  "AUMYR.Welcome.Title": "Benvenuto su Aumyr",
+  "AUMYR.Welcome.Lead": "Un mondo fantasy pronto per le tue avventure.",
+  "AUMYR.Welcome.Text": "Regioni, città, divinità, società e mappe con le note già collegate: scegli la lingua dei contenuti e importali nel mondo con un clic. Puoi cambiare lingua o reimportare in qualsiasi momento dal Pannello Aumyr.",
+  "AUMYR.Welcome.Import": "Importa Aumyr nel mondo",
+  "AUMYR.Welcome.DontShow": "Non mostrare più",
+  "AUMYR.Welcome.Panel": "Pannello completo",
+  "AUMYR.Welcome.Later": "Non ora"
 }

@@ -1,0 +1,29 @@
+<section class="aumyr-welcome-body">
+  <img class="aumyr-welcome-cover" src="modules/{{module.id}}/assets/cover.webp" alt="Aumyr">
+
+  <p class="aumyr-welcome-lead">{{localize "AUMYR.Welcome.Lead"}}</p>
+  <p>{{localize "AUMYR.Welcome.Text"}}</p>
+
+  <div class="form-group">
+    <label for="aumyr-welcome-language">{{localize "AUMYR.Panel.Language.Label"}}</label>
+    <div class="form-fields">
+      <select id="aumyr-welcome-language" name="contentLanguage">
+        {{#each languages}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+    </div>
+    <p class="hint">{{localize "AUMYR.Panel.Language.Hint"}}</p>
+  </div>
+
+  <button type="button" class="aumyr-welcome-import" data-action="import">
+    <i class="fa-solid fa-file-import"></i> {{localize "AUMYR.Welcome.Import"}}
+  </button>
+  <p class="hint aumyr-welcome-kinds">{{kinds}}</p>
+
+  <footer class="aumyr-welcome-footer">
+    <label class="checkbox">
+      <input type="checkbox" name="hideNextTime" {{#if hideNextTime}}checked{{/if}}> {{localize "AUMYR.Welcome.DontShow"}}
+    </label>
+    <a data-action="panel">{{localize "AUMYR.Welcome.Panel"}}</a>
+    <button type="button" data-action="later">{{localize "AUMYR.Welcome.Later"}}</button>
+  </footer>
+</section>

@@ -27,7 +27,8 @@ I contenuti **non si scrivono in Foundry**: i diari si generano dal Markdown del
 - `content/system.yml`: compendi dnd5e per lingua. Statistiche da `src/dnd5e`, **nome e descrizione dal sito** (almanacco: items, backgrounds, creatures, characters; un documento si abbina al titolo italiano con lo stesso nome). Nomi delle cartelle per lingua.
 - `src/scenes`, `src/dnd5e/{items,npcs}`: dati esportati da Foundry (si modificano in Foundry + `npm run pull`).
 - `tools/build/`: generatore (`parse` → `render` → `ids` → `scenes` → `dist`).
-- `scripts/` (pannello, import, foglio diario), `styles/aumyr.css`, `templates/`, `lang/`.
+- `scripts/` (pannello, finestra di benvenuto, import, foglio diario), `styles/aumyr.css`, `templates/`, `lang/`.
+- Finestra di benvenuto (`scripts/welcome.js`): si apre una volta per mondo al GM se non ci sono contenuti Aumyr importati; setting di mondo `aumyr.welcomeDone`. Si riapre con `game.modules.get("aumyr").api.openWelcome()`.
 
 ## Flussi di lavoro
 

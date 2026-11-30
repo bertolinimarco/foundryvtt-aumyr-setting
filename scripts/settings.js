@@ -13,6 +13,13 @@ export function registerSettings() {
     default: "en",
     onChange: rerender
   });
+  // Welcome window: shown once per world (until content is imported or the GM hides it)
+  game.settings.register(MODULE_ID, "welcomeDone", {
+    scope: "world",
+    config: false,
+    type: Boolean,
+    default: false
+  });
   game.settings.register(MODULE_ID, "hideOtherLanguages", {
     scope: "world",
     config: false,
