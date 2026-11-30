@@ -1,14 +1,14 @@
 import { MODULE_ID } from "./settings.js";
 
 /**
- * What can be imported. Language-specific kinds have one compendium per language
- * (aumyr-<kind>-<lang>), the others a single one (aumyr-<kind>) bound to a game system.
+ * What can be imported: one compendium per language (aumyr-<kind>-<lang>). Items and NPCs exist
+ * only in worlds of their game system (dnd5e), where Foundry loads their compendiums.
  */
 export const KINDS = {
   lore: { perLanguage: true, label: "AUMYR.Panel.Kinds.Lore" },
   maps: { perLanguage: true, label: "AUMYR.Panel.Kinds.Maps" },
-  items: { perLanguage: false, label: "AUMYR.Panel.Kinds.Items" },
-  npcs: { perLanguage: false, label: "AUMYR.Panel.Kinds.NPCs" }
+  items: { perLanguage: true, label: "AUMYR.Panel.Kinds.Items" },
+  npcs: { perLanguage: true, label: "AUMYR.Panel.Kinds.NPCs" }
 };
 
 /** @returns {CompendiumCollection|undefined} the compendium of a kind (undefined if not usable here) */
@@ -69,15 +69,17 @@ export function importedContent() {
   const add = (doc, kind) => {
     const lang = doc.getFlag(MODULE_ID, "lang");
     if ( !lang ) return;
-    out[lang] ??= { lore: 0, maps: 0 };
+    out[lang] ??= { lore: 0, maps: 0, items: 0, npcs: 0 };
     out[lang][kind]++;
   };
   for ( const j of game.journal ) add(j, "lore");
   for ( const s of game.scenes ) add(s, "maps");
+  for ( const i of game.items ) add(i, "items");
+  for ( const a of game.actors ) add(a, "npcs");
   return out;
 }
 
-/** Re-import in `lang` every language-specific kind that is already in the world */
+/** Re-import in `lang` every kind that is already in the world */
 export async function switchLanguage(lang) {
   const kinds = new Set();
   for ( const counts of Object.values(importedContent()) ) {

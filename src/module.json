@@ -22,30 +22,7 @@
       "discord": "devberto"
     }
   ],
-  "packs": [
-    {
-      "name": "aumyr-items",
-      "label": "Aumyr – Oggetti D&D 5e (IT)",
-      "path": "packs/aumyr-items",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e"
-    },
-    {
-      "name": "aumyr-npcs",
-      "label": "Aumyr – Personaggi D&D 5e (IT)",
-      "path": "packs/aumyr-npcs",
-      "type": "Actor",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e"
-    }
-  ],
+  "packs": [],
   "url": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting",
   "manifest": "(set by the build)",
   "download": "(set by the build)",

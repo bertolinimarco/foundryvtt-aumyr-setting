@@ -38,5 +38,6 @@
   "AUMYR.Panel.Switch.Confirm": "Replace the Aumyr journals and maps of this world with the {language} version? Changes made to those documents will be lost; ownership and ids stay the same.",
   "AUMYR.Panel.Switch.Done": "Aumyr: {count} documents converted to {language}.",
   "AUMYR.Category.Overview": "Overview",
-  "AUMYR.Packs.Lore": "Aumyr – Setting"
+  "AUMYR.Packs.Lore": "Aumyr – Setting",
+  "AUMYR.Folders.Almanac": "Almanac"
 }

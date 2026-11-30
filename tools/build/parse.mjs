@@ -66,7 +66,7 @@ const hasText = lines => {
  * options can be applied to every translation: { pages, inline, single, exclude } → Set of "i" / "i.j"
  */
 export function resolveOptions(tree, cfg = {}) {
-  const out = { whole: !!cfg.whole };
+  const out = { whole: !!cfg.whole, split: !!cfg.split };
   for ( const kind of ["pages", "inline", "single", "exclude"] ) {
     const wanted = new Set(cfg[kind] ?? []);
     const found = new Set();
@@ -91,6 +91,10 @@ export function planPages(tree, opts = {}) {
   const categories = [];
   tree.children.forEach((h2, i) => {
     if ( match("exclude", [i]) ) return;
+    if ( opts.split ) {
+      pages.push({ main: [i], parts: [{ path: [i], deep: true, heading: false }], category: null });
+      return;
+    }
     if ( match("pages", [i]) ) {
       pages.push({ main: [i], parts: [{ path: [i], deep: true, heading: false }], category: null });
       return;

@@ -38,5 +38,6 @@
   "AUMYR.Panel.Switch.Confirm": "Remplacer les journaux et cartes Aumyr de ce monde par la version en {language} ? Les modifications apportées à ces documents seront perdues ; permissions et identifiants restent inchangés.",
   "AUMYR.Panel.Switch.Done": "Aumyr : {count} documents convertis en {language}.",
   "AUMYR.Category.Overview": "Aperçu",
-  "AUMYR.Packs.Lore": "Aumyr – Univers"
+  "AUMYR.Packs.Lore": "Aumyr – Univers",
+  "AUMYR.Folders.Almanac": "Almanach"
 }

@@ -4,6 +4,7 @@
  */
 import fs from "node:fs/promises";
 import path from "node:path";
+import YAML from "yaml";
 import * as C from "./config.mjs";
 
 const LINKED = ["scripts", "styles", "templates", "lang", "assets", "packs"];
@@ -23,6 +24,22 @@ export async function buildManifest(version = C.PACKAGE.version) {
         label: `${i18n[key] ?? `Aumyr ${kind}`} (${LANG_CODE(lang)})`,
         path: `packs/${C.packName(kind, lang)}`,
         type: kind === "lore" ? "JournalEntry" : "Scene",
+        ownership: own,
+        flags: { aumyr: { lang } }
+      });
+    }
+  }
+  // Game-system compendiums (content/system.yml), one per language
+  const system = YAML.parse(await fs.readFile(path.join(C.ROOT, "content/system.yml"), "utf8"));
+  for ( const [kind, pack] of Object.entries(system.packs) ) {
+    for ( const { lang } of C.LANGUAGES ) {
+      const i18n = JSON.parse(await fs.readFile(path.join(C.ROOT, "lang", `${lang}.json`), "utf8"));
+      languagePacks.push({
+        name: C.packName(kind, lang),
+        label: `Aumyr – ${i18n[pack.label] ?? kind} D&D 5e (${LANG_CODE(lang)})`,
+        path: `packs/${C.packName(kind, lang)}`,
+        type: pack.type,
+        system: system.system,
         ownership: own,
         flags: { aumyr: { lang } }
       });

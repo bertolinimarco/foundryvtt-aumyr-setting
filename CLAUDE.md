@@ -11,7 +11,7 @@ I contenuti **non si scrivono in Foundry**: i diari si generano dal Markdown del
 - Node 24 (`.nvmrc`). `npm ci` per installare.
 - `npm run check`: genera tutto senza LevelDB, segnala lingue non allineate, link rotti, ID nuovi non committati; esce con 1 se ci sono avvisi. Report in `build/report.json`.
 - `npm run build`: genera `packs/` (LevelDB), `assets/site/` (immagini webp dal sito), `dist/` (modulo installabile) e aggiorna `content/ids.json`. **Va lanciato con il mondo Foundry chiuso**: Foundry tiene aperti i LevelDB.
-- `npm run pull [-- <compendio>]`: riporta in `src/` le modifiche fatte in Foundry a `aumyr-maps-it`, `aumyr-items`, `aumyr-npcs`.
+- `npm run pull [-- <compendio>]`: riporta in `src/` le modifiche fatte in Foundry a `aumyr-maps-it`, `aumyr-items-it`, `aumyr-npcs-it`.
 - `npm run compare`: confronta il lore generato con i compendi v1 (`src/legacy`).
 - `npm run build:legacy`: ultima release del vecchio pacchetto `foundryvtt-aumyr-it` (vedi `legacy/README.md`).
 - Sviluppo: `~/Documents/FoundryVTT/Data/modules/aumyr` è un symlink a `dist/`. Modifiche a `scripts/`, `styles/`, `templates/` si vedono ricaricando la pagina; a manifest o compendi serve chiudere e rilanciare il mondo.
@@ -24,6 +24,7 @@ I contenuti **non si scrivono in Foundry**: i diari si generano dal Markdown del
 - `content/ids.json`: ID stabili dei documenti (chiave strutturale → ID). **Si committa sempre**: un ID che cambia rompe note, link e documenti già importati dagli utenti.
 - `content/legacy.yml`: rinomine e reindirizzamenti rispetto alla v1.
 - `content/scenes.yml`: nomi e immagini di sfondo delle scene per lingua.
+- `content/system.yml`: compendi dnd5e per lingua. Statistiche da `src/dnd5e`, **nome e descrizione dal sito** (almanacco: items, backgrounds, creatures, characters; un documento si abbina al titolo italiano con lo stesso nome). Nomi delle cartelle per lingua.
 - `src/scenes`, `src/dnd5e/{items,npcs}`: dati esportati da Foundry (si modificano in Foundry + `npm run pull`).
 - `tools/build/`: generatore (`parse` → `render` → `ids` → `scenes` → `dist`).
 - `scripts/` (pannello, import, foglio diario), `styles/aumyr.css`, `templates/`, `lang/`.
@@ -45,9 +46,10 @@ Regole:
 - Ancore nei link: `{#ancora}` esplicite sono supportate se servono.
 
 ### Mappe, note, oggetti, PNG
-1. In Foundry sblocca il compendio (`aumyr-maps-it`, `aumyr-items`, `aumyr-npcs`) e modifica.
+1. In Foundry sblocca il compendio IT (`aumyr-maps-it`, `aumyr-items-it`, `aumyr-npcs-it`) e modifica statistiche, attività, immagini, posizioni delle note.
 2. Chiudi il mondo, `npm run pull`, controlla `git diff`, committa.
-Le scene si modificano solo nella versione IT: EN/FR si rigenerano da quella con `content/scenes.yml`.
+Si modifica solo la versione IT: EN/FR si rigenerano da quella. Nomi e descrizioni di oggetti e PNG invece si cambiano **nel sito** (almanacco), non in Foundry: il build li sovrascrive.
+Un oggetto nuovo: crealo in `aumyr-items-it` con lo stesso nome del suo titolo nell'almanacco IT (o aggiungilo a `describedBy` in `content/system.yml`).
 La mappa del mondo IT è in `assets/maps/world-map-it-full.webp` (le note sono posizionate su quella); le altre immagini arrivano dal sito.
 
 ### Nuova lingua

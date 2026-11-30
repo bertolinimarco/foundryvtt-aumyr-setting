@@ -18,6 +18,7 @@ import { createIdRegistry } from "./ids.mjs";
 import { convertImages } from "./assets.mjs";
 import { loadSceneSources, buildScenes } from "./scenes.mjs";
 import { writeDist } from "./dist.mjs";
+import { loadSystemSources, buildSystemPacks } from "./system.mjs";
 
 const { values: args } = parseArgs({ options: { lang: { type: "string" }, "no-pack": { type: "boolean" }, check: { type: "boolean" } } });
 const languages = C.LANGUAGES.filter(l => !args.lang || l.lang === args.lang);
@@ -68,6 +69,8 @@ for ( const [name, key] of Object.entries(ids.bridge.redirects ?? {}) ) {
 }
 const sceneConfig = YAML.parse(await fs.readFile(path.join(C.ROOT, "content/scenes.yml"), "utf8"));
 const sceneSources = await loadSceneSources();
+const systemConfig = YAML.parse(await fs.readFile(path.join(C.ROOT, "content/system.yml"), "utf8"));
+const systemSources = await loadSystemSources(systemConfig);
 
 /** Write a pack as JSON (build/json) and LevelDB (packs/) */
 async function writePack(pack, docs) {
@@ -164,6 +167,17 @@ for ( const lang of languages ) {
     return { url: `${C.SITE_URL}${url.pathname}${url.hash}` };
   };
 
+  /** Markdown renderer for a website file: links resolved from that file, images copied into the module */
+  const rendererFor = source => createRenderer({
+    link: resolveLink(source),
+    image: src => {
+      if ( !src?.startsWith("/images/") ) return src;
+      const file = `${path.basename(src, path.extname(src))}.webp`;
+      images.push({ input: path.join(C.SITE_DIR, ".vuepress/public", src), output: path.join(C.OUT_ASSETS, file), width: 2000 });
+      return C.assetPath(file);
+    }
+  });
+
   // Documents
   const docs = [];
   for ( const [k, f] of Object.entries(structure.folders) ) {
@@ -173,15 +187,7 @@ for ( const lang of languages ) {
   }
   for ( const plan of plans ) {
     const { tree, sources } = plan.local;
-    const renderer = createRenderer({
-      link: resolveLink(plan.cfg.source),
-      image: src => {
-        if ( !src?.startsWith("/images/") ) return src;
-        const file = `${path.basename(src, path.extname(src))}.webp`;
-        images.push({ input: path.join(C.SITE_DIR, ".vuepress/public", src), output: path.join(C.OUT_ASSETS, file), width: 2000 });
-        return C.assetPath(file);
-      }
-    });
+    const renderer = rendererFor(plan.cfg.source);
     const e = plan.entryId;
     const categories = plan.categories.map((i, n) => ({
       _id: plan.categoryIds[i], name: nodeAt(tree, [i]).text, sort: (n + 1) * 1000, flags: {},
@@ -220,6 +226,19 @@ for ( const lang of languages ) {
     + (lang === C.REFERENCE ? "" : `, ${translated}/${coverage.pages} translated (${Math.round(translated / coverage.pages * 100)}%)`));
   report[lang.lang] = { pages: coverage.pages, translated, fallback: coverage.fallback };
 
+  // Game-system compendiums of this language
+  const systems = await buildSystemPacks({
+    config: systemConfig, sources: systemSources, lang, read: readSource, renderer: rendererFor,
+    lookup: (file, heading) => linkIndex.get(`${file.toLowerCase()}#${slugify(heading)}`) ?? null,
+    warn: msg => warn(lang.lang, msg)
+  });
+  for ( const [kind, r] of Object.entries(systems) ) {
+    const name = C.packName(kind, lang.lang);
+    await writePack(name, r.docs);
+    console.log(`${name}: ${r.total} documents` + (lang === C.REFERENCE ? "" : `, ${r.translated}/${r.total} translated`));
+    report[lang.lang][kind] = { total: r.total, translated: r.translated, fallback: r.fallback };
+  }
+
   // Scenes of this language
   const scenePack = C.packName(sceneConfig.pack, lang.lang);
   const scenes = buildScenes({ sources: sceneSources, config: sceneConfig, lang: lang.lang,
@@ -229,16 +248,6 @@ for ( const lang of languages ) {
   await writePack(scenePack, scenes);
   const notes = scenes.reduce((n, d) => n + (d.notes?.length ?? 0), 0);
   console.log(`${scenePack}: ${scenes.filter(d => d._key.startsWith("!scenes!")).length} scenes, ${notes} notes`);
-}
-
-// 3. System packs (dnd5e data exported from Foundry, compiled as they are) ------------------
-if ( !args["no-pack"] ) {
-  for ( const [name, dir] of Object.entries(structure.systemPacks ?? {}) ) {
-    const packDir = path.join(C.OUT_PACKS, name);
-    await fs.rm(packDir, { recursive: true, force: true });
-    await compilePack(path.join(C.ROOT, dir), packDir, { log: false });
-    console.log(`${name}: compiled from ${dir}`);
-  }
 }
 
 // 4. Images, ids, report ---------------------------------------------------------------------

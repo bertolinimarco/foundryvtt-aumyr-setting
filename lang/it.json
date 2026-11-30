@@ -38,5 +38,6 @@
   "AUMYR.Panel.Switch.Confirm": "Sostituire diari e mappe Aumyr del mondo con la versione in {language}? Le modifiche fatte a quei documenti andranno perse; permessi e ID restano invariati.",
   "AUMYR.Panel.Switch.Done": "Aumyr: {count} documenti convertiti in {language}.",
   "AUMYR.Category.Overview": "Panoramica",
-  "AUMYR.Packs.Lore": "Aumyr – Ambientazione"
+  "AUMYR.Packs.Lore": "Aumyr – Ambientazione",
+  "AUMYR.Folders.Almanac": "Almanacco"
 }

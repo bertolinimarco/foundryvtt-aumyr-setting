@@ -33,7 +33,7 @@ export class AumyrPanel extends HandlebarsApplicationMixin(ApplicationV2) {
         count: index?.size ?? 0 };
     }));
     const importedRows = Object.entries(imported).map(([l, c]) => ({
-      lang: l, label: LANGUAGES[l] ?? l, lore: c.lore, maps: c.maps, current: l === lang
+      lang: l, label: LANGUAGES[l] ?? l, lore: c.lore, maps: c.maps, items: c.items, npcs: c.npcs, current: l === lang
     }));
     return {
       module: game.modules.get(MODULE_ID),

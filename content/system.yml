@@ -1,0 +1,42 @@
+# Game-system compendiums (one copy per language).
+# Statistics come from src/<system>/... (edited in Foundry, `npm run pull`); name and description
+# come from the website, so they are translated like the journals.
+
+system: dnd5e
+
+packs:
+  items:
+    source: src/dnd5e/items
+    type: Item
+    label: AUMYR.Packs.Items
+    field: system.description.value
+  npcs:
+    source: src/dnd5e/npcs
+    type: Actor
+    label: AUMYR.Packs.NPCs
+    field: system.details.biography.value
+
+# Website files that describe items and characters: a document is matched with the
+# Italian heading that has its name (e.g. "### Asta Askari", "## Mietitore").
+sources:
+  - almanac/items.md
+  - almanac/backgrounds.md
+  - almanac/creatures.md
+  - almanac/characters.md
+
+# Documents described somewhere else (Italian document name → Italian heading in a file)
+describedBy:
+  Marchio: { section: "society/README.md", heading: "Il Marchio" }
+  Nativo: { link: "society/README.md", heading: "Nativi", names: { it: Nativo, en: Native, fr: Natif } }
+
+# Folder names per language (folder id → names)
+folders:
+  ZIFMLpvb7AvB4bi2: { it: Oggetti, en: Items, fr: Objets }
+  0QMzw1FmP6jzykb6: { it: Background, en: Backgrounds, fr: Historiques }
+  bJGuMGW6bHY5vG6c: { it: Specie, en: Species, fr: Espèces }
+  vDPTuJgrgshNnOIp: { it: Nativo, en: Native, fr: Natif }
+  dZGINz7OxKfIZnLW: { it: Nativo – Privilegi, en: Native – Features, fr: Natif – Aptitudes }
+  RJGFnukMkNcLQsjd: { it: Personaggi, en: Characters, fr: Personnages }
+  PjEPAItUtRXQSEqC: { it: Creature, en: Creatures, fr: Créatures }
+  peQR2zSAYggr5lUa: { it: Esterni, en: Outsiders, fr: Extérieurs }
+  5m4LZFiMlly25LrZ: { it: Mostri, en: Monsters, fr: Monstres }

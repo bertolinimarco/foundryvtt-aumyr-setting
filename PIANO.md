@@ -119,6 +119,19 @@
 4. Tag `legacy-v1.1.0`: il `module.json` nella radice punta già al suo zip.
 5. Tag `v2.0.0`. La versione è già 2.0.0, quindi niente `npm version` per la prima release.
 
+**Fase 8 (in corso)**
+- Almanacco nei diari, cartella "Almanacco": personaggi, creature, oggetti, background (`split: true`, una pagina per background), idee per avventure, Figure, più "Benvenuti su Aumyr". In tutto 28 diari e 459 pagine, IT, EN e FR al 100%.
+- Oggetti e PNG per lingua (`aumyr-items-*`, `aumyr-npcs-*`, configurati in `content/system.yml`): statistiche da `src/dnd5e`, nome e descrizione dall'almanacco del sito. Tradotti al 100%. Le azioni dei PNG restano in inglese, come nell'SRD.
+- Pannello: il cambio lingua converte anche oggetti e PNG importati.
+- Correzioni nel sito:
+  - date EN da "EC" a "CE";
+  - nomi dei background EN presi dalla società EN;
+  - "La Tomba Perduta" e "Ladri nel buio" IT, e "Religion" FR, al livello di titolo giusto;
+  - "Cubo delle Ere" e "Seme del Mondo" IT: ripristinata la frase della v1 accanto all'avviso "voce non completa".
+- Verificato in Foundry (EN): 12 compendi, 0 non validi, 64 documenti importati, schede senza errori, 88 link e nessuno rotto.
+- Adventure per lingua: non la faccio. Il pannello offre già l'import in un clic, mantenendo ID e note, ed è più flessibile (scelta della lingua e di cosa importare).
+- Da segnalare: nella cronologia FR i titoli usano "CE" mentre il testo usa "EC".
+
 ## 1. Situazione attuale
 
 **Il modulo**

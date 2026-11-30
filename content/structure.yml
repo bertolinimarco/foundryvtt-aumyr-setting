@@ -10,6 +10,7 @@
 # Per-file options (they reference the ITALIAN heading text; other languages are
 # aligned by position, so translations never need to repeat them):
 #   whole:  true          the whole file is a single page
+#   split:  true          every "## Section" is a page (files without "### " headings)
 #   pages:  [heading]     make this ## (or ### inside an inlined ##) its own page
 #   inline: [heading]     keep this ## and its ### children in the first page
 #   single: [heading]     this ## becomes ONE page that includes its ### children
@@ -19,15 +20,13 @@
 
 pack: lore
 
-# System-specific packs: data exported from Foundry, compiled as is (pack name: source folder)
-systemPacks:
-  aumyr-items: src/dnd5e/items
-  aumyr-npcs: src/dnd5e/npcs
 folders:
   world: { key: AUMYR.Folders.World, sort: 100 }
   topics: { key: AUMYR.Folders.Topics, sort: 200 }
+  almanac: { key: AUMYR.Folders.Almanac, sort: 300 }
 
 entries:
+  - source: welcome.md
   - source: geography/README.md
     folder: world
     inline: [Confini]
@@ -60,3 +59,16 @@ entries:
   - source: chronology/README.md
     folder: topics
     whole: true
+  - source: almanac/characters.md
+    folder: almanac
+  - source: almanac/creatures.md
+    folder: almanac
+  - source: almanac/items.md
+    folder: almanac
+  - source: almanac/backgrounds.md
+    folder: almanac
+    split: true
+  - source: almanac/adventures.md
+    folder: almanac
+  - source: almanac/figures.md
+    folder: almanac

@@ -5,7 +5,8 @@
  *   npm run pull -- aumyr-items  only some of them
  *
  * Lore journals are generated from the website and cannot be pulled: edit the Markdown instead.
- * Scenes are pulled from the Italian compendium, the other languages are rebuilt from it.
+ * Scenes, items and NPCs are pulled from the Italian compendiums, the other languages are rebuilt
+ * from them. Names and descriptions of items and NPCs come from the website (content/system.yml).
  */
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -15,8 +16,8 @@ import { OUT_PACKS, ROOT } from "./build/config.mjs";
 
 const PULLABLE = {
   "aumyr-maps-it": "src/scenes",
-  "aumyr-items": "src/dnd5e/items",
-  "aumyr-npcs": "src/dnd5e/npcs"
+  "aumyr-items-it": "src/dnd5e/items",
+  "aumyr-npcs-it": "src/dnd5e/npcs"
 };
 
 const requested = process.argv.slice(2);
