@@ -116,7 +116,7 @@ previsto dalle regole 2024 per i background personalizzati.
 | Luce di Melian | Cos, Sag, Car | Dono della Vita | Medicina, Intuizione | Borsa da erborista |
 | Maestro Costruttore | For, Cos, Int | Occhio del Costruttore | Indagare, Storia | Arnesi da muratore |
 | Mietitore | Des, Sag, Car | Volere di Vel-Shar | Inganno, Religione | Trucchi per il camuffamento |
-| Saggio di Gnosis | Int, Sag, Car | La Conoscenza | Arcano, Intuizione | Forniture da calligrafo |
+| Saggio di Gnosis | Int, Sag, Car | La Conoscenza (include la lingua Askari) | Arcano, Intuizione | Forniture da calligrafo |
 
 ## Talenti d'origine di Aumyr
 
@@ -200,7 +200,10 @@ incantatori.*
   Saggezza o Carisma, a scelta, è la caratteristica per gli incantesimi di questo talento).
 - Puoi lanciare **Identify** (SRD) una volta senza spendere slot, poi recuperi questo uso con un
   riposo lungo; puoi lanciarlo anche con i tuoi slot.
-- *Foundry*: avanzamento a scelta del trucchetto + concessione di Identify con 1 uso al riposo lungo.
+- **Lingua degli Antichi.** Sai leggere, scrivere e parlare l'**Askari**, il linguaggio degli
+  Antichi.
+- *Foundry*: avanzamento a scelta del trucchetto + concessione di Identify con 1 uso al riposo lungo;
+  lingua "Askari" aggiunta come lingua personalizzata (effetto sulle lingue del personaggio).
 
 ### Testi e traduzioni
 
