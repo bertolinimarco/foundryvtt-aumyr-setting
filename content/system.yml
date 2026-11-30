@@ -40,3 +40,11 @@ folders:
   PjEPAItUtRXQSEqC: { it: Creature, en: Creatures, fr: Créatures }
   peQR2zSAYggr5lUa: { it: Esterni, en: Outsiders, fr: Extérieurs }
   5m4LZFiMlly25LrZ: { it: Mostri, en: Monsters, fr: Monstres }
+
+# Descriptive sheets created automatically for every section of these files that has no sheet
+# yet (no statistics, no activities: mechanics are added later in Foundry and then kept).
+# `folder` is the parent folder; with `subfolders: true` each "## Section" gets its own folder.
+stubs:
+  - { kind: items, source: almanac/items.md, folder: ZIFMLpvb7AvB4bi2, skip: [Le Figure] }   # a card deck: content/cards.yml
+  - { kind: npcs, source: almanac/characters.md, folder: RJGFnukMkNcLQsjd, subfolders: true }
+  - { kind: npcs, source: almanac/creatures.md, folder: PjEPAItUtRXQSEqC }

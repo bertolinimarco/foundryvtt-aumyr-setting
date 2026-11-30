@@ -1,0 +1,11 @@
+# Card decks (Foundry "Cards" documents, any game system), one compendium per language.
+# Every "### NN - Name" of the source file is a card: NN is its value, the picture right before the
+# heading is its face, the section text (with the "Effetti" details) is the card text.
+# The deck description is the text of the "## " section before the cards.
+
+pack: cards
+
+decks:
+  - key: figures
+    source: almanac/figures.md
+    back: assets/logo-aumyr.svg

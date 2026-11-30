@@ -20,7 +20,7 @@ export class AumyrPanel extends HandlebarsApplicationMixin(ApplicationV2) {
   };
 
   /** Kinds ticked for import, kept across re-renders */
-  #selected = new Set(["lore", "maps"]);
+  #selected = new Set(["lore", "maps", "cards"]);
 
   /** @override */
   async _prepareContext() {
@@ -33,7 +33,7 @@ export class AumyrPanel extends HandlebarsApplicationMixin(ApplicationV2) {
         count: index?.size ?? 0 };
     }));
     const importedRows = Object.entries(imported).map(([l, c]) => ({
-      lang: l, label: LANGUAGES[l] ?? l, lore: c.lore, maps: c.maps, items: c.items, npcs: c.npcs, current: l === lang
+      lang: l, label: LANGUAGES[l] ?? l, lore: c.lore, maps: c.maps, cards: c.cards, items: c.items, npcs: c.npcs, current: l === lang
     }));
     return {
       module: game.modules.get(MODULE_ID),

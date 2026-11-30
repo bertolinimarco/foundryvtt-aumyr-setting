@@ -43,10 +43,10 @@
   <fieldset>
     <legend>{{localize "AUMYR.Panel.Imported.Legend"}}</legend>
     <table class="aumyr-imported">
-      <thead><tr><th></th><th>{{localize "AUMYR.Panel.Kinds.Lore"}}</th><th>{{localize "AUMYR.Panel.Kinds.Maps"}}</th><th>{{localize "AUMYR.Panel.Kinds.Items"}}</th><th>{{localize "AUMYR.Panel.Kinds.NPCs"}}</th></tr></thead>
+      <thead><tr><th></th><th>{{localize "AUMYR.Panel.Kinds.Lore"}}</th><th>{{localize "AUMYR.Panel.Kinds.Maps"}}</th><th>{{localize "AUMYR.Panel.Kinds.Cards"}}</th><th>{{localize "AUMYR.Panel.Kinds.Items"}}</th><th>{{localize "AUMYR.Panel.Kinds.NPCs"}}</th></tr></thead>
       <tbody>
         {{#each imported}}
-        <tr class="{{#if current}}current{{/if}}"><td>{{label}}</td><td>{{lore}}</td><td>{{maps}}</td><td>{{items}}</td><td>{{npcs}}</td></tr>
+        <tr class="{{#if current}}current{{/if}}"><td>{{label}}</td><td>{{lore}}</td><td>{{maps}}</td><td>{{cards}}</td><td>{{items}}</td><td>{{npcs}}</td></tr>
         {{/each}}
       </tbody>
     </table>

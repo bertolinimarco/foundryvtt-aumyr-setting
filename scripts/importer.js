@@ -7,6 +7,7 @@ import { MODULE_ID } from "./settings.js";
 export const KINDS = {
   lore: { perLanguage: true, label: "AUMYR.Panel.Kinds.Lore" },
   maps: { perLanguage: true, label: "AUMYR.Panel.Kinds.Maps" },
+  cards: { perLanguage: true, label: "AUMYR.Panel.Kinds.Cards" },
   items: { perLanguage: true, label: "AUMYR.Panel.Kinds.Items" },
   npcs: { perLanguage: true, label: "AUMYR.Panel.Kinds.NPCs" }
 };
@@ -69,11 +70,12 @@ export function importedContent() {
   const add = (doc, kind) => {
     const lang = doc.getFlag(MODULE_ID, "lang");
     if ( !lang ) return;
-    out[lang] ??= { lore: 0, maps: 0, items: 0, npcs: 0 };
+    out[lang] ??= { lore: 0, maps: 0, cards: 0, items: 0, npcs: 0 };
     out[lang][kind]++;
   };
   for ( const j of game.journal ) add(j, "lore");
   for ( const s of game.scenes ) add(s, "maps");
+  for ( const c of game.cards ) add(c, "cards");
   for ( const i of game.items ) add(i, "items");
   for ( const a of game.actors ) add(a, "npcs");
   return out;

@@ -130,6 +130,11 @@
   - "Cubo delle Ere" e "Seme del Mondo" IT: ripristinata la frase della v1 accanto all'avviso "voce non completa".
 - Verificato in Foundry (EN): 12 compendi, 0 non validi, 64 documenti importati, schede senza errori, 88 link e nessuno rotto.
 - **Finestra di benvenuto** al primo avvio, una volta per mondo, solo al GM e solo se non ci sono contenuti Aumyr: cover, due righe di testo, lingua dei contenuti, "Importa Aumyr nel mondo" (tutto ciò che è disponibile per il sistema del mondo), "Non mostrare più", link al pannello. Verificata in Foundry: non si apre se ci sono già contenuti, si apre a mano, e chiudendola il mondo resta intatto.
+- **Schede descrittive automatiche**: per ogni voce dell'almanacco senza scheda il build crea un oggetto o un PNG solo descrittivo, nelle tre lingue e con immagine. Oggi sono 35 personaggi (Personaggi famosi e Figure storiche).
+- **Mazzo "Le Figure"** (`aumyr-cards-*`, `content/cards.yml`): 100 carte per lingua con faccia, testo ed effetti, importabile dal pannello e funzionante con qualsiasi sistema.
+- Correzioni: immagini dell'almanacco assegnate alla sezione giusta (stavano prima del titolo); ordine degli oggetti EN; testo EN dei background (dalla pagina Society EN); Figura 32 in IT e FR puntava all'immagine 12; immagini del sito in sottocartelle (`assets/site/figures/…`); etichette "5e" al posto di "D&D 5e".
+- Lezione: il build va fatto con l'app Foundry chiusa. Un rebuild a server acceso ha corrotto i compendi, che Foundry ha "riparato" svuotandoli; si rigenerano da zero.
+- Verificato in Foundry: 15 compendi, 0 non validi; import di mazzo, oggetti e 39 PNG senza errori; mondo dell'utente ripristinato identico.
 - Adventure per lingua: non la faccio. Il pannello offre già l'import in un clic, mantenendo ID e note, ed è più flessibile (scelta della lingua e di cosa importare).
 - Da segnalare: nella cronologia FR i titoli usano "CE" mentre il testo usa "EC".
 

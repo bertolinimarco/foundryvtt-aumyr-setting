@@ -46,12 +46,15 @@ function localNode(refTree, tree, p) {
  * @param {(lang:object, file:string)=>Promise<string|null>} o.read   website file reader
  * @param {(file:string)=>{render:(md:string)=>string}} o.renderer   renderer bound to a website file
  * @param {(file:string, heading:string)=>{uuid:string, anchor?:string}|null} o.lookup  lore link index
+ * @param {(key:string)=>string} o.stubId      stable id for a generated sheet (content/ids.json)
+ * @param {(src:string)=>string} o.asset       website image → module path (queued for conversion)
  * @param {(msg:string)=>void} o.warn
  * @returns {Promise<Record<string, {docs:object[], translated:number, total:number, fallback:string[]}>>}
  */
-export async function buildSystemPacks({ config, sources, lang, read, renderer, lookup, warn }) {
+export async function buildSystemPacks({ config, sources, lang, read, renderer, lookup, stubId, asset, warn }) {
   // Trees of the describing files, reference and local
-  const files = new Set([...config.sources, ...Object.values(config.describedBy ?? {}).map(d => d.section ?? d.link)]);
+  const files = new Set([...config.sources, ...(config.stubs ?? []).map(s => s.source),
+    ...Object.values(config.describedBy ?? {}).map(d => d.section ?? d.link)]);
   const trees = {};
   for ( const file of files ) {
     const ref = parseMarkdown((await read(C.REFERENCE, file)) ?? "");
@@ -74,9 +77,10 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
     return null;
   };
 
+  const described = new Set(); // "file#path" of the sections that already have a sheet
   const out = {};
   for ( const [kind, pack] of Object.entries(config.packs) ) {
-    const result = { docs: [], translated: 0, total: 0, fallback: [] };
+    const result = { docs: [], translated: 0, total: 0, fallback: [], stubs: 0 };
     for ( const src of sources[kind] ) {
       const doc = structuredClone(src);
       if ( doc._key.startsWith("!folders!") ) {
@@ -92,6 +96,7 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
         result.docs.push(doc);
         continue;
       }
+      described.add(`${where.file}#${where.path.join(".")}`);
       const { ref, loc } = trees[where.file];
       const node = localNode(ref, loc, where.path);
       const used = node ?? where.path.reduce((n, i) => n.children[i], ref);
@@ -111,7 +116,75 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
     }
     out[kind] = result;
   }
+
+  // Descriptive sheets for the sections that have none yet
+  for ( const stub of config.stubs ?? [] ) {
+    const result = out[stub.kind];
+    const { ref, loc } = trees[stub.source];
+    ref.children.forEach((h2, i) => {
+      const sections = h2.children.length ? h2.children.map((_, j) => [i, j]) : [[i]];
+      let folder = stub.folder;
+      if ( stub.subfolders && h2.children.length ) {
+        folder = stubId(`stub:${stub.kind}:${stub.source}@${slug(h2.text)}`);
+        const localH2 = localNode(ref, loc, [i]);
+        result.docs.push({ _id: folder, name: (localH2 ?? h2).text, type: stub.kind === "items" ? "Item" : "Actor",
+          folder: stub.folder, sorting: "a", sort: (i + 1) * 1000, color: null, description: "", flags: {},
+          ...STATS, _key: `!folders!${folder}` });
+      }
+      for ( const p of sections ) {
+        if ( described.has(`${stub.source}#${p.join(".")}`) ) continue;
+        const refNode = p.reduce((n, k) => n.children[k], ref);
+        if ( (stub.skip ?? []).some(name => norm(name) === norm(refNode.text)) ) continue;
+        const node = localNode(ref, loc, p);
+        const id = stubId(`stub:${stub.kind}:${stub.source}#${slug(refNode.text)}`);
+        const page = { main: p, parts: [{ path: p, deep: true, heading: false }] };
+        const html = renderer(stub.source).render(pageMarkdown(node ? loc : ref, page));
+        const image = firstImage(refNode);
+        const name = (node ?? refNode).text;
+        result.total++;
+        result.stubs++;
+        if ( node || lang === C.REFERENCE ) result.translated++;
+        else result.fallback.push(refNode.text);
+        result.docs.push(stub.kind === "items"
+          ? itemStub({ id, name, html, img: image ? asset(image) : null, folder, lang, source: stub.source })
+          : actorStub({ id, name, html, img: image ? asset(image) : null, folder, lang, source: stub.source }));
+      }
+    });
+  }
   return out;
+}
+
+const STATS = { _stats: { coreVersion: "14.371", systemId: "dnd5e", systemVersion: "6.1.2" } };
+const SOURCE = { custom: "", book: "Aumyr", page: "", license: "", rules: "2014", revision: 1 };
+const slug = text => norm(text).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+function firstImage(node) {
+  for ( const line of node.body ) {
+    const m = line.match(/!\[[^\]]*\]\((\/images\/[^)\s]+)\)/);
+    if ( m ) return m[1];
+  }
+  return null;
+}
+
+function itemStub({ id, name, html, img, folder, lang, source }) {
+  return {
+    _id: id, name, type: "loot", img: img ?? "icons/svg/item-bag.svg", folder, sort: 0,
+    system: { description: { value: html, chat: "" }, type: { value: "treasure", subtype: "" }, source: SOURCE,
+      identifier: slug(name) },
+    effects: [], ownership: { default: 0 },
+    flags: { [C.MODULE_ID]: { lang, source, stub: true } }, ...STATS, _key: `!items!${id}`
+  };
+}
+
+function actorStub({ id, name, html, img, folder, lang, source }) {
+  const portrait = img ?? "icons/svg/mystery-man.svg";
+  return {
+    _id: id, name, type: "npc", img: portrait, folder, sort: 0,
+    system: { details: { biography: { value: html, public: "" }, cr: 0 }, source: SOURCE },
+    prototypeToken: { name, texture: { src: portrait } },
+    items: [], effects: [], ownership: { default: 0 },
+    flags: { [C.MODULE_ID]: { lang, source, stub: true } }, ...STATS, _key: `!actors!${id}`
+  };
 }
 
 function foundry_set(obj, key, value) {

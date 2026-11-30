@@ -46,5 +46,7 @@
   "AUMYR.Welcome.Import": "Import Aumyr into the world",
   "AUMYR.Welcome.DontShow": "Don't show again",
   "AUMYR.Welcome.Panel": "Full panel",
-  "AUMYR.Welcome.Later": "Not now"
+  "AUMYR.Welcome.Later": "Not now",
+  "AUMYR.Packs.Cards": "Aumyr – Decks",
+  "AUMYR.Panel.Kinds.Cards": "Card decks"
 }

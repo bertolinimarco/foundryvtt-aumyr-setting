@@ -34,6 +34,7 @@ export function parseMarkdown(source) {
       const a = text.match(ANCHOR);
       if ( a ) text = text.replace(ANCHOR, "");
       const node = { level, text: text.trim(), anchor: a?.[1] ?? null, body: [], children: [] };
+      node.body.push(...takeLeadingImage(stack.at(-1).body, node.text));
       while ( stack.at(-1).level >= level ) stack.pop();
       stack.at(-1).children.push(node);
       stack.push(node);
@@ -45,6 +46,26 @@ export function parseMarkdown(source) {
   return h1 ?? root;
 }
 
+
+const simplify = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+/**
+ * The almanac puts a section's picture right before its heading ("![Avonder](…)" then "### Avonder").
+ * When the last thing before a heading is an image whose alt text names that heading, it belongs
+ * to the new section: remove it from the previous body and return it.
+ */
+function takeLeadingImage(body, heading) {
+  let end = body.length;
+  while ( end > 0 && !body[end - 1].trim() ) end--;
+  const m = end > 0 && body[end - 1].match(/^\s*!\[([^\]]*)\]\([^)]+\)\s*$/);
+  if ( !m ) return [];
+  const alt = simplify(m[1]);
+  const title = simplify(heading);
+  if ( !alt || !(title === alt || title.startsWith(`${alt} `)) ) return [];
+  const image = body[end - 1];
+  body.splice(end - 1);
+  return [image, ""];
+}
 
 /** True if there is text before the first sub-heading (#### and deeper) */
 const hasText = lines => {

@@ -15,15 +15,17 @@ export async function buildManifest(version = C.PACKAGE.version) {
   const manifest = structuredClone(C.MODULE);
   const own = { PLAYER: "OBSERVER", ASSISTANT: "OWNER" };
   const languagePacks = [];
-  for ( const kind of ["lore", "maps"] ) {
+  const TYPES = { lore: "JournalEntry", maps: "Scene", cards: "Cards" };
+  const LABELS = { lore: "AUMYR.Packs.Lore", maps: "AUMYR.Packs.Maps", cards: "AUMYR.Packs.Cards" };
+  for ( const kind of ["lore", "maps", "cards"] ) {
     for ( const { lang } of C.LANGUAGES ) {
       const i18n = JSON.parse(await fs.readFile(path.join(C.ROOT, "lang", `${lang}.json`), "utf8"));
-      const key = kind === "lore" ? "AUMYR.Packs.Lore" : "AUMYR.Packs.Maps";
+      const key = LABELS[kind];
       languagePacks.push({
         name: C.packName(kind, lang),
         label: `${i18n[key] ?? `Aumyr ${kind}`} (${LANG_CODE(lang)})`,
         path: `packs/${C.packName(kind, lang)}`,
-        type: kind === "lore" ? "JournalEntry" : "Scene",
+        type: TYPES[kind],
         ownership: own,
         flags: { aumyr: { lang } }
       });
@@ -36,7 +38,7 @@ export async function buildManifest(version = C.PACKAGE.version) {
       const i18n = JSON.parse(await fs.readFile(path.join(C.ROOT, "lang", `${lang}.json`), "utf8"));
       languagePacks.push({
         name: C.packName(kind, lang),
-        label: `Aumyr – ${i18n[pack.label] ?? kind} D&D 5e (${LANG_CODE(lang)})`,
+        label: `Aumyr – ${i18n[pack.label] ?? kind} 5e (${LANG_CODE(lang)})`,
         path: `packs/${C.packName(kind, lang)}`,
         type: pack.type,
         system: system.system,

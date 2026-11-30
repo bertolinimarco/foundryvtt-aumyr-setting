@@ -19,6 +19,7 @@ import { convertImages } from "./assets.mjs";
 import { loadSceneSources, buildScenes } from "./scenes.mjs";
 import { writeDist } from "./dist.mjs";
 import { loadSystemSources, buildSystemPacks } from "./system.mjs";
+import { buildDecks } from "./cards.mjs";
 
 const { values: args } = parseArgs({ options: { lang: { type: "string" }, "no-pack": { type: "boolean" }, check: { type: "boolean" } } });
 const languages = C.LANGUAGES.filter(l => !args.lang || l.lang === args.lang);
@@ -71,6 +72,7 @@ const sceneConfig = YAML.parse(await fs.readFile(path.join(C.ROOT, "content/scen
 const sceneSources = await loadSceneSources();
 const systemConfig = YAML.parse(await fs.readFile(path.join(C.ROOT, "content/system.yml"), "utf8"));
 const systemSources = await loadSystemSources(systemConfig);
+const cardsConfig = YAML.parse(await fs.readFile(path.join(C.ROOT, "content/cards.yml"), "utf8"));
 
 /** Write a pack as JSON (build/json) and LevelDB (packs/) */
 async function writePack(pack, docs) {
@@ -89,6 +91,13 @@ async function writePack(pack, docs) {
 
 // 2. Every language --------------------------------------------------------------------------
 const images = []; // ImageJob list
+
+/** Website image ("/images/figures/01.png") → webp in the module ("assets/site/figures/01.webp") */
+function siteAsset(src) {
+  const file = src.replace(/^\/images\//, "").replace(/\.[a-z0-9]+$/i, ".webp");
+  images.push({ input: path.join(C.SITE_DIR, ".vuepress/public", src), output: path.join(C.OUT_ASSETS, file), width: 2000 });
+  return C.assetPath(file);
+}
 const report = {}; // translation coverage per language → build/report.json
 for ( const lang of languages ) {
   const pack = C.packName(structure.pack, lang.lang);
@@ -170,12 +179,7 @@ for ( const lang of languages ) {
   /** Markdown renderer for a website file: links resolved from that file, images copied into the module */
   const rendererFor = source => createRenderer({
     link: resolveLink(source),
-    image: src => {
-      if ( !src?.startsWith("/images/") ) return src;
-      const file = `${path.basename(src, path.extname(src))}.webp`;
-      images.push({ input: path.join(C.SITE_DIR, ".vuepress/public", src), output: path.join(C.OUT_ASSETS, file), width: 2000 });
-      return C.assetPath(file);
-    }
+    image: src => src?.startsWith("/images/") ? siteAsset(src) : src
   });
 
   // Documents
@@ -230,14 +234,24 @@ for ( const lang of languages ) {
   const systems = await buildSystemPacks({
     config: systemConfig, sources: systemSources, lang, read: readSource, renderer: rendererFor,
     lookup: (file, heading) => linkIndex.get(`${file.toLowerCase()}#${slugify(heading)}`) ?? null,
+    stubId: key => ids.other(key),
+    asset: siteAsset,
     warn: msg => warn(lang.lang, msg)
   });
   for ( const [kind, r] of Object.entries(systems) ) {
     const name = C.packName(kind, lang.lang);
     await writePack(name, r.docs);
-    console.log(`${name}: ${r.total} documents` + (lang === C.REFERENCE ? "" : `, ${r.translated}/${r.total} translated`));
+    console.log(`${name}: ${r.total} documents (${r.stubs} descriptive)` + (lang === C.REFERENCE ? "" : `, ${r.translated}/${r.total} translated`));
     report[lang.lang][kind] = { total: r.total, translated: r.translated, fallback: r.fallback };
   }
+
+  // Card decks of this language
+  const decks = await buildDecks({ config: cardsConfig, lang, read: readSource, renderer: rendererFor,
+    id: key => ids.other(key), asset: siteAsset, warn: msg => warn(lang.lang, msg) });
+  const deckPack = C.packName(cardsConfig.pack, lang.lang);
+  await writePack(deckPack, decks.docs);
+  console.log(`${deckPack}: ${decks.docs.length} decks, ${decks.cards} cards` + (lang === C.REFERENCE ? "" : `, ${decks.translated}/${decks.cards} translated`));
+  report[lang.lang].cards = { total: decks.cards, translated: decks.translated, fallback: decks.fallback };
 
   // Scenes of this language
   const scenePack = C.packName(sceneConfig.pack, lang.lang);

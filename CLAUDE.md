@@ -10,7 +10,7 @@ I contenuti **non si scrivono in Foundry**: i diari si generano dal Markdown del
 
 - Node 24 (`.nvmrc`). `npm ci` per installare.
 - `npm run check`: genera tutto senza LevelDB, segnala lingue non allineate, link rotti, ID nuovi non committati; esce con 1 se ci sono avvisi. Report in `build/report.json`.
-- `npm run build`: genera `packs/` (LevelDB), `assets/site/` (immagini webp dal sito), `dist/` (modulo installabile) e aggiorna `content/ids.json`. **Va lanciato con il mondo Foundry chiuso**: Foundry tiene aperti i LevelDB.
+- `npm run build`: genera `packs/` (LevelDB), `assets/site/` (immagini webp dal sito), `dist/` (modulo installabile) e aggiorna `content/ids.json`. **Va lanciato con l'app Foundry chiusa** (non basta chiudere il mondo): il server tiene aperti i LevelDB e dopo un build continua a leggere i file vecchi finché non viene riavviato.
 - `npm run pull [-- <compendio>]`: riporta in `src/` le modifiche fatte in Foundry a `aumyr-maps-it`, `aumyr-items-it`, `aumyr-npcs-it`.
 - `npm run compare`: confronta il lore generato con i compendi v1 (`src/legacy`).
 - `npm run build:legacy`: ultima release del vecchio pacchetto `foundryvtt-aumyr-it` (vedi `legacy/README.md`).
@@ -25,6 +25,7 @@ I contenuti **non si scrivono in Foundry**: i diari si generano dal Markdown del
 - `content/legacy.yml`: rinomine e reindirizzamenti rispetto alla v1.
 - `content/scenes.yml`: nomi e immagini di sfondo delle scene per lingua.
 - `content/system.yml`: compendi dnd5e per lingua. Statistiche da `src/dnd5e`, **nome e descrizione dal sito** (almanacco: items, backgrounds, creatures, characters; un documento si abbina al titolo italiano con lo stesso nome). Nomi delle cartelle per lingua.
+- `content/cards.yml`: mazzi di carte (documenti Cards, qualsiasi sistema) generati dal sito, per ora **Le Figure** (`almanac/figures.md`): ogni `### NN - Nome` è una carta, l'immagine subito prima del titolo è la faccia.
 - `src/scenes`, `src/dnd5e/{items,npcs}`: dati esportati da Foundry (si modificano in Foundry + `npm run pull`).
 - `tools/build/`: generatore (`parse` → `render` → `ids` → `scenes` → `dist`).
 - `scripts/` (pannello, finestra di benvenuto, import, foglio diario), `styles/aumyr.css`, `templates/`, `lang/`.
@@ -45,6 +46,8 @@ Regole:
 - Un nuovo file del sito si aggiunge in `content/structure.yml`.
 - Rinominare un luogo cambia il suo ID: se note o link lo usano, aggiungi una riga a `content/legacy.yml`.
 - Ancore nei link: `{#ancora}` esplicite sono supportate se servono.
+- L'allineamento tra lingue è per posizione: nelle liste (es. oggetti dell'almanacco) l'ordine delle voci deve essere lo stesso in tutte le lingue.
+- Un'immagine subito prima di un titolo, con alt uguale al titolo (`![Avonder](…)` + `### Avonder`), appartiene a quella sezione.
 
 ### Mappe, note, oggetti, PNG
 1. In Foundry sblocca il compendio IT (`aumyr-maps-it`, `aumyr-items-it`, `aumyr-npcs-it`) e modifica statistiche, attività, immagini, posizioni delle note.
@@ -52,8 +55,8 @@ Regole:
 Si modifica solo la versione IT: EN/FR si rigenerano da quella. Nomi e descrizioni di oggetti e PNG invece si cambiano **nel sito** (almanacco), non in Foundry: il build li sovrascrive.
 Oggetti e personaggi nuovi:
 1. Prima la voce nel sito (almanacco: `items.md`, `characters.md`, `creatures.md`, `backgrounds.md`).
-2. Poi la scheda in `aumyr-items-it` / `aumyr-npcs-it` con **lo stesso nome del titolo IT** (o una riga in `describedBy` di `content/system.yml`), `npm run pull`, commit.
-3. La scheda nasce **solo descrittiva**: tipo, immagine, fonte "Aumyr", nessuna Activity, nessun effetto, nessun potere di sistema. Le meccaniche 5e si aggiungono in un secondo momento, a parte (solo contenuti SRD, vedi `docs/proposta-meccaniche-5e.md`).
+2. La scheda si crea **da sola**: il build genera una scheda descrittiva per ogni voce dell'almanacco che non ne ha una (`stubs` in `content/system.yml`): oggetto "tesoro" o PNG GS 0, nome e descrizione dal sito nelle tre lingue, immagine dalla figura della voce, ID in `content/ids.json` (da committare). Per escludere una voce: `skip`.
+3. La scheda nasce **solo descrittiva**: nessuna Activity, nessun effetto. Le meccaniche 5e si aggiungono dopo, in Foundry nel compendio IT, poi `npm run pull`: da quel momento la scheda esiste in `src/dnd5e` e il build la conserva (solo contenuti SRD, vedi `docs/proposta-meccaniche-5e.md`).
 Il sito decide solo nome e descrizione: le meccaniche definite in Foundry non vengono mai toccate dal build.
 La mappa del mondo IT è in `assets/maps/world-map-it-full.webp` (le note sono posizionate su quella); le altre immagini arrivano dal sito.
 
