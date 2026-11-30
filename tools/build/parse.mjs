@@ -23,7 +23,9 @@ export function parseMarkdown(source) {
   const root = { level: 0, text: "", anchor: null, body: [], children: [] };
   const stack = [root];
   let fence = false;
-  for (const line of source.replace(/\r\n?/g, "\n").split("\n")) {
+  // YAML front matter used by VuePress ("---\nlang: it-IT\n---"): metadata, not content
+  const text = source.replace(/\r\n?/g, "\n").replace(/^---\n[\s\S]*?\n---\n/, "");
+  for ( const line of text.split("\n") ) {
     if ( /^\s*(```|~~~)/.test(line) ) fence = !fence;
     const m = !fence && line.match(HEADING);
     if ( m && m[1].length <= 3 ) {
