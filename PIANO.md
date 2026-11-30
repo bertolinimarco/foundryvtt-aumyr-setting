@@ -79,6 +79,18 @@
 - All'import, i link tra diari vengono riscritti per puntare alle copie nel mondo invece che ai compendi.
 - Verificato dopo il cambio ID in `aumyr`: 8 compendi caricati, categoria Panoramica in testa, 178 note su 178, 87 link tutti verso il mondo e nessun link rotto.
 
+**Fase 6 fatta**
+- `relationships.systems` vuoto: il modulo si attiva con qualsiasi sistema. Restano legati a dnd5e solo `aumyr-items` e `aumyr-npcs`, tramite il loro campo `system`, e Foundry li carica solo nei mondi dnd5e.
+- Rimossi `systemId: dnd5e` e `systemVersion` dalle scene in `src/scenes`.
+- Verificato in `test-becmi` (fantastic-depths 1.5.5):
+  - si caricano solo i 6 compendi di diari e mappe;
+  - nel pannello Oggetti e Personaggi risultano "non disponibili";
+  - l'import IT crea 26 documenti, con 178 note su 178, 29 link e nessuno rotto;
+  - oggetti e attori del mondo restano intatti.
+
+  Poi ho ripristinato il mondo com'era: contenuti eliminati e modulo disattivato.
+- Nota: attivando il modulo, Foundry crea nel mondo la cartella compendi "Aumyr" (da `packFolders`). È il comportamento previsto.
+
 ## 1. Situazione attuale
 
 **Il modulo**

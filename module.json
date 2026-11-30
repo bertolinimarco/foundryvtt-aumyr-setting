@@ -160,16 +160,7 @@
     "scripts/main.js"
   ],
   "relationships": {
-    "systems": [
-      {
-        "id": "dnd5e",
-        "type": "system",
-        "compatibility": {
-          "minimum": "5.0.0",
-          "verified": "6.1.2"
-        }
-      }
-    ],
+    "systems": [],
     "requires": []
   },
   "packFolders": [
