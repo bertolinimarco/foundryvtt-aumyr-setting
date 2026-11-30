@@ -1,0 +1,92 @@
+{
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "name": "Dogma",
+  "type": "equipment",
+  "_id": "taLCvqwb3x3DBIQF",
+  "img": "icons/equipment/shield/Scutum-steel-worn.webp",
+  "system": {
+    "description": {
+      "value": "<p>Scudo Torre. Uno scudo all’apparenza logoro ma intagliato con grande maestria. </p><p>La parte interna è dotata di un meccanismo a catena che consente di fissarlo all’armatura o al guanto d’arme in modo agevole. </p><p>La parte esterna invece è formata da un intaglio a forma di testa di drago, nonché da una serie di cerchi avvolti attorno ad esso scritti in una lingua sconosciuta. Genera campo di antimagia che protegge una persona in più oltre al portatore. Rende chi lo brandisce immune dal soffio dei draghi e da condizionamenti mentali, sonno e paura.</p><h3></h3>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "cover": null,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "shield",
+      "baseItem": ""
+    },
+    "properties": [
+      "mgc",
+      "stealthDisadvantage"
+    ],
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "m"
+    },
+    "strength": null,
+    "proficient": null,
+    "identifier": "dogma",
+    "activities": {},
+    "rarities": [],
+    "crew": {
+      "value": []
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796045009577,
+    "modifiedTime": 1796045009577,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "exportSource": null
+  },
+  "_key": "!items!taLCvqwb3x3DBIQF"
+}

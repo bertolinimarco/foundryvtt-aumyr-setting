@@ -1,0 +1,41 @@
+{
+  "folder": "0QMzw1FmP6jzykb6",
+  "name": "Luce di Melian",
+  "type": "background",
+  "_id": "pWU2tMmX0veFdmvY",
+  "img": "icons/environment/people/cleric-orange.webp",
+  "system": {
+    "description": {
+      "value": "<p>Soltanto pochi individui nascono con il Dono della Vita, un potere innato che consente loro di curare le ferite tramite il tocco e guarire dalle malattie in modo miracoloso. Costoro formano un gruppo scelto di protettori conosciuto come Luci di Melian. Si dice che i loro sensi possano avvertire il male in ogni sua manifestazione, così come zone di energia negativa, o alterazioni del velo della non-morte.</p><p>Nati con capacità divine innate, sono quasi sempre avviati verso carriere clericali. Sono individui positivi, intenti a seguire un proprio cammino di fede. Nei villaggi di frontiera sono sempre i benvenuti per via della loro empatia e capacità di guarire le ferite. Educati fin da giovani, il loro destino si snoda verso molteplici strade, una volta raggiunta l’età adulta. </p><p>Alcuni decidono di insediarsi in villaggi o città. Altri svolgono la carriera di avventurieri itineranti, decisi a portare il potere del Dono a chiunque incroci la loro strada.</p><h3></h3>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr",
+      "rules": "2014",
+      "revision": 1
+    },
+    "startingEquipment": [],
+    "identifier": "luce-di-melian",
+    "advancement": {}
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796045009568,
+    "modifiedTime": 1796045009568,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "exportSource": null
+  },
+  "_key": "!items!pWU2tMmX0veFdmvY"
+}

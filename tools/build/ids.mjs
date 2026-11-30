@@ -91,6 +91,9 @@ export async function createIdRegistry() {
     other(key) {
       return ids[key] ?? claim(key, hashId(key));
     },
+    get: key => ids[key],
+    norm,
+    bridge,
     /** v1 entries, to report what the generator does not cover yet */
     legacy,
     async save() {

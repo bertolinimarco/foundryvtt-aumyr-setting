@@ -19,8 +19,10 @@
 
 pack: lore
 
-# v1 packs still compiled as they are from src/legacy (until scenes and dnd5e data are migrated)
-legacyPacks: [aumyr-maps, aumyr-items, aumyr-npcs]
+# System-specific packs: data exported from Foundry, compiled as is (pack name: source folder)
+systemPacks:
+  aumyr-items: src/dnd5e/items
+  aumyr-npcs: src/dnd5e/npcs
 folders:
   world: { key: AUMYR.Folders.World, sort: 100 }
   topics: { key: AUMYR.Folders.Topics, sort: 200 }

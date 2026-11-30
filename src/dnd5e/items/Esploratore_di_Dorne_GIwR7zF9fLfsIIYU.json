@@ -1,0 +1,41 @@
+{
+  "folder": "0QMzw1FmP6jzykb6",
+  "name": "Esploratore di Dorne",
+  "type": "background",
+  "_id": "GIwR7zF9fLfsIIYU",
+  "img": "icons/tools/navigation/map-chart-tan.webp",
+  "system": {
+    "description": {
+      "value": "<p>Rappresentano l’incarnazione del perfetto avventuriero: un esploratore indomito e un saggio osservatore, preparato per sopravvivere in territori estremi. Pochi di loro si dedicano ad una vita stanziale, preferendo un panorama denso di rovine e territori da esplorare. Ogni nuova rovina e ogni nuova scoperta sono per un Esploratore un momento degno di significato, mistero ed opportunità.</p><p>Chiunque è in grado di compiere un viaggio verso una meta sconosciuta, ma non tutti diventano degli Esploratori. La loro passione per l’ignoto sfida ogni costrizione fisica o mentale, contribuendo a prepararli per azioni spesso sconsiderate e audaci. Guide preparate e spesso esperti a tutto campo, molti di loro si dedicano ad una vita densa di azione e pericoli, esplorando dungeon dimenticati, mappando zone remote o scoprendo nuove forme di vita animale o vegetale in qualche avamposto sperduto tra le montagne. </p><p>Il loro obiettivo è spesso il gusto della conoscenza ottenuta tramite la scoperta di reperti archeologici, o tesori perduti. La curiosità che li spinge può avere varie origini che spaziano dalla pura sapienza accademica fino alla mera ricchezza materiale. Preferiscono viaggiare da soli o in gruppi ristretti. Per via del loro unico set di abilità, sono sempre i benvenuti in qualsiasi compagnia di avventurieri.</p><h3></h3>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr",
+      "rules": "2014",
+      "revision": 1
+    },
+    "startingEquipment": [],
+    "identifier": "esploratore-di-dorne",
+    "advancement": {}
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796045009480,
+    "modifiedTime": 1796045009480,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "exportSource": null
+  },
+  "_key": "!items!GIwR7zF9fLfsIIYU"
+}

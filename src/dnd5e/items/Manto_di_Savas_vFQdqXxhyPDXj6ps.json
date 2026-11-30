@@ -1,0 +1,144 @@
+{
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "name": "Manto di Savas",
+  "type": "equipment",
+  "_id": "vFQdqXxhyPDXj6ps",
+  "img": "icons/equipment/back/cloak-simple-tan.webp",
+  "system": {
+    "description": {
+      "value": "<p>Lunga cappa color verde scuro, consacrato a Savas. Il lato interno del mantello è di un tessuto liscio e opaco simile al raso di seta. La parte esterna è fitta di scaglie e modifica la propria pigmentazione in base all’ambiente circostante, rendendo chi lo indossa difficilmente individuabile in un’ambiente selvaggio. Chi la indossa può mimetizzarsi in paesaggi naturali, diventare invisibile, cambiare forma una volta al giorno (purché non ecceda la sua taglia), comprendere e parlare tutti i linguaggi.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+      "description": "<p>Lunga cappa color verde scuro. Il lato interno del mantello è di un tessuto liscio e opaco simile al raso di seta. La parte esterna è fitta di scaglie e modifica la propria pigmentazione in base all’ambiente circostante, rendendo chi lo indossa difficilmente individuabile in un’ambiente selvaggio.</p>"
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "cover": null,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "clothing",
+      "baseItem": ""
+    },
+    "properties": [
+      "mgc"
+    ],
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "m"
+    },
+    "strength": null,
+    "proficient": null,
+    "identifier": "manto-di-savas",
+    "activities": {},
+    "rarities": [],
+    "crew": {
+      "value": []
+    }
+  },
+  "effects": [
+    {
+      "name": "Manto di Savas",
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {}
+      },
+      "img": "icons/equipment/back/cloak-simple-tan.webp",
+      "_id": "EGtFw1j6wBrGm518",
+      "type": "base",
+      "system": {
+        "changes": [],
+        "magical": true,
+        "origin": {
+          "item": "Item.vFQdqXxhyPDXj6ps",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "description": "<p>Chi la indossa può mimetizzarsi in paesaggi naturali, diventare invisibile, cambiare forma una volta al giorno (purché non ecceda la sua taglia), comprendere e parlare tutti i linguaggi.</p>",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796045009592,
+        "modifiedTime": 1796045009592,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "exportSource": null
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!vFQdqXxhyPDXj6ps.EGtFw1j6wBrGm518"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796045009592,
+    "modifiedTime": 1796045009592,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "exportSource": null
+  },
+  "_key": "!items!vFQdqXxhyPDXj6ps"
+}

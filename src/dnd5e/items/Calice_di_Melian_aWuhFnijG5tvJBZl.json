@@ -1,0 +1,61 @@
+{
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "name": "Calice di Melian",
+  "type": "loot",
+  "_id": "aWuhFnijG5tvJBZl",
+  "img": "icons/containers/kitchenware/goblet-clay-engraved-spirals.webp",
+  "system": {
+    "description": {
+      "value": "<p>Calice di legno con bordo dorato superiore.</p><p>Data la sua natura umile e semplice, è difficile distinguerlo da un comune calice per le funzioni clericali; ciò lo rende uno degli oggetti più rari e desiderati da schiere di avventurieri e devoti a Melian.</p><p>Permette di creare acqua benedetta a volontà, e L’acqua se bevuta guarisce da ogni ferita o malattia. Se usata su un corpo morto lo rianima come sotto l’effetto di Rianimare Morti, purchè morto da non più di un giorno. Nelle mani di un adoratore di Melian può essere usato come reliquia sacra.</p><p>Emana luce diurna in un raggio di dieci metri. Il Calice può anche essere utilizzato come focus necromantico, se opportunamente sconsacrato tramite un complesso rituale sacrilego. In questo caso, il suo potere si manifesta in senso opposto: l’acqua generata si trasforma in un veleno incolore che uccide ogni creatura che lo beve e ferisce chi lo tocca, in più il calice stesso acquista altri poteri ignoti ed oscuri.</p><h3></h3><p></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+      "description": "<p>Calice di legno con bordo dorato superiore.</p>"
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "properties": [
+      "mgc"
+    ],
+    "type": {
+      "value": "treasure",
+      "subtype": ""
+    },
+    "identifier": "calice-di-melian",
+    "rarities": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796045009535,
+    "modifiedTime": 1796045009536,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "exportSource": null
+  },
+  "_key": "!items!aWuhFnijG5tvJBZl"
+}

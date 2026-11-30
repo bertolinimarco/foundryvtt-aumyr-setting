@@ -69,6 +69,51 @@
       }
     },
     {
+      "name": "aumyr-maps-it",
+      "label": "Aumyr – Mappe (IT)",
+      "path": "packs/aumyr-maps-it",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "aumyr": {
+          "lang": "it"
+        }
+      }
+    },
+    {
+      "name": "aumyr-maps-en",
+      "label": "Aumyr – Maps (EN)",
+      "path": "packs/aumyr-maps-en",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "aumyr": {
+          "lang": "en"
+        }
+      }
+    },
+    {
+      "name": "aumyr-maps-fr",
+      "label": "Aumyr – Cartes (FR)",
+      "path": "packs/aumyr-maps-fr",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "aumyr": {
+          "lang": "fr"
+        }
+      }
+    },
+    {
       "name": "aumyr-items",
       "label": "Oggetti",
       "path": "packs/aumyr-items",
@@ -89,16 +134,6 @@
         "ASSISTANT": "OWNER"
       },
       "system": "dnd5e"
-    },
-    {
-      "name": "aumyr-maps",
-      "label": "Mappe",
-      "path": "packs/aumyr-maps",
-      "type": "Scene",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
     }
   ],
   "url": "https://github.com/bertolinimarco/foundryvtt-aumyr-setting",
@@ -145,9 +180,11 @@
         "aumyr-lore-it",
         "aumyr-lore-en",
         "aumyr-lore-fr",
+        "aumyr-maps-it",
+        "aumyr-maps-en",
+        "aumyr-maps-fr",
         "aumyr-items",
-        "aumyr-npcs",
-        "aumyr-maps"
+        "aumyr-npcs"
       ]
     }
   ]

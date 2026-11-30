@@ -10,7 +10,7 @@
 | Lingua | Si sceglie da un **pannello di controllo del modulo**, separato dalla lingua di Foundry: per esempio interfaccia in inglese e contenuti in italiano. |
 | Formato | **Si scrive in Markdown e Foundry riceve HTML**, con uno stile grafico dedicato. Dettagli nella sezione 3. |
 
-## Stato (30/11/2026, branch `v2`, niente committato)
+## Stato (30/11/2026)
 
 **Fasi 0–2 fatte**
 - Node 24 (`.nvmrc`), `@foundryvtt/foundryvtt-cli`, `.gitignore`.
@@ -31,6 +31,20 @@
 - I link con ancora funzionano: "0 EC" apre la Cronologia proprio a quella voce.
 - Nessun errore in console.
 
+**Fase 3 fatta**
+- Oggetti e PNG migrati in Foundry a dnd5e 6.1.2, con le Activities: sorgente in `src/dnd5e/`.
+- Scene migrate a v14 (Levels): sorgente in `src/scenes/`, configurazione in `content/scenes.yml`.
+- Il build genera `aumyr-maps-it/en/fr`:
+  - mappa EN anche per FR, dato che non esiste una mappa francese;
+  - nomi tradotti e miniature generate;
+  - 178 note su 178 ricollegate a diario e pagina della stessa lingua.
+- Verificato in Foundry:
+  - 8 compendi caricati, 0 documenti non validi, schede di oggetti e PNG senza errori;
+  - importando diari e scena con ID mantenuti, tutte le 178 note aprono la pagina giusta.
+
+  Poi ho eliminato dal mondo quello che avevo importato per il test.
+- Nel repo restano asset v1 non più usati (banner, 20 mappe `*_ld`, circa 20 MB). Servono ancora solo `assets/maps/world-map-it-full.webp` e `assets/npcs/altus.webp`.
+
 **Correzioni fatte nel repo del sito** (non committate)
 - `Silversone` corretto in `Silverstone` (IT/EN/FR).
 - `Il Circlo` corretto in `Il Circolo`.
@@ -39,7 +53,6 @@
 **Ancora aperto**
 - Fase 4: titoli non allineati tra le lingue (EN `aumar`, `thanaros`; FR `geography/README`, `jhert`, `thanaros`, `society`). Ora quei file usano l'italiano come ripiego.
 - 19 link verso la cronologia hanno ancore sbagliate già sul sito (`#_397-ce` invece di `#_397-ec`).
-- `Qadris` (sito) contro `Quadris` (v1): quale grafia è giusta?
 
 ## 1. Situazione attuale
 

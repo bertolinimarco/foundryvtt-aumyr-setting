@@ -1,0 +1,61 @@
+{
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "name": "Seme del Mondo",
+  "type": "loot",
+  "_id": "gvaUcia89uqi5oiX",
+  "img": "icons/commodities/treasure/glass-crystal-green.webp",
+  "system": {
+    "description": {
+      "value": "<p>Si tratta di un'oggetto sconosciuto.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+      "description": "<p>Si tratta di un'oggetto sconosciuto.</p>"
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "properties": [
+      "mgc"
+    ],
+    "type": {
+      "value": "resource",
+      "subtype": ""
+    },
+    "identifier": "seme-del-mondo",
+    "rarities": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796045009540,
+    "modifiedTime": 1796045009540,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "exportSource": null
+  },
+  "_key": "!items!gvaUcia89uqi5oiX"
+}

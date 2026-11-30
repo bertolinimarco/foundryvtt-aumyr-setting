@@ -15,6 +15,7 @@ import { parseMarkdown, planPages, pageMarkdown, nodeAt, sameShape } from "./par
 import { createRenderer, headingSlug, slugify } from "./render.mjs";
 import { createIdRegistry } from "./ids.mjs";
 import { convertImages } from "./assets.mjs";
+import { loadSceneSources, buildScenes } from "./scenes.mjs";
 
 const { values: args } = parseArgs({ options: { lang: { type: "string" }, "no-pack": { type: "boolean" } } });
 const languages = C.LANGUAGES.filter(l => !args.lang || l.lang === args.lang);
@@ -50,8 +51,38 @@ for ( const [index, cfg] of structure.entries.entries() ) {
 }
 const folderIds = Object.fromEntries(Object.keys(structure.folders).map(k => [k, ids.other(`folder:${k}`)]));
 
+// v1 journal entry id → where that place lives now (same in every language)
+const targets = new Map();
+for ( const plan of plans ) {
+  targets.set(plan.entryId, { entryId: plan.entryId, pageId: null });
+  plan.pageIds.forEach(pageId => targets.set(pageId, { entryId: plan.entryId, pageId }));
+}
+const pageTargets = new Map([...targets.values()].filter(t => t.pageId).map(t => [t.pageId, t]));
+for ( const [name, key] of Object.entries(ids.bridge.redirects ?? {}) ) {
+  const target = pageTargets.get(ids.get(key));
+  if ( !target ) { warn("all", `content/legacy.yml: redirect target "${key}" not found`); continue; }
+  for ( const e of ids.legacy.entries.filter(e => e.name === ids.norm(name)) ) targets.set(e.id, target);
+}
+const sceneConfig = YAML.parse(await fs.readFile(path.join(C.ROOT, "content/scenes.yml"), "utf8"));
+const sceneSources = await loadSceneSources();
+
+/** Write a pack as JSON (build/json) and LevelDB (packs/) */
+async function writePack(pack, docs) {
+  const jsonDir = path.join(C.OUT_JSON, pack);
+  await fs.rm(jsonDir, { recursive: true, force: true });
+  await fs.mkdir(jsonDir, { recursive: true });
+  for ( const d of docs ) {
+    const prefix = d._key.startsWith("!folders!") ? "_folder_" : "";
+    await fs.writeFile(path.join(jsonDir, `${prefix}${slugify(d.name) || "doc"}_${d._id}.json`), `${JSON.stringify(d, null, 2)}\n`);
+  }
+  if ( args["no-pack"] ) return;
+  const packDir = path.join(C.OUT_PACKS, pack);
+  await fs.rm(packDir, { recursive: true, force: true });
+  await compilePack(jsonDir, packDir, { log: false });
+}
+
 // 2. Every language --------------------------------------------------------------------------
-const images = new Map(); // site path → asset file name
+const images = []; // ImageJob list
 for ( const lang of languages ) {
   const pack = C.packName(structure.pack, lang.lang);
   const uuid = (entryId, pageId) => `Compendium.${C.MODULE_ID}.${pack}.JournalEntry.${entryId}`
@@ -134,7 +165,7 @@ for ( const lang of languages ) {
       image: src => {
         if ( !src?.startsWith("/images/") ) return src;
         const file = `${path.basename(src, path.extname(src))}.webp`;
-        images.set(src, file);
+        images.push({ input: path.join(C.SITE_DIR, ".vuepress/public", src), output: path.join(C.OUT_ASSETS, file), width: 2000 });
         return C.assetPath(file);
       }
     });
@@ -164,36 +195,32 @@ for ( const lang of languages ) {
     });
   }
 
-  // Write JSON + LevelDB
-  const jsonDir = path.join(C.OUT_JSON, pack);
-  await fs.rm(jsonDir, { recursive: true, force: true });
-  await fs.mkdir(jsonDir, { recursive: true });
-  for ( const d of docs ) {
-    const prefix = d._key.startsWith("!folders!") ? "_folder_" : "";
-    await fs.writeFile(path.join(jsonDir, `${prefix}${slugify(d.name)}_${d._id}.json`), `${JSON.stringify(d, null, 2)}\n`);
-  }
-  if ( !args["no-pack"] ) {
-    const packDir = path.join(C.OUT_PACKS, pack);
-    await fs.rm(packDir, { recursive: true, force: true });
-    await compilePack(jsonDir, packDir, { log: false });
-  }
+  await writePack(pack, docs);
   const pageCount = docs.reduce((n, d) => n + (d.pages?.length ?? 0), 0);
   console.log(`${pack}: ${plans.length} journals, ${pageCount} pages`);
+
+  // Scenes of this language
+  const scenePack = C.packName(sceneConfig.pack, lang.lang);
+  const scenes = buildScenes({ sources: sceneSources, config: sceneConfig, lang: lang.lang,
+    target: id => targets.get(id) ?? null, images, warn: msg => warn(lang.lang, msg) });
+  await writePack(scenePack, scenes);
+  const notes = scenes.reduce((n, d) => n + (d.notes?.length ?? 0), 0);
+  console.log(`${scenePack}: ${scenes.filter(d => d._key.startsWith("!scenes!")).length} scenes, ${notes} notes`);
 }
 
-// 3. v1 packs not generated yet (scenes, dnd5e items and actors): compiled as they are --------
+// 3. System packs (dnd5e data exported from Foundry, compiled as they are) ------------------
 if ( !args["no-pack"] ) {
-  for ( const name of structure.legacyPacks ?? [] ) {
+  for ( const [name, dir] of Object.entries(structure.systemPacks ?? {}) ) {
     const packDir = path.join(C.OUT_PACKS, name);
     await fs.rm(packDir, { recursive: true, force: true });
-    await compilePack(path.join(C.LEGACY_DIR, name), packDir, { log: false });
-    console.log(`${name}: compiled from src/legacy`);
+    await compilePack(path.join(C.ROOT, dir), packDir, { log: false });
+    console.log(`${name}: compiled from ${dir}`);
   }
 }
 
 // 4. Images, ids, report ---------------------------------------------------------------------
-const converted = await convertImages(images, path.join(C.SITE_DIR, ".vuepress/public"), C.OUT_ASSETS, warnings);
-console.log(`assets: ${images.size} images (${converted} converted)`);
+const converted = await convertImages(images, warnings);
+console.log(`assets: ${new Set(images.map(i => i.output)).size} images (${converted} converted)`);
 await ids.save();
 if ( warnings.length ) {
   console.log(`\n${warnings.length} warnings:`);

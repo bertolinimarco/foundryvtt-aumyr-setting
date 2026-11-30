@@ -34,7 +34,7 @@ for ( const e of generated ) for ( const p of e.pages ) pages.set(p._id, { entry
 const entries = new Map(generated.map(e => [e._id, e]));
 
 const noteTargets = new Set();
-for ( const s of await readDir(path.join(LEGACY_DIR, "aumyr-maps")) ) for ( const n of s.notes ?? [] ) noteTargets.add(n.entryId);
+for ( const s of await readDir(path.join(ROOT, "src/scenes")) ) for ( const n of s.notes ?? [] ) noteTargets.add(n.entryId);
 
 const redirects = YAML.parse(await fs.readFile(path.join(ROOT, "content/legacy.yml"), "utf8")).redirects ?? {};
 const rows = [];

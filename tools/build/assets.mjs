@@ -1,26 +1,32 @@
-/** Convert the website images used by the journals into optimised webp files inside the module. */
+/** Image conversion: website/repository images → optimised webp inside the module. */
 import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
-const MAX_WIDTH = 2000;
-
 /**
- * @param {Map<string,string>} images  site path ("/images/x.png") → output file name ("x.webp")
- * @returns {Promise<number>} how many files were (re)generated
+ * @typedef {object} ImageJob
+ * @property {string} input        absolute source path
+ * @property {string} output       absolute destination path (.webp)
+ * @property {number} [width]      maximum width (no upscaling); omit to keep the original size
+ * @property {number} [height]     exact height, crops to cover (thumbnails)
  */
-export async function convertImages(images, publicDir, outDir, warnings) {
-  await fs.mkdir(outDir, { recursive: true });
+
+/** @returns {Promise<number>} how many files were (re)generated */
+export async function convertImages(jobs, warnings) {
   let count = 0;
-  for ( const [src, file] of images ) {
-    const input = path.join(publicDir, src);
-    const output = path.join(outDir, file);
-    let inStat;
-    try { inStat = await fs.stat(input); }
-    catch { warnings.push(`[assets] missing image ${src}`); continue; }
-    const outStat = await fs.stat(output).catch(() => null);
+  const seen = new Set();
+  for ( const job of jobs ) {
+    if ( seen.has(job.output) ) continue;
+    seen.add(job.output);
+    const inStat = await fs.stat(job.input).catch(() => null);
+    if ( !inStat ) { warnings.push(`[assets] missing image ${job.input}`); continue; }
+    const outStat = await fs.stat(job.output).catch(() => null);
     if ( outStat && outStat.mtimeMs >= inStat.mtimeMs ) continue;
-    await sharp(input).resize({ width: MAX_WIDTH, withoutEnlargement: true }).webp({ quality: 80 }).toFile(output);
+    await fs.mkdir(path.dirname(job.output), { recursive: true });
+    let img = sharp(job.input, { limitInputPixels: false });
+    if ( job.width && job.height ) img = img.resize({ width: job.width, height: job.height, fit: "cover" });
+    else if ( job.width ) img = img.resize({ width: job.width, withoutEnlargement: true });
+    await img.webp({ quality: job.height ? 70 : 80 }).toFile(job.output);
     count++;
   }
   return count;

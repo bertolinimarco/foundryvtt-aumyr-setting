@@ -1,0 +1,162 @@
+{
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "name": "Asta Askari",
+  "type": "consumable",
+  "_id": "CFe3Xcg56tUh39Py",
+  "img": "icons/weapons/staves/staff-simple-gold.webp",
+  "system": {
+    "description": {
+      "value": "<p>Verga/Bastone, Indistruttibile.</p><p>Si tratta di una piccola asta in lega metallica intarsiata da motivi sconosciuti. Il bastone possiede due forme, una chiusa e l’altra aperta. In base alla sua grandezza assume funzioni diverse. </p><p>Chiusa, è lunga quaranta centimetri e può essere utilizzata in modo simile ad una torcia (si illumina ad una estremità). </p><p>Aperta, diventa un’asta che può essere allungata fino a due metri, risultando utile in particolar modo quando si tratta di scalare una parete di roccia o superare altri ostacoli.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "identified": true,
+    "unidentified": {
+      "description": "<p>Una piccola bacchetta (o verga) dal colore vagamente simile al rame, lunga circa quaranta centimetri. </p><p>Sulla superficie, sono intarsiati simboli sconosciuti.</p>"
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 5,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "attuned": false,
+    "equipped": false,
+    "uses": {
+      "max": "",
+      "recovery": [],
+      "autoDestroy": false,
+      "spent": 0
+    },
+    "damage": {
+      "base": {
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "modifiers": [],
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "rod",
+      "subtype": ""
+    },
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "expiry": null,
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "m",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "identifier": "asta-askari",
+    "rarities": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796045009473,
+    "modifiedTime": 1796045009473,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "exportSource": null
+  },
+  "_key": "!items!CFe3Xcg56tUh39Py"
+}

@@ -1,0 +1,47 @@
+# Scenes: src/scenes holds the scene data (notes, grid, levels) exported from Foundry.
+# The build makes one copy per language with translated names and background.
+#
+# background: "site:<path>" is taken from the website public folder, any other path
+# from this repository. Images are converted to webp at full resolution.
+# Map notes keep pointing to the place they had in v1: the build redirects them to the
+# page that now holds that place, in the lore pack of the same language.
+
+pack: maps
+
+folders:
+  ZfEieRyqLmtrkscr: { it: Aumyr, en: Aumyr, fr: Aumyr }
+  PdwXBpY9faFoOLFw: { it: Mondo, en: World, fr: Monde }
+  9q5yXOTgZjsD49VF: { it: Capitali, en: Capitals, fr: Capitales }
+  dh14utDOMErSBekb: { it: Oltre, en: Beyond, fr: Au-delà }
+
+scenes:
+  iPl2RbV5PQGrrBLN:
+    name: { it: Mondo, en: World, fr: Monde }
+    background:
+      it: assets/maps/world-map-it-full.webp
+      en: site:images/aumyr-world-map-eng.jpg
+      fr: site:images/aumyr-world-map-eng.jpg   # no French map yet
+  Q2DGmOa663xMvYAS:
+    name: { it: Mondo (Fisica), en: World (Physical), fr: Monde (physique) }
+    background:
+      it: site:images/aumyr-world-map-unlabeled.jpg
+      en: site:images/aumyr-world-map-unlabeled.jpg
+      fr: site:images/aumyr-world-map-unlabeled.jpg
+  QRmpL8Jc307jP8mF:
+    name: { it: Multiverso, en: Multiverse, fr: Multivers }
+    background:
+      it: site:images/multiverse.jpg
+      en: site:images/multiverse-en.jpg
+      fr: site:images/multiverse-en.jpg
+  GVNxo6nN8GlssPaA:
+    name: { it: Atanis, en: Atanis, fr: Atanis }
+    background:
+      it: site:images/map-atanis.jpg
+      en: site:images/map-atanis-en.jpg
+      fr: site:images/map-atanis-en.jpg
+  33VeC88wPmKmiZt9:
+    name: { it: Fivestar, en: Fivestar, fr: Fivestar }
+    background:
+      it: site:images/map-fivestar.jpg
+      en: site:images/map-fivestar-en.jpg
+      fr: site:images/map-fivestar-en.jpg
