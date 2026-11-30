@@ -105,7 +105,14 @@
 - `.npmrc`: `npm version` crea commit `chore: release vX.Y.Z`.
 - `CLAUDE.md` con i flussi di lavoro e README aggiornato.
 
-**Passi per la prima release**
+**Prima release pubblicata (30/11/2026)**
+- GitHub: `v2.0.0` (latest, `aumyr.zip` 31 MB) e `legacy-v1.1.0` (`foundryvtt-aumyr-it.zip` 22 MB). Le Action Check, Release e Release legacy sono verdi.
+- foundryvtt.com:
+  - `foundryvtt-aumyr-it` mostra la versione 1.1.0;
+  - `aumyr` ha la versione 2.0.0 registrata, ma la pagina pubblica è ancora in attesa di approvazione.
+- Da qui non ci sono credenziali GitHub: i push vanno fatti dal terminale dell'utente.
+
+**Passi seguiti per la prima release**
 1. Secret GitHub `FOUNDRY_RELEASE_TOKEN` e `FOUNDRY_LEGACY_RELEASE_TOKEN`.
 2. Push del repo del sito: la Action legge il sito da GitHub, e senza le correzioni locali il check fallirebbe.
 3. Push del modulo, `main`.
