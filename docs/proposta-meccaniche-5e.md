@@ -1,14 +1,14 @@
 # Proposta: meccaniche 5e per oggetti, background, specie e PNG
 
-> **Stato: bozza da rivedere.** Correggi pure questo file: rarità, numeri, poteri, nomi.
+> **Stato: decisioni prese il 30/11/2026 (vedi "Decisioni"), da applicare.** Correggi pure questo file: rarità, numeri, poteri, nomi.
 > Una volta approvato lo applico nel compendio IT tramite l'API di dnd5e, poi `npm run pull`.
 > Nomi e descrizioni restano quelli del sito: qui si decidono solo le meccaniche.
 
 ## Principi
 
-- **Solo contenuti SRD 5.1** (regole 2014, CC-BY-4.0): incantesimi, condizioni, regole e blocchi
-  statistici citati qui sono tutti nel System Reference Document 5.1. Niente che sia solo nei
-  manuali.
+- **Solo contenuti SRD 5.2** (regole 2024, CC-BY-4.0): incantesimi, condizioni, regole, talenti e
+  blocchi statistici citati qui sono tutti nel System Reference Document 5.2 (compendi `*24` di
+  dnd5e, licenza CC-BY-4.0 verificata documento per documento). Niente che sia solo nei manuali.
 - **Fonte "Aumyr"** su ogni documento (`source.book: "Aumyr"`). Dove la base è SRD, `license:
   CC-BY-4.0` e attribuzione nei crediti (vedi sotto).
 - **Niente marchi registrati.** Al posto di "D&D 5e" si scrive "5e" (es. "Aumyr – Oggetti 5e (IT)").
@@ -30,10 +30,10 @@
 
 Testo di attribuzione (README, descrizione del modulo, pagina "Crediti" nei diari):
 
-> This work includes material taken from the System Reference Document 5.1 ("SRD 5.1") by
-> Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document.
-> The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License
-> available at https://creativecommons.org/licenses/by/4.0/legalcode.
+> This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of
+> the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the
+> Creative Commons Attribution 4.0 International License, available at
+> https://creativecommons.org/licenses/by/4.0/legalcode.
 
 Da sistemare insieme:
 - etichette dei compendi "D&D 5e" → "5e";
@@ -41,16 +41,27 @@ Da sistemare insieme:
   sono del sistema dnd5e, non vengono ridistribuite (solo un percorso), quindi vanno bene; in
   futuro si possono sostituire con illustrazioni di Aumyr come quella di Altus.
 
+## Decisioni (30/11/2026)
+
+1. **Lama della Notte Profonda**: morte istantanea sul critico contro una creatura mortale.
+2. **Kartaros**: Ancient Red Dragon (GS 24).
+3. **Orog-Mar**: Gladiator (GS 5) con il tratto Aggressive.
+4. **Regole 2024 (SRD 5.2)** per background e, di conseguenza, per tutto il resto: PNG dai blocchi
+   2024, oggetti e incantesimi nelle versioni 2024, specie senza bonus alle caratteristiche.
+5. **Calice, Dogma, Manto**: potenza fedele al sito.
+6. **Cubo delle Ere, Seme del Mondo, Nodo di Energia**: solo narrativi finché il sito non li completa.
+
 ## PNG
 
-Sono già blocchi SRD 5.1 rinominati. Proposta: fonte "Aumyr", testo dal sito, blocco SRD come base.
+Oggi sono blocchi SRD 5.1 (2014) rinominati: si sostituiscono con i blocchi **SRD 5.2** equivalenti
+(compendio `dnd5e.actors24`), fonte "Aumyr", testo dal sito.
 
 | PNG | Base attuale (SRD 5.1) | GS | Proposta |
 |---|---|---|---|
 | **Altus** | Archmage | 12 | Va bene così. Arcimago, membro dei Saggi di Gnosis: si può aggiungere nell'inventario **Vesti della Conoscenza**. |
-| **Kartaros** | Adult Red Dragon | 17 | Il sito lo descrive come *antico* dragone rosso: passare ad **Ancient Red Dragon** (GS 24, SRD). In alternativa resta adulto. |
+| **Kartaros** | Adult Red Dragon | 17 | **Ancient Red Dragon** (GS 24, SRD 5.2): il sito lo descrive come *antico* dragone rosso. |
 | **Mardok** | Aboleth | 10 | Va bene: aberrazione telepatica che schiavizza. Azioni leggendarie e di tana già presenti. |
-| **Orog-Mar** | Orc | 1/2 | Troppo debole per un "gigantesco orco, capo di un clan". Proposta: **Gladiator** (GS 5, SRD) come base, taglia Grande, con il tratto **Aggressive** dell'Orc SRD e armi: ascia bipenne e giavellotti. Alternativa: **Veteran** (GS 3). |
+| **Orog-Mar** | Orc | 1/2 | **Gladiator** (GS 5, SRD 5.2) come base, taglia Grande, con il tratto **Aggressive** e armi: ascia bipenne e giavellotti. |
 
 ## Oggetti
 
@@ -78,46 +89,38 @@ Correzioni ai dati attuali emerse dall'analisi:
 - **Asta Askari** è un "consumabile": diventa oggetto meraviglioso, perché non si consuma.
 - **Asta Askari** richiede sintonia: la descrizione non lo giustifica, la tolgo.
 
-## Background (regole 2014)
+## Background (regole 2024, SRD 5.2)
 
-Ogni background SRD 2014 dà: 2 abilità, 2 tra strumenti e lingue, equipaggiamento, un privilegio
-narrativo. Proposta:
+Ogni background 2024 dà: aumento di caratteristiche su 3 caratteristiche (+2/+1 o +1/+1/+1, a
+scelta del giocatore), un **talento d'origine**, 2 abilità, 1 strumento, equipaggiamento (pacchetto
+o 50 mo). Nell'SRD 5.2 i talenti d'origine sono solo quattro: **Alert, Magic Initiate (Chierico,
+Druido o Mago), Savage Attacker, Skilled**.
 
-| Background | Abilità | Strumenti / lingue | Privilegio (narrativo) |
-|---|---|---|---|
-| Adepto della Confraternita | Arcano, Indagare | 2 lingue | **Rete della Confraternita**: alloggio e accesso alle biblioteche nelle sedi della Confraternita |
-| Adepto della Fede Primordiale | Natura, Medicina | borsa da erborista, 1 lingua | **Ospitalità del Circolo**: rifugio e aiuto presso i Circoli e i loro eremiti |
-| Cacciatore dell'Occulto | Religione, Indagare | 1 lingua, 1 strumento | **Sulle tracce del velo**: riconosci segni di culti e non morti; contatti nella Fratellanza Rossa |
-| Esploratore di Dorne | Sopravvivenza, Storia | strumenti da cartografo, 1 lingua | **Guida esperta**: trovi sempre la strada e un riparo nelle terre selvagge e tra le rovine |
-| Figlio di Hardon | Atletica, Intimidire | un set da gioco, veicoli (terrestri) | **Disciplina di Hardon**: rango riconosciuto tra soldati, strateghi e corti |
-| Guardiano della Frontiera | Sopravvivenza, Percezione | 1 strumento, 1 lingua | **Avamposti**: accoglienza nei villaggi di frontiera e presso la Guardia del Lupo |
-| Luce di Melian | Medicina, Intuizione | borsa del guaritore, 1 lingua | **Dono della Vita**: benvenuto ovunque si curi; senti la presenza del male e dei non morti (narrativo) |
-| Maestro Costruttore | Indagare, Storia | arnesi da muratore, arnesi da falegname | **Corporazione**: lavoro, alloggio e consulenze presso i Maestri Costruttori |
-| Mietitore | Inganno, Religione | trucchi per il camuffamento, 1 lingua | **Identità nascosta**: una seconda identità solida, contatti segreti del culto di Vel-Shar |
-| Saggio di Gnosis | Arcano, Intuizione | 2 lingue | **Consigliere**: udienza presso autorità e Confraternita; a volte venerato come Prescelto |
+| Background | Caratteristiche | Talento d'origine | Abilità | Strumento |
+|---|---|---|---|---|
+| Adepto della Confraternita | Int, Sag, Car | Magic Initiate (Mago) | Arcano, Indagare | Forniture da calligrafo |
+| Adepto della Fede Primordiale | Cos, Int, Sag | Magic Initiate (Druido) | Natura, Medicina | Borsa da erborista |
+| Cacciatore dell'Occulto | For, Cos, Sag | Savage Attacker | Religione, Indagare | Forniture da alchimista |
+| Esploratore di Dorne | Des, Cos, Sag | Skilled | Sopravvivenza, Storia | Strumenti da cartografo |
+| Figlio di Hardon | For, Cos, Int | Savage Attacker | Atletica, Intimidire | Un set da gioco |
+| Guardiano della Frontiera | Des, Cos, Sag | Alert | Sopravvivenza, Percezione | Arnesi da conciatore |
+| Luce di Melian | Cos, Sag, Car | Magic Initiate (Chierico) | Medicina, Intuizione | Borsa da erborista |
+| Maestro Costruttore | For, Cos, Int | Skilled | Indagare, Storia | Arnesi da muratore |
+| Mietitore | Des, Sag, Car | Magic Initiate (Chierico) | Inganno, Religione | Trucchi per il camuffamento |
+| Saggio di Gnosis | Int, Sag, Car | Skilled | Arcano, Intuizione | Forniture da calligrafo |
 
-Alternativa da valutare: background **2024** (SRD 5.2), che danno anche +2/+1 o +1/+1/+1 alle
-caratteristiche e un talento d'origine (Magic Initiate, Healer, Tough…). Sono più completi, ma
-richiedono regole 2024 anche per il resto del gruppo.
+Il privilegio narrativo di ogni organizzazione (Rete della Confraternita, Ospitalità del Circolo…)
+non esiste più come regola nel 2024: resta nel testo del sito.
 
-## Specie: Nativo
+## Specie: Nativo (regole 2024)
 
-Attuale: +1 Costituzione, +1 Saggezza, taglia Media, velocità 9 m, tratto **Il Marchio**.
+Nel 2024 i bonus alle caratteristiche vengono dal background: il Nativo **perde** +1 Costituzione e
++1 Saggezza.
 
-Proposta:
-- lingue: Comune e Nativo;
+- tipo Umanoide, taglia Media, velocità 9 m;
 - **Tradizione**: competenza in Storia (custodi di pergamene, profezie e istituzioni);
-- **Il Marchio**: resta un tratto narrativo, senza meccaniche (riguarda i neonati e la cultura).
+- **Il Marchio**: tratto narrativo, senza meccaniche.
 
-## Domande per te
+## Domande
 
-1. **Lama della Notte Profonda**: morte istantanea sul critico (come la *Vorpal Sword*) oppure tiro
-   salvezza su Costituzione CD 18 per non scendere a 0 PF? La prima è fedele al testo, la seconda
-   più gestibile al tavolo.
-2. **Kartaros**: antico (GS 24) o adulto (GS 17)?
-3. **Orog-Mar**: Gladiator (GS 5) o Veteran (GS 3) come base?
-4. **Background**: 2014 come proposto, o 2024?
-5. **Calice, Dogma, Manto**: sono molto potenti (artefatti/leggendari). Va bene così, o li
-   vuoi più contenuti?
-6. **Cubo delle Ere, Seme del Mondo, Nodo di Energia**: restano solo narrativi finché il sito non li
-   completa?
+Risolte: vedi "Decisioni".
