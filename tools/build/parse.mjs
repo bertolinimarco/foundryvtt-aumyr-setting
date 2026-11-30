@@ -43,9 +43,6 @@ export function parseMarkdown(source) {
   return h1 ?? root;
 }
 
-/** Heading shape used to align translations: [[h3 count of each h2]] */
-export const shapeOf = node => node.children.map(c => c.children.map(cc => cc.children.length));
-export const sameShape = (a, b) => JSON.stringify(shapeOf(a)) === JSON.stringify(shapeOf(b));
 
 /** True if there is text before the first sub-heading (#### and deeper) */
 const hasText = lines => {
@@ -64,9 +61,27 @@ const hasText = lines => {
  * @typedef {{path:number[], deep:boolean, heading:boolean}} Part
  */
 
-/** Build the page plan for one file. Options reference reference-language headings. */
+/**
+ * Turn the per-file options (headings of the reference language) into positions, so the same
+ * options can be applied to every translation: { pages, inline, single, exclude } → Set of "i" / "i.j"
+ */
+export function resolveOptions(tree, cfg = {}) {
+  const out = { whole: !!cfg.whole };
+  for ( const kind of ["pages", "inline", "single", "exclude"] ) {
+    const wanted = new Set(cfg[kind] ?? []);
+    const found = new Set();
+    tree.children.forEach((h2, i) => {
+      if ( wanted.has(h2.text) ) found.add(`${i}`);
+      h2.children.forEach((h3, j) => { if ( wanted.has(h3.text) ) found.add(`${i}.${j}`); });
+    });
+    out[kind] = found;
+  }
+  return out;
+}
+
+/** Build the page plan for one file, with options from resolveOptions() */
 export function planPages(tree, opts = {}) {
-  const match = (list, node) => (list ?? []).includes(node.text);
+  const match = (kind, path) => opts[kind]?.has(path.join(".")) ?? false;
   const intro = { main: [], parts: [{ path: [], deep: false, heading: false }], category: null };
   const pages = [intro];
   if ( opts.whole ) {
@@ -75,8 +90,8 @@ export function planPages(tree, opts = {}) {
   }
   const categories = [];
   tree.children.forEach((h2, i) => {
-    if ( match(opts.exclude, h2) ) return;
-    if ( match(opts.pages, h2) ) {
+    if ( match("exclude", [i]) ) return;
+    if ( match("pages", [i]) ) {
       pages.push({ main: [i], parts: [{ path: [i], deep: true, heading: false }], category: null });
       return;
     }
@@ -84,14 +99,14 @@ export function planPages(tree, opts = {}) {
       intro.parts.push({ path: [i], deep: true, heading: true });
       return;
     }
-    if ( match(opts.single, h2) ) {
+    if ( match("single", [i]) ) {
       pages.push({ main: [i], parts: [{ path: [i], deep: true, heading: false }], category: null });
       return;
     }
-    if ( match(opts.inline, h2) ) {
+    if ( match("inline", [i]) ) {
       intro.parts.push({ path: [i], deep: false, heading: true });
       h2.children.forEach((h3, j) => {
-        if ( match(opts.pages, h3) ) pages.push({ main: [i, j], parts: [{ path: [i, j], deep: true, heading: false }], category: null });
+        if ( match("pages", [i, j]) ) pages.push({ main: [i, j], parts: [{ path: [i, j], deep: true, heading: false }], category: null });
         else intro.parts.push({ path: [i, j], deep: true, heading: true });
       });
       return;
@@ -111,6 +126,32 @@ export function planPages(tree, opts = {}) {
     if ( hasText(h2.body) ) pages.find(p => p.category === i)?.parts.unshift({ path: [i], deep: false, heading: false });
   });
   return { pages, categories };
+}
+
+/**
+ * Match the pages of a translation with the pages of the reference language.
+ * Pages are compared group by group (a group is everything under one "##"), so a missing or
+ * extra section only affects its own group.
+ * @returns {{map:number[], groups:string[]}} map[i] = translated page index or -1 (use reference);
+ *          groups = reference headings of the groups that could not be aligned
+ */
+export function alignPages(refTree, refPlan, tree, plan) {
+  const map = refPlan.pages.map(() => -1);
+  if ( refTree.children.length !== tree.children.length ) return { map, groups: ["(whole file: different number of ## sections)"] };
+  const groupOf = page => page.main.length ? page.main[0] : "intro";
+  const byGroup = pages => pages.reduce((m, page, i) => m.set(groupOf(page), [...(m.get(groupOf(page)) ?? []), i]), new Map());
+  const ref = byGroup(refPlan.pages);
+  const loc = byGroup(plan.pages);
+  const groups = [];
+  for ( const [g, refIdx] of ref ) {
+    const locIdx = loc.get(g) ?? [];
+    if ( locIdx.length !== refIdx.length ) {
+      groups.push(g === "intro" ? refTree.text : refTree.children[g].text);
+      continue;
+    }
+    refIdx.forEach((r, k) => { map[r] = locIdx[k]; });
+  }
+  return { map, groups };
 }
 
 export const nodeAt = (tree, path) => path.reduce((n, i) => n.children[i], tree);

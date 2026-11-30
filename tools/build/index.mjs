@@ -4,6 +4,7 @@
  *   npm run build                 all languages
  *   npm run build -- --lang it    only one language
  *   npm run build -- --no-pack    write JSON only (build/json), skip LevelDB
+ *   npm run check                 no LevelDB, list untranslated pages, exit 1 on warnings
  */
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -11,13 +12,13 @@ import { parseArgs } from "node:util";
 import YAML from "yaml";
 import { compilePack } from "@foundryvtt/foundryvtt-cli";
 import * as C from "./config.mjs";
-import { parseMarkdown, planPages, pageMarkdown, nodeAt, sameShape } from "./parse.mjs";
+import { parseMarkdown, resolveOptions, planPages, alignPages, pageMarkdown, nodeAt } from "./parse.mjs";
 import { createRenderer, headingSlug, slugify } from "./render.mjs";
 import { createIdRegistry } from "./ids.mjs";
 import { convertImages } from "./assets.mjs";
 import { loadSceneSources, buildScenes } from "./scenes.mjs";
 
-const { values: args } = parseArgs({ options: { lang: { type: "string" }, "no-pack": { type: "boolean" } } });
+const { values: args } = parseArgs({ options: { lang: { type: "string" }, "no-pack": { type: "boolean" }, check: { type: "boolean" } } });
 const languages = C.LANGUAGES.filter(l => !args.lang || l.lang === args.lang);
 const structure = YAML.parse(await fs.readFile(C.STRUCTURE_FILE, "utf8"));
 const ids = await createIdRegistry();
@@ -37,7 +38,8 @@ for ( const [index, cfg] of structure.entries.entries() ) {
   const text = await readSource(C.REFERENCE, cfg.source);
   if ( text === null ) throw new Error(`Missing reference source ${cfg.source} in ${C.SITE_DIR}`);
   const tree = parseMarkdown(text);
-  const { pages, categories } = planPages(tree, cfg);
+  const options = resolveOptions(tree, cfg);
+  const { pages, categories } = planPages(tree, options);
   const key = keyOf(cfg.source);
   const entryId = ids.entry(key, tree.text);
   const pageIds = pages.map(p => {
@@ -47,7 +49,7 @@ for ( const [index, cfg] of structure.entries.entries() ) {
       : ids.page(`${key}#${slugify(node.text)}`, node.text, tree.text);
   });
   const categoryIds = Object.fromEntries(categories.map(i => [i, ids.other(`${key}@${slugify(tree.children[i].text)}`)]));
-  plans.push({ cfg, key, tree, pages, categories, entryId, pageIds, categoryIds, sort: (index + 1) * 1000 });
+  plans.push({ cfg, key, tree, options, pages, categories, entryId, pageIds, categoryIds, sort: (index + 1) * 1000 });
 }
 const folderIds = Object.fromEntries(Object.keys(structure.folders).map(k => [k, ids.other(`folder:${k}`)]));
 
@@ -83,31 +85,41 @@ async function writePack(pack, docs) {
 
 // 2. Every language --------------------------------------------------------------------------
 const images = []; // ImageJob list
+const report = {}; // translation coverage per language → build/report.json
 for ( const lang of languages ) {
   const pack = C.packName(structure.pack, lang.lang);
   const uuid = (entryId, pageId) => `Compendium.${C.MODULE_ID}.${pack}.JournalEntry.${entryId}`
     + (pageId ? `.JournalEntryPage.${pageId}` : "");
   const i18n = JSON.parse(await fs.readFile(path.join(C.ROOT, "lang", `${lang.lang}.json`), "utf8"));
 
-  // Trees for this language (fallback to the reference one when missing or misaligned)
+  // Pages of this language, aligned with the reference; misaligned or missing → reference text
+  const coverage = { pages: 0, fallback: [] };
   for ( const plan of plans ) {
-    const text = lang === C.REFERENCE ? null : await readSource(lang, plan.cfg.source);
+    const ref = plan.pages.map(page => ({ tree: plan.tree, page, fallback: lang !== C.REFERENCE }));
     let tree = plan.tree;
+    let sources = ref;
     if ( lang !== C.REFERENCE ) {
-      const candidate = text === null ? null : parseMarkdown(text);
-      if ( !candidate ) warn(lang.lang, `${plan.cfg.source}: missing, using ${C.REFERENCE.lang}`);
-      else if ( !sameShape(candidate, plan.tree) ) warn(lang.lang, `${plan.cfg.source}: headings not aligned with ${C.REFERENCE.lang}, using ${C.REFERENCE.lang} (add {#anchors} or fix headings)`);
-      else tree = candidate;
+      const text = await readSource(lang, plan.cfg.source);
+      if ( text === null ) warn(lang.lang, `${plan.cfg.source}: missing, using ${C.REFERENCE.lang}`);
+      else {
+        const local = parseMarkdown(text);
+        const localPlan = planPages(local, plan.options);
+        const { map, groups } = alignPages(plan.tree, plan, local, localPlan);
+        for ( const g of groups ) warn(lang.lang, `${plan.cfg.source}: "${g}" not aligned with ${C.REFERENCE.lang}, using ${C.REFERENCE.lang} for its pages`);
+        if ( local.children.length === plan.tree.children.length ) tree = local;
+        sources = ref.map((r, i) => map[i] < 0 ? r : { tree: local, page: localPlan.pages[map[i]], fallback: false });
+      }
     }
-    plan.local = { tree, fallback: tree === plan.tree && lang !== C.REFERENCE };
+    coverage.pages += sources.length;
+    sources.forEach((src, i) => { if ( src.fallback ) coverage.fallback.push(`${plan.cfg.source} › ${nodeAt(plan.tree, plan.pages[i].main).text}`); });
+    plan.local = { tree, sources };
   }
 
   // Link index: "<source>" and "<source>#<anchor>" → document
   const linkIndex = new Map();
   for ( const plan of plans ) {
-    const { tree } = plan.local;
     linkIndex.set(plan.cfg.source.toLowerCase(), { uuid: uuid(plan.entryId) });
-    plan.pages.forEach((page, p) => {
+    plan.local.sources.forEach(({ tree, page }, p) => {
       const pageUuid = uuid(plan.entryId, plan.pageIds[p]);
       const add = (slug, anchor) => {
         const k = `${plan.cfg.source.toLowerCase()}#${slug}`;
@@ -159,7 +171,7 @@ for ( const lang of languages ) {
       sort: f.sort, color: null, description: "", flags: {}, ...stats, _key: `!folders!${id}` });
   }
   for ( const plan of plans ) {
-    const { tree, fallback } = plan.local;
+    const { tree, sources } = plan.local;
     const renderer = createRenderer({
       link: resolveLink(plan.cfg.source),
       image: src => {
@@ -174,30 +186,33 @@ for ( const lang of languages ) {
       _id: plan.categoryIds[i], name: nodeAt(tree, [i]).text, sort: (n + 1) * 1000, flags: {},
       _key: `!journal.categories!${e}.${plan.categoryIds[i]}`
     }));
-    const pages = plan.pages.map((page, p) => ({
+    const pages = plan.pages.map((refPage, p) => ({
       _id: plan.pageIds[p],
-      name: nodeAt(tree, page.main).text,
+      name: nodeAt(sources[p].tree, sources[p].page.main).text,
       type: "text",
       title: { show: true, level: 1 },
-      text: { content: renderer.render(pageMarkdown(tree, page)), format: 1 },
-      category: page.category === null ? null : plan.categoryIds[page.category],
+      text: { content: renderer.render(pageMarkdown(sources[p].tree, sources[p].page)), format: 1 },
+      category: refPage.category === null ? null : plan.categoryIds[refPage.category],
       sort: (p + 1) * 1000,
       ownership: { default: -1 },
-      flags: {},
+      flags: sources[p].fallback ? { [C.MODULE_ID]: { fallback: C.REFERENCE.lang } } : {},
       ...stats,
       _key: `!journal.pages!${e}.${plan.pageIds[p]}`
     }));
     docs.push({
       _id: e, name: tree.text, folder: folderIds[plan.cfg.folder] ?? null, sort: plan.sort,
       categories, pages, ownership: { default: 0 },
-      flags: { [C.MODULE_ID]: { source: plan.cfg.source, lang: lang.lang, fallback } },
+      flags: { [C.MODULE_ID]: { source: plan.cfg.source, lang: lang.lang } },
       ...stats, _key: `!journal!${e}`
     });
   }
 
   await writePack(pack, docs);
   const pageCount = docs.reduce((n, d) => n + (d.pages?.length ?? 0), 0);
-  console.log(`${pack}: ${plans.length} journals, ${pageCount} pages`);
+  const translated = coverage.pages - coverage.fallback.length;
+  console.log(`${pack}: ${plans.length} journals, ${pageCount} pages`
+    + (lang === C.REFERENCE ? "" : `, ${translated}/${coverage.pages} translated (${Math.round(translated / coverage.pages * 100)}%)`));
+  report[lang.lang] = { pages: coverage.pages, translated, fallback: coverage.fallback };
 
   // Scenes of this language
   const scenePack = C.packName(sceneConfig.pack, lang.lang);
@@ -222,7 +237,16 @@ if ( !args["no-pack"] ) {
 const converted = await convertImages(images, warnings);
 console.log(`assets: ${new Set(images.map(i => i.output)).size} images (${converted} converted)`);
 await ids.save();
+await fs.writeFile(path.join(C.ROOT, "build/report.json"), `${JSON.stringify({ report, warnings }, null, 2)}\n`);
+if ( args.check ) {
+  for ( const [lang, r] of Object.entries(report) ) {
+    if ( !r.fallback.length ) continue;
+    console.log(`\n[${lang}] ${r.fallback.length} pages use the ${C.REFERENCE.lang} text:`);
+    for ( const f of r.fallback ) console.log(`  ${f}`);
+  }
+}
 if ( warnings.length ) {
   console.log(`\n${warnings.length} warnings:`);
   for ( const w of warnings ) console.log(`  ${w}`);
+  if ( args.check ) process.exitCode = 1;
 }

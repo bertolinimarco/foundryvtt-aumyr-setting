@@ -50,9 +50,16 @@
 - `Il Circlo` corretto in `Il Circolo`.
 - 6 titoli usavano uno spazio non separabile dopo `#`: sul sito non venivano mostrati come titoli.
 
-**Ancora aperto**
-- Fase 4: titoli non allineati tra le lingue (EN `aumar`, `thanaros`; FR `geography/README`, `jhert`, `thanaros`, `society`). Ora quei file usano l'italiano come ripiego.
-- 19 link verso la cronologia hanno ancore sbagliate già sul sito (`#_397-ce` invece di `#_397-ec`).
+**Fase 4 fatta**
+- Le traduzioni si allineano pagina per pagina, gruppo per gruppo (`alignPages`). Una sezione mancante fa usare l'italiano solo per le sue pagine, non per tutto il file. Le sezioni senza testo proprio, come "Distretti", non contano.
+- `npm run check`: costruisce senza LevelDB, elenca le pagine non tradotte ed esce con errore se ci sono avvisi (utile in CI). Il dettaglio finisce in `build/report.json`.
+- Correzioni nel repo del sito:
+  - FR: `Gherzul` e `Deadmor` erano al livello di titolo sbagliato;
+  - FR: mancava il titolo della foresta di Jhert, aggiunto come **Flamewoods**, il nome della mappa EN che vedono anche i giocatori FR;
+  - 18 link alla cronologia avevano le ancore sbagliate (`-ce` e `-ec` invertiti) o puntavano ad anni che non esistono nella cronologia EN.
+- **Risultato: IT, EN e FR tradotti al 100% (225 pagine su 225), 0 avvisi.** Non sono servite ancore `{#id}`.
+- Non ancora fatto: oggetti e PNG (`src/dnd5e`) esistono solo in italiano. Tradurli richiede un sistema dedicato: un file per lingua, con nome e descrizione per ID. Rimandato alla fase 8, insieme ai contenuti dell'almanacco.
+- I LevelDB in `packs/` vanno rigenerati con `npm run build` a mondo Foundry chiuso.
 
 ## 1. Situazione attuale
 
