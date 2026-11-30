@@ -1,0 +1,64 @@
+{
+  "folder": "rbIeGKhY1lKFRYIn",
+  "name": "Jademar",
+  "_id": "1MhswrFmaes6JT7E",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Jademar",
+      "type": "map",
+      "_id": "iafu1gjvpK87EB1C",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Conosciuta anche come “La Porta del Sud”, questa città è un grosso avamposto di scambio mercantile che funge da scalo per numerose carovane provenienti da molte regioni, come ad esempio Gwaldur, Thanaros e Dreamor. E’ famosa anche per ospitare un grosso quartiere religioso fortificato chiamato “Rifugio Oscuro” e controllato da alcuni potenti chierici di Vel-Shar. Si dice che il Tempio ospiti una reliquia leggendaria, anche se solo gli iniziati di questo culto possono venire a conoscenza dei segreti di questo luogo.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!1MhswrFmaes6JT7E.iafu1gjvpK87EB1C"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.1MhswrFmaes6JT7E",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!1MhswrFmaes6JT7E",
+  "categories": []
+}

@@ -1,0 +1,62 @@
+{
+  "folder": "mO1zICUZFa1cHymx",
+  "name": "Jhert",
+  "_id": "GGsNmfjuofpHXvQ9",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Jhert",
+      "type": "text",
+      "_id": "9Y67bwUD8vI6c8UR",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-jhert.webp\" /><p>Confinante con le Piane di Erthell a nord e con le Isole dei Morti a sud, Jhert è formato da un territorio in gran parte poco coltivato e selvaggio. Gli abitanti della regione tendono a spostarsi frequentemente da un insediamento all’altro per sfruttarne le risorse o per commerciare. La regione è famosa sia per la bellezza delle sue coste ma anche per la presenza allarmante di creature selvagge.</p><p></p><h2>Governo</h2><p>Il territorio di Jhert è suddiviso in monarchie feudali a carattere ereditario. I figli ereditano il trono, siano essi maschi o femmine. Ogni due anni in occasione della Festa del Tramonto i regnanti sono convocati nella capitale per discutere di questioni politiche e di governo attorno ad un grande banchetto. L’evento è molto sentito anche dalla popolazione, che si raduna nella città per commerciare con i visitatori, per vedere amici lontani da tempo o per informarsi sui pettegolezzi di corte.</p><p></p><h2>Guerra</h2><p>L’esercito della regione è formato dalla totalità delle singole guarnigioni dei feudi. Anche se prestano servizio nella città di origine e sotto il loro governante, i soldati sanno benissimo che in caso di conflitto saranno chiamati alle armi per difendere la regione, fianco a fianco con le altre armate dislocate nel territorio, o almeno una parte consistente di esse. Per questi motivi tutte le guarnigioni sono in qualche modo in diretto contatto, per consentire un rapido assestamento delle forze in caso di adunata.</p><p></p><h2>Popolazione</h2><p>Buona parte della popolazione vive sulla costa, preferendo la fresca brezza che si alza dal mare agli effluvi salmastri del bosco di Selvafiamma o alla solitudine delle Pianure. Il viaggio attraverso le montagne è difficoltoso, per cui molti optano per stabilirsi nelle città piuttosto che in piccoli paesi. Considerando che alcuni villaggi delle pianure a Nord sono oggetto di incursioni di vari gruppi di goblinoidi e altre creature, l’effetto sommario che ne risulta è quello di una società schiva e distante, che si preoccupa poco di conservare una propria identità regionale, preferendo vivere giorno per giorno la propria vita al riparo da occhi indiscreti.</p><p></p><h2>Religione</h2><p>Tradizionalmente, la regione è devota a Melian: molti dei suoi templi sono costruiti tra le montagne o vicino alla foresta di Selvafiamma. Grande importanza religiosa riveste anche l’insediamento della Fratellanza Rossa a Shieldbane, un piccolo paese ai piedi delle montagne. La posizione è stata scelta per via della vicinanza alle Rovine di Gherzul, l’antico complesso di catacombe sotterranee risalenti a periodi precedenti la colonizzazione.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.os37HBHLVN8zP3rA]{Silverstone}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.A9mU0QHFlqNB3voA]{Molos}</p><p>@UUID[JournalEntry.df3A36c2zBKeDqeI]{Pindar}</p><p></p><h2>Dungeon</h2><p>@UUID[JournalEntry.E6EZ66o8kcGqtYr7]{Sale del Tramonto}</p><p></p><h2>Foreste</h2><p>@UUID[JournalEntry.HU7bP0eHlAhFlOwy]{Selvafiamma}</p><p></p><h2>Fortezze</h2><p>@UUID[JournalEntry.gD2SZEJH5cxljxPq]{Shieldbane}</p><p></p><h2>Isole</h2><p>@UUID[JournalEntry.Ic6MXj7EXp5JVOwl]{Deadmor}</p><p>@UUID[JournalEntry.ctFN1uuqdsmgDcSU]{Etheris}</p><p></p><h2>Pianure</h2><p>@UUID[JournalEntry.P9aIwIJgtYmzaEiH]{Piane di Erthell}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!GGsNmfjuofpHXvQ9.9Y67bwUD8vI6c8UR"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!GGsNmfjuofpHXvQ9",
+  "categories": []
+}

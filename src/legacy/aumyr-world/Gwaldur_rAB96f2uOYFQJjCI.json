@@ -1,0 +1,62 @@
+{
+  "folder": "YgH4gTSfOw8Xo10H",
+  "name": "Gwaldur",
+  "_id": "rAB96f2uOYFQJjCI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Gwaldur",
+      "type": "text",
+      "_id": "7E9X5MofnShddiF7",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-gwaldur.webp\" /><p>La regione di Gwaldur rappresenta il profondo Sud con le sue numerose foreste impenetrabili, baie, insenature e isole. Nota per la presenza di miniere e antiche fortezze, città in rovina e straordinari paesaggi, Gwaldur si è guadagnata il titolo di “Gioiello del Sud”.</p><p></p><h2>Governo</h2><p>Impero feudale con governo ereditario. I principati sono malamente governati da monarchi i cui poteri sono limitati da accordi scritti con i nobili maggiori. Costoro rispondono alle deliberazioni del Supremo Imperatore. Il titolo corretto con il quale rivolgersi al sovrano è “Sua Trascendente Maestà Imperiale, Supremo Imperatore Hakkan III, Araldo della Luce”. Anche se si tratta di un borioso umano troppo occupato a mantenere il suo status regale e minacciato da ogni parte da complotti indipendentisti, è considerato un grande stratega e diplomatico. Famoso per soffrire di numerose paranoie, è seguito costantemente da un’élite di esperti in ogni campo del sapere. La Confraternita tende ad assecondare i capricci del sovrano, sapendo che l’intera regione di Gwaldur è unita solo grazie alla sua abilità politica.</p><p></p><h2>Guerra</h2><p>Le armate sono conosciute come “Mano Nera”, una milizia formata da soldati molto ben addestrati capitanati solitamente da un Generale. Rispondono alle dirette volontà dell’Imperatore Hakkan III che in periodi di pace li utilizza come guardie cittadine e ronde di frontiera. Chiunque può arruolarsi nelle armate della Mano Nera e guadagnarsi da vivere, o scalare i ranghi della società: molti sovrani locali sono ex-comandanti premiati con un feudo per i numerosi anni di servizio alla regione.</p><p></p><h2>Popolazione</h2><p>La gente di Gwaldur è nota per aver dato i natali ad alcuni tra i più intrepidi esploratori e ranger conosciuti. L’estensione delle sue foreste è pari solamente a quelle della vicina isola di Inkari e non è raro trovare esperti di alchimia anche tra la popolazione non avventuriera. Mentre nell’entroterra si guadagnano da vivere come boscaioli o come falegnami, a nord di Lagoprofondo i mercanti approfittano della Strada del Sud per proporre la loro mercanzia ai viandanti di passaggio. La regione è anche nota per l’alto carisma e la bellezza delle sue donne, capaci di stregare un uomo con un solo sguardo.</p><p></p><h2>Religione</h2><p>L’Imperatore Hakkan III è generalmente tollerante con ogni tipo di culto, purché rispetti le leggi e le convenzioni dettate dall’impero.</p><p></p><h2>Capitali</h2>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!rAB96f2uOYFQJjCI.7E9X5MofnShddiF7"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!rAB96f2uOYFQJjCI",
+  "categories": []
+}

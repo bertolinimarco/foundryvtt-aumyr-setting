@@ -1,0 +1,64 @@
+{
+  "folder": "vaLzjIWhCzdjgUtl",
+  "name": "Brean",
+  "_id": "7vFGO6XxWDHCwtAe",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Brean",
+      "type": "map",
+      "_id": "6jgTCwMA7db3EbBS",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La città di Brean risulta ben visibile anche da grosse distanze, data la sua alta Torre Celeste. Questa struttura rappresenta il centro governativo della regione e i svariati livelli interni ospitano il cuore dell’amministrazione dei Mercanti. Le abitazioni cittadine sono costruite utilizzando una particolare pietra con venature verdastre, ricavata dalle Montagne di Smeraldo. L’aspetto della città al tramonto è quindi quello di una girandola di colori e luci che ispira meraviglia e tranquillità al visitatore. Quasi tutti si dedicano fin dalla giovane età al commercio delle pietre, dall’estrazione fino alla trasformazione in ottime gemme. Le numerose botteghe artigiane che punteggiano la città sono spesso a conduzione familiare, visto che l’arte viene trasmessa soprattutto in famiglia.</p><p></p><h4>Storia</h4><ul><li><p>240 EC Brean viene fondata da un gruppo di avventurieri, utilizzando le molteplici ricchezze estratte dalle vicine Montagne di Smeraldo.</p></li><li><p>900 EC Inizia un’invasione nanica che terrà in assedio la città per cinque anni. I nani delle Montagne di Smeraldo, capitanati da Wortus Malagar, prendono possesso della città scavando gallerie ed entrando dal sottosuolo. Il loro obiettivo è riportare nelle montagne le ricchiezze rubate in decenni di saccheggi da parte di avventurieri e criminali.</p></li><li><p>950 EC La città vive un periodo di governo nanico ma vari tumulti interni fra razze spingono la popolazione sull’orlo della guerra civile.</p></li><li><p>1300 EC Dopo varie dittature di potenti mercanti, vengono stipulati accordi con nani e altre razze delle montagne vicine. Vengono fondate varie società commerciali di scavatori e intagliatori di gemme, Il Mercatus acquista il potere e il controllo occulto della città.</p></li></ul><p></p><h3>Distretti</h3><p></p><h4>Distretto degli Intagliatori</h4><p>Contiene la maggior parte delle attività commerciali della città, taverne e ristori. Nelle sue numerose vie laterali è possibile vedere all’opera i famosi intagliatori di Brean, intenti nel loro lavoro fuori dalle loro piccole botteghe. In questa zona è anche possibile trovare il centro cittadino, formato da costruzioni di pietra con smeraldo fuso proveniente dalle vicine montagne. Non è raro che alcuni avventurieri stacchino pietre per raffinarle e cercare di ricavarci qualche moneta, anche se la zona è sorvegliata giorno e notte.</p><p></p><h4>Quartiere dei Cercatori</h4><p>Si tratta di una moltitudine di case e abitazioni sorte intorno al centro storico della città. E’ il luogo dove si trova la popolazione meno benestante, formato da bassifondi, caserme di mercenari e gilde minori. Alcune botteghe vendono a basso prezzo monili di scarso valore, per cercare moneta facile adatta a sopravvivere al tenore di vita dei quartieri più ricchi.</p><p></p><h4>Lungo Cammino</h4><p>La lunga strada in salita che conduce alla Torre Celeste è il vero cuore della città. Qui si possono trovare i migliori mercanti e attrazioni per avventurieri o gente di passaggio. Ai lati della strada vi sono mercati sempre aperti, templi, biblioteche, negozi di oggetti magici, alchimisti, armaioli, bardi, spettacoli teatrali, feste itineranti, e molte altre attività.</p><p></p><h3>Luoghi importanti</h3><p></p><h4>Torre Celeste</h4><p>Simbolo distintivo della città, la Torre Celeste è visibile da diversi chilometri di distanza nelle pianure circostanti ed è un vero e proprio capolavoro di architettura e ingegneria. Ospita il governo della regione e suoi diversi piani contengono rarità e oggetti preziosi di ogni genere. L’ingresso ai piani alti della Torre Celeste è vietato, tranne ai Mercanti. L’intera struttura è talmente avvolta dal mistero che si dice nella sua sommità vi sia una stanza segreta che custodisce al suo interno un antico portale Askari.</p><p></p><h4>Forgia delle Meraviglie</h4><p>E’ un negozio di oggetti magici, costruito intorno all’unico esemplare rinvenuto di antica Forgia Askari. Famoso per la compravendita e la realizzazione di oggetti rari e potenti, è possibile trovare o commissionare pressochè qualsiasi arma o armatura, purchè si possiedano abbastanza denari per pagare i mastri fabbri che vi lavorano.</p><p></p><h4>Parco delle Pietre</h4><p>Così denominato per via delle numerose statue di pietra bianca sparse per tutta la sua grandezza, il parco cittadino è un’oasi di tranquillità lontano dal caos delle vie degli intagliatori di gemme. Tutta la zona è come un gigantesco libro di storie: le statue rappresentano divinità, eroi, mostri, animali e altre bizzarrie.</p><p></p><h4>La Chiave di Volta</h4><p>Si tratta della più grande casa da gioco del continente. Un’enorme cupola multicolore sulla sommità di Lungocammino, che funge anche da porta d’ingresso verso la Torre Celeste. Al suo interno si trovano stanze sfarzose dedicate all’intrattenimento economico di mercanti e facoltosi clienti in cerca di fortuna.</p><p></p><h4>Casa degli Eterni Sospiri</h4><p>Questa fatiscente struttura è famosa in tutta la regione per essere uno dei luoghi più singolari e infestati da spiriti che si conoscano. Antica casa di piacere, la stuttura è ora un luogo sinistro: si dice che possieda numerose stanze con zone di magia morta, e data la sua importanza è sorvegliata dalla Società di Dorne, che la utilizza anche a scopo didattico per attività spiritiche e conoscenze soprannaturali.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!7vFGO6XxWDHCwtAe.6jgTCwMA7db3EbBS"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.7vFGO6XxWDHCwtAe",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!7vFGO6XxWDHCwtAe",
+  "categories": []
+}

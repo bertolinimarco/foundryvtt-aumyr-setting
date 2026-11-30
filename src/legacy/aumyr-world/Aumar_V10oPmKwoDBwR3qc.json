@@ -1,0 +1,65 @@
+{
+  "folder": "ZiXUmCuHiCbbpeKK",
+  "name": "Aumar",
+  "_id": "V10oPmKwoDBwR3qc",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Aumar",
+      "type": "map",
+      "_id": "DtP5vGDKhzg6bbNj",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-aumar.webp\" /><p>Aumar è un territorio punteggiato da flora e fauna lussureggiante, campi coltivati e verdi colline. E’ una grande regione che comprende vaste pianure verdeggianti, pascoli, fiumi e grandi laghi. Un luogo magico di pace e tranquillità. E’ possibile percorrere strade e sentieri fino al cuore delle sue foreste e la gente è molto tollerante nei confronti degli stranieri che visitano i suoi paesaggi. Anche se il luogo rappresenta in un certo senso “il Grande Giardino Verde di Aumyr”, sono molti i pericoli che si annidano tra i suoi campi sterminati.</p><p></p><h3>Governo</h3><p>Democrazia di stampo federalista. I Capi dei singoli villaggi e città si riuniscono annualmente ad Atanis per discutere di politica e raccolti, guerra e arti, sotto il controllo di un rappresentante designato dalla Confraternita (solitamente un incantatore di rango elevato) che non possiede poteri decisionali ma solo di controllo, in modo da evitare che uno dei Capi tenti un colpo di stato. La regione tiene molto alla propria indipendenza da controlli esterni, al punto tale che l’ingerenza della Confraternita non è mai vista di buon occhio dalla popolazione.</p><p></p><h3>Guerra</h3><p>La regione non dispone di un esercito organizzato o un piano di battaglia che prepari la popolazione ad un potenziale conflitto: in caso di attacco, i maschi, siano essi contadini o fabbri, vasai o veri e propri soldati, formano il grosso dell’esercito; le donne, i bambini e gli anziani che non possono combattere tendono invece a ritirarsi nelle profondità della Foresta della Voce. In passato l’antica foresta assunse il ruolo di rifugio sicuro per la popolazione delle città e dei villaggi vicini: ancora oggi è possibile imbattersi in qualche avamposto nascosto o resti di insediamenti passati, avvolti da rampicanti e dalla volta dei grandi alberi.</p><p></p><h3>Popolazione</h3><p>Data la conformazione del territorio, la popolazione di Aumar è dedita principalmente all’agricoltura, alla pastorizia ed altre attività campestri. Molti proprietari terrieri sono benestanti grazie al ricco terreno della regione, che provvede al fabbisogno di circa metà del continente per quanto riguarda la fornitura di carne, cereali e grano.</p><p></p><h3>Religione</h3><p>Anche se ad Atanis e nelle città è possibile trovare templi di ogni divinità, la maggioranza della popolazione adora Savas e Melian, per via della loro influenza sulla vita quotidiana, sul raccolto e sulla ciclicità dell’esistenza. Rari invece sono i culti dedicati al caos e alla decadenza: si dice che Vel-Shar abbia poca influenza in questa regione, ma alcune testimonianze di santuari nascosti a lei dedicati sembrano smentire queste credenze.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.fcBhubtQqtsNNaon]{Atanis}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.KspGQlcszGNhzcwS]{Erth}</p><p>@UUID[JournalEntry.3yyxpeRpiw2GBNO8]{Gamaran}</p><p>@UUID[JournalEntry.q7RNMQKr4YR3Tstv]{Lakeside}</p><p>@UUID[JournalEntry.TMMt9DlNZ4POO9Qq]{Lamòra}</p><p>@UUID[JournalEntry.ZqChyFbHyNR30Uzf]{Oldcross}</p><p></p><h2>Foreste</h2><p>@UUID[JournalEntry.px4mYyHtLfLNJZ4e]{Foresta della Voce}</p><p>@UUID[JournalEntry.SZcI5tmXwFYJKMNL]{Radura di Bel-Vor}</p><p></p><h2>Laghi</h2><p>@UUID[JournalEntry.dRpIIcLAKPNKa6Tj]{Lago Magmoor}</p><p>@UUID[JournalEntry.Pb4Tge0wuUoGMcPw]{Lago Meras}</p><p>@UUID[JournalEntry.d70uWNTkJZxANkAD]{Lago Thun}</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!V10oPmKwoDBwR3qc.DtP5vGDKhzg6bbNj"
+    }
+  ],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!V10oPmKwoDBwR3qc",
+  "categories": []
+}

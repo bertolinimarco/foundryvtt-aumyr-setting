@@ -1,0 +1,62 @@
+{
+  "folder": "0WB5OWmZb8P5Xs3N",
+  "name": "Zeitan",
+  "_id": "YR9AJlU32LSMi2in",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Zeitan",
+      "type": "text",
+      "_id": "pp4cAZ3rqq7osBxt",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-zeitan.webp\" /><p>Zeitan è il territorio compreso tra i Picchi della Mente ad ovest e i Corni delle Tempeste a nord-est. Anche se è famosa per le sue numerose montagne, la regione è caratterizzata da un vasto numero di biomi come paludi, pianure, colline e perfino un lago centrale. La regione è spesso meta di chi voglia ammirare l’architettura dei villaggi su palafitte nelle Paludi Moorson, la singolarità delle valli montane dei Corni delle Tempeste, o i misteri dei Picchi della Mente.</p><p></p><h2>Governo</h2><p>Il Governo di Zeitan è una monarchia assoluta ereditaria. Re Kormonth IV, un anziano guerriero, siede sul trono della Sala Grande di Nordur. In tempi antichi potrà anche essere stato uno dei più forti combattenti del continente, ma oggi è solo uno stanco umano su un trono scomodo e accerchiato da complotti volti a detronizzarlo. Avventurieri di varia estrazione si sono battuti per il controllo del potere, ma il Re sembra sempre ritrovare le forze quando si tratta di mantenere il proprio posto al governo.</p><p></p><h2>Guerra</h2><p>Gli eserciti di Zeitan sono sotto il diretto controllo della monarchia. In tempo di pace, i soldati svolgono funzione di guardie cittadine, protettori delle strade e in generale risolvono le dispute tra gli abitanti, con il benestare del Re. Anche se svolgono funzioni guiridiche, l’ultima parola spetta sempre al sovrano. La milizia non esita ad utilizzare la forza bruta per sedare risse o scontri. Tra di loro sono divisi in ranghi in base all’anzianità di servizio e raramente vi è mancanza di disciplina militare.</p><p></p><h2>Popolazione</h2><p>La popolazione di Zeitan è abituata ad avere a che fare con gli stranieri che visitano i suoi territori e numerose sono le razze che hanno colonizzato la regione. Nei vari villaggi di Zeitan è possibile trovare governi di Nani, fabbri Elfi, stallieri Halfling e tavernieri Mezzelfo. Tutti sono tendenzialmente socievoli e altrettanto dediti al bere. Non vi sono tratti distintivi per gli abitanti, e questo porta spesso numerose discussioni su vari problemi di paternità.</p><p></p><h2>Religione</h2><p>La popolazione venera tutti gli dèi, ma in questa regione vi sono percentuali di senza-dio più alte che in tutto il continente. Coloro che scelgono questa via sono comunque malvisti, come se l’assenza di un credo influisse in qualche modo sulla popolazione di tutto il territorio. Qualcuno pensa che la massiccia presenza di atei porti le divinità a diminuire la quantità di attenzione verso Zeitan, contribuendo a popolare i dungeon di mostri, non morti e altre creature terribili.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.LBO5uwvbQrM98ssh]{Nordur}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.YHfF9YQuFMeocxbj]{Fel-Doras}</p><p>@UUID[JournalEntry.ayRq0zorh7zKuTfx]{Innerdale}</p><p>@UUID[JournalEntry.Q8ZINXKDnsUwk15A]{Zaldar}</p><p></p><h2>Dungeon</h2><p>@UUID[JournalEntry.48s5Nb2gt9VW2DLa]{Morius}</p><p></p><h2>Fortezze</h2><p>@UUID[JournalEntry.kuU7ljZ50uO4dXnu]{Cittadella del Vuoto}</p><p>@UUID[JournalEntry.bjEqIZ6tNzEDSC3b]{Faux-Edge}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!YR9AJlU32LSMi2in.pp4cAZ3rqq7osBxt"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!YR9AJlU32LSMi2in",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "KbsgFm5yG3xwPIgz",
+  "name": "Avaranth",
+  "_id": "R7yxDsq29x38zZHy",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Avaranth",
+      "type": "map",
+      "_id": "jX9gDOw4IKYSqEhO",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Lo scavo di Avaranth e più in generale l’intera area collinare denominata Colline Windarn è uno dei siti più singolari dell’intera regione. Qui i venti seguono correnti proprie ed è quasi impossibile stabilire se la prossima corrente possa alzare interi banchi di sabbia rossa, nebbie o altri strani fenomeni atmosferici. Al centro delle Colline, Avaranth è una città in rovina infestata da creature selvagge e altri mostri. E’ stata per anni (ed è ancora oggi) campo di prova degli avventurieri più dotati della zona e sede di numerose spedizioni della Società di Dorne.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!R7yxDsq29x38zZHy.jX9gDOw4IKYSqEhO"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!R7yxDsq29x38zZHy",
+  "categories": []
+}

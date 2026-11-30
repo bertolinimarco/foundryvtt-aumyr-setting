@@ -1,0 +1,64 @@
+{
+  "folder": "urjqTLD859rDfCm5",
+  "name": "Fonte Lucente",
+  "_id": "HO3ZSRTPochBm4LM",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fonte Lucente",
+      "type": "map",
+      "_id": "Xmle8ZTm9zS9CK3R",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il luogo consiste in una piccola vallata attraversata da uno degli affluenti del Grande Fiume. Anche se vi sono pochi alberi nella zona circostante, è un luogo apprezzato per il suo clima fresco e sempre primaverile. Il nome deriva dalla sorgente del fiume, che sgorga da una grotta lucente, caratteristica che è data dalla brillantezza della roccia minerale che riflette la luce del sole della vallata.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!HO3ZSRTPochBm4LM.Xmle8ZTm9zS9CK3R"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!HO3ZSRTPochBm4LM",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "bGF5oTbUDFA5Vt2s",
+  "name": "Fortezza di Oduur",
+  "_id": "Mhu6olSHf4FQGWn6",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fortezza di Oduur",
+      "type": "map",
+      "_id": "79MgoQWAAmIWeRmC",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa roccaforte di pietra arenaria e basalto posta su un fianco della montagna ricorda al viaggiatore la bellezza e il mistero della regione di Gwaldur. Le carovane della regione fanno molta attenzione a non transitare vicino alle sue imponenti mura, per “non svegliare chi sorveglia il passo”. Qualsiasi cosa questo significhi.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Mhu6olSHf4FQGWn6.79MgoQWAAmIWeRmC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Mhu6olSHf4FQGWn6",
+  "categories": []
+}

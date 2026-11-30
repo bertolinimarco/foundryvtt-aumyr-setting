@@ -1,0 +1,64 @@
+{
+  "folder": "f7qW7kEYJrkDbCML",
+  "name": "Uduel",
+  "_id": "DrqLs2lbHGNza07j",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Uduel",
+      "type": "map",
+      "_id": "HqiK1UpTwmF2CeP2",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Un tempo scavo archeologico protetto dalla Confraternita, oggi è costituito da un dungeon con diverse camere sotterranee. La Confraternita ha preferito tenere viva la tradizione di questo luogo, organizzando ogni cinque anni, in onore degli dei, una competizione magica all’interno delle rovine. Anche se non si tratta di un vero e proprio Torneo come quello di Skyreel, è vista da alcuni maghi come un’occasione per guadagnarsi contatti importanti all’interno della Confraternita.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!DrqLs2lbHGNza07j.HqiK1UpTwmF2CeP2"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!DrqLs2lbHGNza07j",
+  "categories": []
+}

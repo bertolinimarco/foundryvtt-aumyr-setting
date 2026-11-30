@@ -1,0 +1,64 @@
+{
+  "folder": "n2wWj28tnyQiLBj7",
+  "name": "Zarhia",
+  "_id": "b2jmzrXMjRqLdJ7i",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Zarhia",
+      "type": "map",
+      "_id": "1JiU3qcII3Us78ZH",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Al di là delle Sorgenti del Magma sorge la città di Zarhia, un ritrovo di pirati e contrabbandieri che sostano nella Baia del Drago. Il porto è molto frequentato anche da avventurieri che cercano un passaggio (a caro prezzo) via mare per raggiungere le isole o qualche costa lontana. Salendo verso la piazza è possibile visitare L’Emporio di Yorun, un alchimista elfo famoso per la sua bassa statura, tanto da far riconsiderare la sua appartenenza alla razza elfica, e una serie di viuzze laterali conosciute come I Fiumi che ospitano una rete di ex-marinai dediti al mercato nero.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!b2jmzrXMjRqLdJ7i.1JiU3qcII3Us78ZH"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!b2jmzrXMjRqLdJ7i",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "j75ye19QmqUbeECp",
+  "name": "Pendor",
+  "_id": "bvjpFuLOgsN87VQd",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Pendor",
+      "type": "map",
+      "_id": "ufeI8QwGJIaJCW5Q",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Pendor, la Vecchia capitale di Thanaros, rappresenta un trionfo di architettura del passato: palazzi dalle morbide linee ricurve, guglie decorate, fontane dallo stile ricercato e decorazioni frutto di mani esperte sono visioni molto comuni in tutta questa vecchia città. Degno di nota è il quartiere popolare, recentemente obiettivo di restauri e caratterizzato da un commercio fiorente. Oggi quasi tutti gli edifici governativi sono vuoti o convertiti in sontuosi palazzi per nobili o mercanti.</p><p></p><h4>Storia</h4><ul><li><p>341 EC La città sorge in un luogo strategico, vicino ai deserti di Thanaros. Un tempo fu avamposto mercantile di nomadi diretti verso la Via della Sete, rifugio di carovane e sede di molte compagnie mercantili. Per secoli costituirà un centro di diversi poteri, politici e religiosi.</p></li><li><p>1538 EC Mentre Viriana viene considerata Città Libera, Pendor è corrotta dal controllo delle vecchie famiglie schiaviste della città. Sarà solo questione di tempo prima che il governo cada e venga posto sotto il controllo del popolo.</p></li><li><p>1845 EC La città viene invasa da creature serpentiformi provenienti dal sottosuolo. Viene creata la Setta dei Sussurri, un mistico culto sotterraneo dedito alla loro adorazione i cui membri infesteranno la città per alcuni decenni.</p></li><li><p>1897 EC Un gruppo di avventurieri trova e distrugge il covo della Setta dei Sussurri, un dedalo di camere piene di serpenti ed altre creature innominabili. Si scopre che la sua influenza fu così grande da arrivare a corrompere gli stessi rappresentanti del governo. L’anno successivo viene eletto un nuovo gruppo di Anziani, in base alla volontà popolare.</p></li></ul><p></p><h3>Distretti</h3><p></p><h4>Quartiere delle Danze</h4><p>Il distretto è stato oggetto di un recente restauro sia territoriale che commerciale. Gran parte del popolo abita ancora tra le sue strette vie piene da case basse di pietra. Un tempo ospitava le case popolari e le baracche degli schiavi e dei gladiatori dell’arena, taverne e famose case di piacere.</p><p></p><h4>Vicoli delle Ombre</h4><p>A dispetto del loro nome, i vicoli ospitano la classe media della società. Vengono chiamati così per via di una potente gilda di assassini che una volta trovava riparo tra le sue strade tortuose. Oggi la gilda è scomparsa da tempo e il suo quartier generale sotterraneo è stato convertito in un santuario dedicato a Hardon.</p><p></p><h4>La Piazza Dimenticata</h4><p>Un tempo la zona ospitava il centro cittadino. L’area fu poi teatro di una misteriosa esplosione magica che fece comparire alcune vene d’oro puro nel terreno circostante. Subito la zona venne assaltata e scavata in poco tempo: la gente iniziò a costruire casa qui nella speranza di poter scavare indisturbata nel proprio terreno. Qualche anno dopo le abitazioni costituiscono un quartiere vero e proprio e il centro cittadino viene trasferito al Palazzo di Vetro.</p><p></p><h3>Luoghi importanti</h3><p></p><h4>Pozzo del Sangue</h4><p>C’è stato un tempo in cui eroi, gladiatori, bestie e schiavi combattevano sia per il proprio piacere che per il popolo di Pendor. Ora il Pozzo è una gigantesca cumulo di macerie nerastre a cielo aperto. Le sue stanze sotterranee sono infestate da spiriti e oscure presenze, rese potenti e tormentate da centinaia di anni di violenza, uccisioni e massacri.</p><p></p><h4>Rifugio della Mente</h4><p>Uno strano complesso sotterraneo funge da base per un culto di natura neutrale dedito a pratiche divinatorie e psichiche chiamato Setta delle Sussurri. L’accesso è costituito da un’anonima architrave che ospita un portale attivabile dagli appartenenti al culto. Costoro possiedono la capacità di sondare le menti e i ricordi di una creatura vivente. Si pensa che gran parte dei vecchi schiavisti abbia fatto parte del culto e i più paranoici credono che nel profondo delle caverne del sotterraneo vengano praticati rituali segreti.</p><p></p><h4>Il Palazzo di Vetro</h4><p>Si tratta di una grande piramide a base triangolare costitutita da lastre di vetro traslucido e divisa al suo interno in diversi piani. Si possono trovare templi, abitazioni nobiliari, attività commerciali e uno splendido giardino interno. L’ambiente è diverso rispetto all’esterno: aria fresca, temperatura ideale e una generale sensazione di benessere portano molti visitatori a trascorrere intere giornate al suo interno. I piani superiori della piramide sono accessibili solo alle personalità più importanti della città.</p><p></p><h4>Minareto Stellato</h4><p>Questo palazzo si trova in un angolo della capitale, spesso ignorato da tutti i visitatori per via della sua funzione: punto di ritrovo per vecchi maghi e avventurieri. La zona, malgrado il suo aspetto ordinario, è protetta da potenti magie. Gli incantesimi di trasporto, divinazione e individuazione non funzionano. Nella struttura si entra solo su invito e nessuno sa come sia organizzata all’interno.</p><p></p><h4>La Fiala Eterea</h4><p>Ad ogni ora del giorno e della notte è possibile vedere una fila di persone che tentano di acquistare qualche pozione in questa bottega alchemica. Si dice che il proprietario conosca dei metodi per rendere permanenti alcuni effetti derivati dalle pozioni. In realtà egli possiede una conoscenza profonda datagli da un antico e misterioso tomo che trovò quando era un avventuriero.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!bvjpFuLOgsN87VQd.ufeI8QwGJIaJCW5Q"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.bvjpFuLOgsN87VQd",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!bvjpFuLOgsN87VQd",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "Iy1B5NvgCN1qBffA",
+  "name": "Erth",
+  "_id": "KspGQlcszGNhzcwS",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Erth",
+      "type": "map",
+      "_id": "KiHYveygKZAiTF8z",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa città è costruita attorno ad una fonte magica che funge anche da sorgente per il Fiume Mor. La fonte è talmente pura che la vegetazione che cresce ai margini del fiume è quasi tutta commestibile o comunque utilizzabile per infusi o componenti curativi.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!KspGQlcszGNhzcwS.KiHYveygKZAiTF8z"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!KspGQlcszGNhzcwS",
+  "categories": []
+}

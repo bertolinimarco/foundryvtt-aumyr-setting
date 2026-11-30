@@ -1,0 +1,64 @@
+{
+  "folder": "1m24zwhPolLMm5hj",
+  "name": "Riordan",
+  "_id": "UAZprhRf1aTSM7ss",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Riordan",
+      "type": "map",
+      "_id": "IvI6YGliiMmuYpsc",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La città si trova su un alto crinale ed è possibile raggiungerla solo attraverso un ascensore posto alla base, che innalza merci e persone per più di trenta metri. Questa antica opera meccanica esiste grazie alle invenzioni di un certo Germag Rox, ma di costui si è praticamente perso ogni ricordo. L’ascensore comunque funziona ancora e non ha praticamente bisogno di manutenzione, grazie alle corde formate da una lega di oro e argento pressoché indistruttibile. Salendo in città si può sostare ai “Due Bauli”, la locanda cittadina famosa per un liquore unico e dalle proprietà speciali chiamato Naqatl.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!UAZprhRf1aTSM7ss.IvI6YGliiMmuYpsc"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!UAZprhRf1aTSM7ss",
+  "categories": []
+}

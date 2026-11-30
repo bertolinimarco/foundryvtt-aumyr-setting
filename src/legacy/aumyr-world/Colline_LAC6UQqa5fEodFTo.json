@@ -1,0 +1,22 @@
+{
+  "name": "Colline",
+  "sorting": "a",
+  "folder": "7QMcX9zZomii8lOh",
+  "type": "JournalEntry",
+  "_id": "LAC6UQqa5fEodFTo",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762537,
+    "modifiedTime": 1719556762537,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!folders!LAC6UQqa5fEodFTo"
+}

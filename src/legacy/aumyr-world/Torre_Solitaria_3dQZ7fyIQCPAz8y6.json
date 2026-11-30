@@ -1,0 +1,64 @@
+{
+  "folder": "bLPUZYgM8UP0nqgp",
+  "name": "Torre Solitaria",
+  "_id": "3dQZ7fyIQCPAz8y6",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Torre Solitaria",
+      "type": "map",
+      "_id": "CXzHUU78Jar6uLXY",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Un tempo dimora di un qualche potente stregone, è una grossa struttura dalle forme inusuali che non sembra restare nel proprio posto per molto tempo. E’ talmente vecchia da essere considerata un’attrazione permanente della regione. La torre si sposta casualmente e in continuazione tra le Colline del Silenzio, senza però mai uscirne. La Confraternita ha spesso tentato di dissolvere i potenti incantesimi che la circondano, senza successo. Oggi il luogo è frequentato da molti avventurieri amanti del rischio che tentano di trovare la Torre, convinti che la qualsiasi cosa si trovi nelle stanze più alte possegga un valore inestimabile.</p><h2></h2>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!3dQZ7fyIQCPAz8y6.CXzHUU78Jar6uLXY"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!3dQZ7fyIQCPAz8y6",
+  "categories": []
+}

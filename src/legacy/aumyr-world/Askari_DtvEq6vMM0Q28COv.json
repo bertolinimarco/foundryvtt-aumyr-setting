@@ -1,0 +1,62 @@
+{
+  "folder": "7Zn80IvM37Rq9R8N",
+  "name": "Askari",
+  "_id": "DtvEq6vMM0Q28COv",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Askari",
+      "type": "text",
+      "_id": "0e2nJYgNnXE03XBQ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Secondo le leggende, gli Askari (Antichi Askari o semplicemente Antichi) erano un potentissimo popolo di Ascesi, ovvero creature dalla sconfinata intelligenza e potere, con la capacità di manipolare la materia del creato. Quale è stato il destino degli Askari? Erano divinità, demoni, potenti stregoni, esseri provenienti da altre dimensioni, o erano semplicemente una grande razza tecnologicamente avanzata? Ad oggi queste domande rimangono senza risposta.</p><p>Le prove tangibili della loro esistenza sono spesso sotto gli occhi di tutti: grandi costruzioni nascoste o sepolte in luoghi remoti, dungeon infestati di creature abominevoli e punteggiati da frammenti di una tecnologia metallurgica avanzata. Le leggende circa loro sparizione da Aumyr sono innumerevoli. L’antica civlizzazione degli Askari costituisce parte integrante del mito degli Ascesi, detto anche Teoria degli Antichi.</p><p></p><h3>La Conoscenza</h3><p>Il mondo é permeato di magia. Ma da cosa viene alimentata e qual é la sua origine? Questa e altre nozioni sono classificate come Conoscenza. Spesso le scoperte riguardano sopratutto l’antica razza degli Askari per cui per la maggior parte delle persone gli studiosi della Conoscenza sono esperti nelle culture pre-colonizzazione. In realtà il campo di sapere definito come Conoscenza riguarda anche altri aspetti, come la creazione di oggetti magici e di nuovi incantesimi, l’alchimia e in generale la percezione del Multiverso.</p><p>In molti pensano che la magia sia il tessuto che connette il mondo, una rete che unisce la realtà visibile a quella invisibile. Gli Askari se ne sono andati dal pianeta, ma la loro traccia sopravvive tra gli incantesimi, i rituali, i costrutti magici, gli Osservatori e i Portali, strutture di incredibile ingegno e non riproducibili con gli strumenti attuali. Molta della cultura antica è oggi perduta nel tempo e ha assunto il nome di Conoscenza. I più saggi sono convinti che giocare con la Conoscenza non sia saggio né sicuro. Eppure, ci sono sempre avventurieri pronti a scavare le sabbie dei deserti infuocati, o ad esplorare il sottosuolo in cerca di poteri perduti e immense ricchezze.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!DtvEq6vMM0Q28COv.0e2nJYgNnXE03XBQ"
+    }
+  ],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!DtvEq6vMM0Q28COv",
+  "categories": []
+}

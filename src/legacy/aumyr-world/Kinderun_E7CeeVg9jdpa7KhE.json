@@ -1,0 +1,64 @@
+{
+  "folder": "mVMsgosiK48IpM2s",
+  "name": "Kinderun",
+  "_id": "E7CeeVg9jdpa7KhE",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Kinderun",
+      "type": "map",
+      "_id": "AFgZN3SeBb4TAgHz",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La struttura della città è frastagliata come la costa stessa che la ospita: numerose piattaforme incastonate nella roccia a qualche metro sul mare e collegate da ponti in corda e legno rendono il paesaggio unico e singolare. I pescatori calano le loro barche dai depositi con delle corde al mattino, per poi ritirarle la sera e immagazzinare il pescato. Ma è durante la notte che Kinderun si rivela nella sua vera natura: un posto magico e misterioso, dove le leggende locali proliferano all’aumentare dei boccali di liquore alle taverne. Uno dei numerosi pettegolezzi narra di un cunicolo segreto che porta in una grotta sotterranea ricavata sotto le montagne vulcaniche vicine, un luogo strano dove una sfera parlante rivela il destino di chi la trova.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!E7CeeVg9jdpa7KhE.AFgZN3SeBb4TAgHz"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!E7CeeVg9jdpa7KhE",
+  "categories": []
+}

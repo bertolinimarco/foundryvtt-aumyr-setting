@@ -1,0 +1,64 @@
+{
+  "folder": "6yR8wkta4wR3UCNh",
+  "name": "Fauci di Orne",
+  "_id": "jPVUjpEba2PGmLhE",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fauci di Orne",
+      "type": "map",
+      "_id": "A3B3GF8Jk8Fl3LCl",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Complesso di montagne e vulcani attivi, sorgenti magmatiche e geyser di superficie, le Fauci di Orne sono uno dei luoghi più singolari di Aumyr. I saggi pensano che le placche di terra sotto la superficie spingano l’intera parte ovest della regione verso Nordavind. Nessuno si avventura con leggerezza in questa zona, data l’altissima possibilità di venire asfissiati da geyser o distrutti in pozze di acido.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!jPVUjpEba2PGmLhE.A3B3GF8Jk8Fl3LCl"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.jPVUjpEba2PGmLhE",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!jPVUjpEba2PGmLhE",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "Iy1B5NvgCN1qBffA",
+  "name": "Lamòra",
+  "_id": "TMMt9DlNZ4POO9Qq",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Lamòra",
+      "type": "map",
+      "_id": "TnpzC0X4ehPaunyD",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Costruita a margine del Grande Fiume, Lamòra è un grande centro fondamentale per gli scambi commerciali e i trasporti fluviali. Per poche monete è possibile usufruire di una delle numerose barche di pescatori per attraversare il fiume, o seguirne le acque placide fino a Ponte Orros.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TMMt9DlNZ4POO9Qq.TnpzC0X4ehPaunyD"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!TMMt9DlNZ4POO9Qq",
+  "categories": []
+}

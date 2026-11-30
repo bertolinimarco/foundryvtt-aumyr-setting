@@ -1,0 +1,64 @@
+{
+  "folder": "FxlJAUnVIw5EZwYj",
+  "name": "Torregrigia",
+  "_id": "3R4Xe5OlT0WYO6kP",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Torregrigia",
+      "type": "map",
+      "_id": "85YvB1H4w9KYULAC",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa fortezza un tempo era il luogo da dove Beonur, uno dei guerrieri più forti di tutto Aumyr, riunì i Clan sotto un unico stendardo. Dopo la sua sconfitta da parte di una coalizione di maghi ribelli, si dice che questa roccaforte sia ora dimora eterna degli spiriti di tutti coloro che perirono nel corso della battaglia tra le due fazioni.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!3R4Xe5OlT0WYO6kP.85YvB1H4w9KYULAC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.3R4Xe5OlT0WYO6kP",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!3R4Xe5OlT0WYO6kP",
+  "categories": []
+}

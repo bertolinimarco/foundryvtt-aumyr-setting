@@ -1,0 +1,64 @@
+{
+  "folder": "BxbUQyUfTW3vU06P",
+  "name": "Foresta di Beloras",
+  "_id": "Nm8dTqateHttSNO2",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Foresta di Beloras",
+      "type": "map",
+      "_id": "nJcrSMXUClKUZWs3",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa grossa foresta che copre circa un terzo di tutta la regione, è formata principalmente da pini e alberi sempreverdi. Luogo di passeggiate estive per via delle brezze date dai venti del mare vicino, è anche tristemente famoso per essere stato teatro di scontri tra alcune comunità di elfi e umani nel corso dei secoli. Anche se la via mercantile che si snoda da Hundres a Highpine è sicura, nessuno può sapere cosa si nasconda nelle profondità della foresta.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Nm8dTqateHttSNO2.nJcrSMXUClKUZWs3"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Nm8dTqateHttSNO2",
+  "categories": []
+}

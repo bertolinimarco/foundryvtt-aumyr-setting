@@ -1,0 +1,22 @@
+{
+  "name": "Aumyr - Mondo",
+  "sorting": "a",
+  "folder": null,
+  "type": "JournalEntry",
+  "_id": "tJa3YR0dvp1VE8vu",
+  "description": "",
+  "sort": 100000,
+  "color": "#b88006",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762537,
+    "modifiedTime": 1719556763244,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!folders!tJa3YR0dvp1VE8vu"
+}

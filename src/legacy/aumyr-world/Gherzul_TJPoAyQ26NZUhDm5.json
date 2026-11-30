@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Gherzul",
+  "_id": "TJPoAyQ26NZUhDm5",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Gherzul",
+      "type": "map",
+      "_id": "ang6I8guqSPPt0YC",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Conosciuta anche come “La Necropoli”, Gherzul è un grande rovina Askari sotterranea formata da centinaia di catacombe connesse sia da piccoli cunicoli che da grandi tunnel. Con tutta probabilità in epoca antica era un gigantesco ossario o un cimitero molto importante. Il numero dei ritrovamenti fa supporre che l’ambiente del sottosuolo o la particolare conformazione della roccia abbia agito da conservante consentendo a migliaia di corpi di conservarsi più o meno perfettamente. Il controllo di Gherzul è affidato agli avventurieri della Fratellanza Rossa, nata originariamente con lo scopo di tenere sotto controllo l’enorme struttura e finanziata anche dalla Confraternita. Le catacombe non sembrano avere una fine, e grazie ai pozzi di ossa, le torri sotterranee, le lunghe e lugubri caverne, venti malsani e altri pericoli, la zona é considerata uno dei luoghi più pericolosi di tutto il continente.</p><p></p><h4>Il Tempio della Vita</h4><p>La prima struttura che si raggiunge attraverso l’entrata di Gherzul. Un tempo era un esteso complesso di camere e alloggi per sacerdoti, che si occupavano di servizi funebri. Al centro del dungeon si trova una grande sala con un pozzo centrale (con scala a chiocciola laterale) che permette di raggiungere le catacombe sottostanti. Nel tempio è possibile trovare una guarnigione della Fratellanza Rossa che lo usa come campo base per le esplorazioni sottostanti.</p><p></p><h4>Catacombe della Resurrezione</h4><p>Si dice che da qui si scatenò l’orda di non morti che invase il continente nel 110 EC. Si tratta di un dedalo di caverne scavate nel tufo e nella dura pietra: alcove, sepolcri e tombe senza nome dappertutto. La zona è pervasa da forti energie negative. Si pensa che siano generate da secoli di abbandono e di disfacimento, altri credono che sia per via della composizione particolare del terreno di questa zona del sottosuolo. Tanti stregoni e maghi si fecero seppellire qui per risorgere come non-morti o lich. In questo livello si trovano anche dozzine di piccoli templi e camere segrete accessibili solo a chi ne possiede la chiave.</p><p></p><h4>Camere della Conservazione</h4><p>Dungeon parallelo alle Catacombe della Resurrezione, qui si preparavano i corpi per la sepoltura. Le stanze sono punteggiate da strani macchinari per il trattamento delle salme, ora per la maggior parte in rovina. Tracce di materiali Askari, come utensili, strani tubi e residui di arredi di metallo possono essere visibili su tavoli o alcove di pietra.</p><p></p><h4>Sepolcro di Mok-Hothep</h4><p>Un complesso di stanze difficilmente raggiungibili, dotate di trappole mortali custodiscono le spoglie mortali dell’Imperatore-Dio Mok-Hothep. L’accesso per la sua camera sotterranea è stato teorizzato solo di recente, quando durante un’esplorazione sono state scoperte camere di pietra levigata adornate da strani geroglifici.</p><p></p><h4>L’Ossario</h4><p>Nessuno sa come si raggiunga questo livello del dungeon. Si racconta di come un grande pozzo cilindrico contenga un’enorme collezione di ossa di varia natura, numerose camere piene di strani macchinari per la lavorazione delle ossa e altri misteri. Sul fondo della camera cilindrica, pare si trovi una sorta di “tappo” che permetterebbe di scendere ad un luogo conosciuto come Sentieri della Notte Profonda. L’esistenza di questo strano dungeon sarebbe descritta in un antico tomo presente in una tomba dimenticata.</p><p></p><h4>Sentieri della Notte Profonda</h4><p>L’esistenza di questo luogo è stata solamente teorizzata ricostruendo alcune vecche mappe risalenti all’epoca precedente alla colonizzazione. Probabilmente il vero segreto di Gherzul è nascosto in queste profondità irraggiungibili. I papiri riportano solo alcune enigmatiche parole riguardo a ciò che si trova alla base di Gherzul:</p><blockquote><p>Territorio inesplorato, sconosciuto. Esseri senza nome, entità del buio, ombre, divoratori di anima...</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TJPoAyQ26NZUhDm5.ang6I8guqSPPt0YC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!TJPoAyQ26NZUhDm5",
+  "categories": []
+}

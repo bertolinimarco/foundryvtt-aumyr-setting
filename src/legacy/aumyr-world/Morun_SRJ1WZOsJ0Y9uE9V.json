@@ -1,0 +1,64 @@
+{
+  "folder": "mVMsgosiK48IpM2s",
+  "name": "Morun",
+  "_id": "SRJ1WZOsJ0Y9uE9V",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Morun",
+      "type": "map",
+      "_id": "O9hyVTWMocFZyh2a",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Per diversi anni la città si è resa teatro di sanguinose lotte tra la Confraternita e una potente gilda di ladri insediati in queste zone. Posta sotto il controllo di tre potenti famiglie mercantili, il porto sembra ora essersi stabilizzato in una sorta di equilibrio politico interno. I pescatori sostengono che la gilda dei ladri possieda ancora un quartier generale accessibile tramite un complesso fognario sotto la città, e che nel tempo abbiano allargato silenziosamente la loro influenza anche nelle città vicine.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!SRJ1WZOsJ0Y9uE9V.O9hyVTWMocFZyh2a"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!SRJ1WZOsJ0Y9uE9V",
+  "categories": []
+}

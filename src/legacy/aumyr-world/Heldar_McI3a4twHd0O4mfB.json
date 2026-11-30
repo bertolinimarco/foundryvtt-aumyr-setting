@@ -1,0 +1,64 @@
+{
+  "folder": "hbFE2oy4HMWq9maD",
+  "name": "Heldar",
+  "_id": "McI3a4twHd0O4mfB",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Heldar",
+      "type": "map",
+      "_id": "WZQx2BWASa7GNXyt",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Posta solo a qualche chilometro a sud di Geldast, la città è famosa per essere la sede di un gruppo di Nativi chiamato “La Ruota Eterna”. Formata da avventurieri esperti di ogni classe (ma soprattutto chierici) dediti alla Tradizione, questa organizzazione si occupa di proteggere e custodire i segreti della Tradizione come comandato dal Gran Concilio. Molti pensano che sia stata formata per contenere e controllare le numerose minacce ancestrali presenti sull’isola ancora prima della ritirata dei Nativi dal continente.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!McI3a4twHd0O4mfB.WZQx2BWASa7GNXyt"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!McI3a4twHd0O4mfB",
+  "categories": []
+}

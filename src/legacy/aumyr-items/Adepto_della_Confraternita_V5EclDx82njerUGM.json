@@ -1,0 +1,56 @@
+{
+  "name": "Adepto della Confraternita",
+  "type": "background",
+  "_id": "V5EclDx82njerUGM",
+  "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
+  "system": {
+    "description": {
+      "value": "<p>Un incantatore ha solitamente molte opzioni per avanzare nel campo delle arti arcane. Può svolgere una vita indipendente o unirsi a qualche avventuriero. Altri decidono di unirsi alla Confraternita, per usufruire di alcuni vantaggi. </p><p>Un Adepto della Confraternita é un personaggio spesso calcolatore e intraprendente. Scalare i ranghi della più antica organizzazione mondiale é un’impresa che pochi riescono a portare a compimento definitivo. Molti di essi decidono di ritagliarsi ruoli minori o di comodità, approfittando della copertura finanziaria e sociale offerta dalla Confraternita.</p><p>Una volta scelti dalla Confraternita, vengono assegnati a una regione e divisi in base alle competenze acquisite nel corso di un periodo di addestramento al Palazzo di Fivestar. Tutti gli Adepti, siano essi volontari o frutto di una selezione preventiva, godono di determinati privilegi dati dal loro rango all’interno della Confraternita. </p><p>Tramite la loro influenza all’interno dell’organizzazione, possono accedere a biblioteche o collezioni private, conoscono l’ubicazione di dungeon segreti o tesori protetti, possono reperire informazioni riguardanti persone, luoghi o interi villaggi e altro ancora. Anche se vengono definiti Adepti della Confraternita, non sempre il loro destino è quello di passare la vita a lavorare per conto della Confraternita stessa. </p><p>Molti di essi scelgono la via dell’avventuriero, per varie ragioni: che vogliano vagare per il mondo alla ricerca di tesori e reliquie perdute, o che semplicemente desiderino approfittare di alcuni loro contatti all’interno dell’organizzazione, la strada di ogni Adepto è misteriosa e ricca di opportunità.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr"
+    },
+    "startingEquipment": [],
+    "identifier": "",
+    "advancement": [
+      {
+        "_id": "IByoVE5IahcR52TN",
+        "type": "ItemChoice",
+        "configuration": {
+          "choices": {},
+          "allowDrops": true,
+          "type": null,
+          "pool": [],
+          "spell": null,
+          "hint": "",
+          "restriction": {}
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "title": ""
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "0QMzw1FmP6jzykb6",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556741985,
+    "modifiedTime": 1719556741985,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!items!V5EclDx82njerUGM"
+}

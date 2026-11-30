@@ -1,0 +1,64 @@
+{
+  "folder": "usorxysvxQ59ClbA",
+  "name": "Fel-Doras",
+  "_id": "YHfF9YQuFMeocxbj",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fel-Doras",
+      "type": "map",
+      "_id": "zB1UKHNf6tpzSQaG",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Uno degli avamposti culturali degli Elfi, Fel-Doras è una città formata da palazzi riccamente decorati, arene pubbliche, giardini pensili, cisterne, fontane e altre numerose strutture decorative. La città è in mezzo a vari chilometri di desolazione ed è probabilmente alimentata da fonti sotterranee. I saggi sostengono che la città sia stata uno dei maggiori insediamenti dei Nativi prima del grande ritiro della popolazione su Inkari.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!YHfF9YQuFMeocxbj.zB1UKHNf6tpzSQaG"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.YHfF9YQuFMeocxbj",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!YHfF9YQuFMeocxbj",
+  "categories": []
+}

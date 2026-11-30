@@ -1,0 +1,62 @@
+{
+  "folder": "4KGMQswbtBNkX5wg",
+  "name": "Divinità",
+  "_id": "JUPz1hJQ5X6l5oy3",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Divinità",
+      "type": "text",
+      "_id": "HJ8QkOG9EIg4TNC9",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Aumyr é una terra piena di magia, avventure, mistero e potenti eroi. A volte questo potere si scontra con le trame e le vicende degli dèi: esseri ascesi ad uno status superiore. Chiunque su Aumyr può diventare un dio, purché possieda adoratori e un potere talmente elevato da competere con quello degli dei stessi. La strada verso l’immortalità é densa di ostacoli e di sacrifici, spesso troppo grandi e terribili.<br /></p><h2>I Cinque</h2><p><span style=\"font-family:'Asul Regular', sans-serif\">Nell’anno 2372 EC vi sono in tutto sette divinità riconosciute su Aumyr. Cinque di esse rappresentano i Cinque Viaggiatori, i primi ad essersi trovati sul nuovo pianeta, considerate le divinità più importanti da tutti i non-Nativi. Le altre due restanti sono divinità autoctone dei Nativi, gli abitanti del pianeta precedente alla colonizzazione dei Cinque. Data la natura epica dell’impresa di questi Cinque Eroi, essi furono eletti Divinità del mondo dai primi colonizzatori, ed acquisirono tutti i poteri di questo status.</span></p><p></p><p>@UUID[JournalEntry.B9gETQiNmsDFsSJT]{Hardon}</p><p>@UUID[JournalEntry.VbwijW1pHyVkNV8W]{Melian}</p><p>@UUID[JournalEntry.YmPJnYviF5odHv4m]{Normod}</p><p>@UUID[JournalEntry.JpJrtHUjPd0seHVn]{Savas}</p><p>@UUID[JournalEntry.kEVvLoxCsCCbRHBI]{Vel-Shar}</p><p></p><h2>Gli Dei Nativi</h2><p>Le divinità native rappresentano il dualismo dello spirito del mondo. La loro visione del creato è ben più profonda dalle ragioni della divinizzazione dei Cinque e sempre più seguaci iniziano questo percorso di fede.<br /></p><p>@UUID[JournalEntry.IHNsxyRTBCIsHIOs]{Grande Madre}</p><p>@UUID[JournalEntry.Y1MNrxmNTCRan6p0]{Grande Padre}</p><p></p><p></p><h2>Potere Divino</h2><p>Il regno di Aumyr è una terra in tumulto, dove molti poteri si contendono parte del dominio sul Piano Materiale. Oltre ai Cinque, su Aumyr è possibile imbattersi in culti, sette e adoratori di molte divinità meno conosciute, ma non per questo del tutto ignorate. Le divinità raramente intervengono negli eventi del mondo, preferendo delegare alcuni rappresentanti divini.</p><p></p><h3>I Prescelti</h3><p>Gli dei hanno bisogno di adoratori per poter disporre del loro status divino. Può accadere che una divnità nomini una creatura, spesso un potente avventuriero, come araldo del suo potere nel mondo dei mortali. In questo caso si parla di esseri Prescelti. Ogni divinità può nominare un numero illimitato di Prescelti, che ascenderanno allo status di semi- divinità, e il Master potrà deciderne i poteri conseguenti poteri ed abilità dettate da questo status.</p><p></p><h3>Diventare un Dio</h3><p>Su Aumyr ascendere al rango divino è considerata un’opzione a volte molto reale. E’ possibile aspirare al ruolo di un dio nel caso la divinità precedente venga sfidata, distrutta o privata dei suoi fedeli. Nel caso si riesca in una di queste imprese, l’area di influenza della divinità verrà trasferita al nuovo portatore. Come è facile immaginare, molti avventurieri ed eroi aspirano proprio a questo status, così come nemici e creature ancora più oscure e misteriose. Tuttavia ottenere lo status di divinità del mondo comporta l’equilibrio di numerosi poteri. Le altre divinità saranno sempre gelose della propria area di influenza e ne proteggeranno i domini in ogni modo possibile. Sfidare il potere di una divinità non è quasi mai impresa per semplici mortali.</p><p></p><h2>Visioni e Profezie</h2><p>Nelle terre di Aumyr, molti si affidano agli dei come guide per il proprio destino. Altri ordiscono trame e complotti per controllare paesi, città e perfino intere regioni, sostenuti da ricchezze e tesori perduti o ritrovati. Il futuro di Aumyr é in mano a chiunque sia in grado di crearsi un proprio posto nel mondo. Sono molti coloro che almeno una volta nella loro vita hanno udito storie e profezie sul futuro, consultando veggenti, oracoli o vecchi saggi.</p><p>Ecco alcune di queste enigmatiche profezie riguardo il futuro del mondo:</p><ul><li><p>Il Solitario vedrà la luce del Primo Sole Nascente. Egli sarà la nuova Voce della Dama della Notte.</p></li><li><p>Al calare della Luna del Drago, molti valorosi soldati troveranno finalmente pace, ma una nuova grande piaga scivolerà tra le genti..</p></li><li><p>Il Guerriero e la Sacerdotessa si uniranno in battaglia e in eterno, nel cuore del mondo..</p></li><li><p>Il Potere dell’Occhio Magico verrà indebolito e un nuovo Ordine sorgerà per portare luce dove regna l’oscurità.</p></li><li><p>Negli anni in cui il l’Esiliato diventerà un Dio, La Regina inizierà il suo Regno Oscuro.</p></li><li><p>Il nuovo Astro porterà con sè due doni futuri: uno materiale e uno spirituale.</p></li><li><p>Solo quando il Passaggio sarà nuovamente aperto, la Razza che fu potrà tornare a rivendicare la terra.</p></li><li><p>Tutto è celato per chi non sa dove guardare. Trova la Via Segreta, nel momento in cui il Cacciatore diventa Preda.</p></li><li><p>Il potente Serpente Rosso si sveglierà durante i Riti del Fuoco e il mondo udirà di nuovo il suo immondo canto.</p></li><li><p>Un seme d’odio cresce indisturbato nel luogo dove l’Inizio incontra la Fine. Solo con la loro unione il Campione monderà la terra dalla corruzione perenne.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!JUPz1hJQ5X6l5oy3.HJ8QkOG9EIg4TNC9"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761461,
+    "modifiedTime": 1719556761461,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!JUPz1hJQ5X6l5oy3",
+  "categories": []
+}

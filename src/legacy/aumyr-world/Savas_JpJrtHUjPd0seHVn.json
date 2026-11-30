@@ -1,0 +1,62 @@
+{
+  "folder": "jfkWrKAEOkm8ULtn",
+  "name": "Savas",
+  "_id": "JpJrtHUjPd0seHVn",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Savas",
+      "type": "text",
+      "_id": "M6oDMJ0mMNBxeZeP",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Savas viene rappresentata come una divinità androgina e multirazziale. Nel gruppo dei Cinque, aveva il ruolo di guida e depositario della saggezza. E’ responsabile della diversità culturale e ideologica delle popolazioni di Aumyr e viene adorata spesso da Druidi, Maghi con specializzazioni Elementari, e in generale incantatori di ambo i sessi. Alcune leggende sostengono che il suo continuo mutare forma fosse in realtà una maledizione.</p><blockquote><p>Le tue azioni possano essere ragionevoli e misurate. L’eccesso e l’individualità portano all’odio, l’odio alla distruzione, la distruzione alla morte. Condividi il cambiamento e ne seguirai l’evoluzione.</p></blockquote><p></p><h4>Chierici di Savas</h4><p>Gli insegnamenti del dio sono basati su equilibrio tra azione e pensiero. Spesso i chierici di Savas posseggono un proprio codice etico personale, che si basa su concetti di legalità. Non è raro trovarli a difesa di piccoli villaggi, dove possono fondare una comunità coesa, ma è facile trovarli anche in luoghi remoti in cerca di una comunione più profonda con il loro credo.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!JpJrtHUjPd0seHVn.M6oDMJ0mMNBxeZeP"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761461,
+    "modifiedTime": 1719556761461,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!JpJrtHUjPd0seHVn",
+  "categories": []
+}

@@ -2,13 +2,20 @@
   "name": "foundryvtt-aumyr-setting",
   "private": true,
   "type": "module",
-  "version": "1.0.0a",
+  "version": "2.0.0",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
-    "clean:packs": "node ./tools/clean-packs.mjs",
-    "build:packs": "node ./tools/build-packs.mjs",
-    "build": "npm run clean:packs && npm run build:packs"
+    "snapshot": "node tools/snapshot.mjs",
+    "build": "node tools/build/index.mjs",
+    "compare": "node tools/compare.mjs"
   },
   "devDependencies": {
-    "foundryvtt-cli": "^3.0.0"
+    "@foundryvtt/foundryvtt-cli": "^3.0.0",
+    "markdown-it": "^14.1.0",
+    "markdown-it-container": "^4.0.0",
+    "sharp": "^0.34.5",
+    "yaml": "^2.6.0"
   }
 }

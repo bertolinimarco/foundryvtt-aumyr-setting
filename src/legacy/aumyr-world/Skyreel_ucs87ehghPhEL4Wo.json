@@ -1,0 +1,64 @@
+{
+  "folder": "MpD5tyDVaDA7QJih",
+  "name": "Skyreel",
+  "_id": "ucs87ehghPhEL4Wo",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Skyreel",
+      "type": "map",
+      "_id": "PgRMM3s9aKjseUA4",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La grande montagna dell’isola è uno dei punti di osservazione preferiti dai viaggiatori che approdano sulle Isole dell’Alba. Da questo punto strategico si può ammirare tutto l’arcipelago fino alla città di Yaras nell’entroterra. L’isola stessa, con le sue montagne e i suoi piccoli boschi, è sede di un famoso Torneo di Magia che si svolge con cadenza quinquennale.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ucs87ehghPhEL4Wo.PgRMM3s9aKjseUA4"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!ucs87ehghPhEL4Wo",
+  "categories": []
+}

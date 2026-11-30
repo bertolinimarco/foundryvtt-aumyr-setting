@@ -1,0 +1,64 @@
+{
+  "folder": "Tvj61xc1Qoeboq1v",
+  "name": "Fiumi Denteblu",
+  "_id": "GLZ5Ce8ovmzlqJAI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fiumi Denteblu",
+      "type": "map",
+      "_id": "jVpon8MDUzIB3u0z",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Vengono definiti “fiumi” anche se in realtà sono parte di un unico corso d’acqua che sgorga tra le montagne vicine. L’estuario a sud alimenta la vegetazione del Bosco di Kur mentre a nord si divide in altri due tronchi che sfociano nell’oceano. Ogni tanto i contadini, seguendo la corrente, notano strane carcasse di animali scendere a valle, il che fa pensare a qualche insediamento vicino di orchi o altre creature selvagge della montagna.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!GLZ5Ce8ovmzlqJAI.jVpon8MDUzIB3u0z"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!GLZ5Ce8ovmzlqJAI",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "3RUmsHs1jUHCjFjo",
+  "name": "Cascate degli Amanti",
+  "_id": "NdmbjeCb7JWYD7gZ",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Cascate degli Amanti",
+      "type": "map",
+      "_id": "bdRyJcnAUNHR9yr5",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Tappa quasi obbligata durante la visita della regione, le Cascate sono uno spettacolo naturale che ha contribuito alla fama della regione, oltre che al suo stendardo. Si dice tuttavia che non siano solo un luogo per turisti, ma che vi sia un passaggio per svariate stanze e livelli di un dungeon-tempio dove lo spirito di una vedova impazzita proveniente da un altro mondo piange per l’eternità, attendendo il ritorno del suo amante perduto.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NdmbjeCb7JWYD7gZ.bdRyJcnAUNHR9yr5"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.NdmbjeCb7JWYD7gZ",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!NdmbjeCb7JWYD7gZ",
+  "categories": []
+}

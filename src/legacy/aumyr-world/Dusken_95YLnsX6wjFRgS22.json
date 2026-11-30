@@ -1,0 +1,64 @@
+{
+  "folder": "MpD5tyDVaDA7QJih",
+  "name": "Dusken",
+  "_id": "95YLnsX6wjFRgS22",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Dusken",
+      "type": "map",
+      "_id": "zOzuP5GmdoKgBX11",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La minore delle quattro Isole, Dusken è luogo di preghiera e meditazione. Il grosso faro nella parte ovest dell’isola è stato per anni simbolo di grandi imprese. Sull’isola vive una comunità di ex-marinai ed è uno dei luoghi preferiti per chi cerca un equipaggio o per chi desidera avventurarsi per mare.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!95YLnsX6wjFRgS22.zOzuP5GmdoKgBX11"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!95YLnsX6wjFRgS22",
+  "categories": []
+}

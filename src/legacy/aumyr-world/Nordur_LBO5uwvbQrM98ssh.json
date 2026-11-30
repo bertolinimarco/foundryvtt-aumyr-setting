@@ -1,0 +1,64 @@
+{
+  "folder": "hN8L07avjfOgHZUJ",
+  "name": "Nordur",
+  "_id": "LBO5uwvbQrM98ssh",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Nordur",
+      "type": "map",
+      "_id": "DEQehT8NNYluW1XM",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Conosciuta anche come la “Città sui Pali” o “La Città Sospesa”, Nordur è un grosso insediamento popolato principalmente da mezzelfi, halfling e razze miste. E’ formata da grosse chiatte collegate tra loro e sospese sulla palude con palafitte e grossi tronchi centenari. Data la natura impervia del terreno che impedisce qualsiasi attacco via terra, non vi sono mura perimetrali esterne e negli annali non vi è traccia di un qualche evento storico di attacco alla città. La popolazione ricca si concentra nel centro cittadino, lasciando i poveri ai margini della città a costituire un quartiere di baracche fatiscenti chiamato “il Distretto”, che tuttavia è anche il vero cuore della città.</p><p></p><h4>Storia</h4><ul><li><p>64 EC A questa data risalgono le prime testimonianze di un avamposto della Confraternita, che scopre in questa zona minerali e vegetali interessanti per la cura di alcune malattie.</p></li><li><p>790 EC Gli annali riportano indizi che portano a pensare un controllo occulto della città da parte di una congrega di Streghe Grigie, insediate nelle grandi paludi a nord della regione. Si scrive che durante questi anni gli abitanti erano in preda alla paranoia e alla pazzia, mentre il potere delle Streghe spingeva la gente ad uccidersi a vicenda.</p></li><li><p>813 EC La congrega scompare dopo che un gruppo di eroi sconfigge le Streghe nei loro rifugi. Il governo della città viene successivamente consegnato nelle mani della popolazione rimasta.</p></li><li><p>1979 EC L’area della palude si allarga e il territorio centrale inizia a solidificarsi, complice il composto di fango e ceneri dei morti. Si forma l’area rituale, dotata di potenti energie divine.</p></li></ul><p></p><h3>Distretti</h3><p></p><h4>Il Distretto</h4><p>Si tratta del quartiere esterno della città, dove si possono trovare sia botteghe che capanne di chierici e druidi. In questa zona si concentra anche la densità della popolazione, che si unisce a molti avventurieri di passaggio e mendicanti.</p><p></p><h4>Area Rituale</h4><p>Situata a sud-est della città, questa zona è caratterizzata dalla presenza di innumerevoli strati di terreno formato da ceneri dei morti, che rendono l’area densa di poteri arcani e divini. Si dice che durante la notte molte presenze vaghino per questo grande tumulo, sensibili al richiamo dei viventi e al ricordo di loro stessi ancora in vita.</p><p></p><h4>Quartiere dei Rampicanti</h4><p>Tutta la zona è infestata da radici, bulbi e rampicanti verdastri. E’ formata da baracche e capanne ancorate su un terreno roccioso, quasi come artigli che cercano di sfuggire alle limacciose profondità della palude su cui sono ancorati. Oltre a strutture commerciali, qui è possibile trovare negozi e perfino antiche case nobiliari, risparmiate dal tempo e dalla corruzione delle esalazioni mefitiche del luogo.</p><p></p><h3>Luoghi importanti</h3><p></p><h4>Sala Grande</h4><p>Una costruzione di legno d’ebano a cupola, sede del governo della regione. Al suo interno si svolgono assemblee e consulte politiche: la sala è costruita utilizzando pietra levigata, mattoni, legno ed è decorata con splendidi arazzi.</p><p></p><h4>Le Tre Sorelle</h4><p>Questa grande bottega è posta sulla cima di una grossa radice avvolta dai rampicanti. Al suo interno si possono trovare pozioni, filtri, composti alchemici e ingredienti per incantesimi. E’ gestita da tre sorelle umane e si dice conoscano molti modi per gestire maledizioni, afflizioni, debilitazioni e malattie.</p><p></p><h4>Arcadia</h4><p>Nel quartiere nord-ovest della città è possibile intravedere l’Arcadia, il relitto semi-sommerso di una nave. Neanche i più saggi conoscono a fondo la storia di questo luogo e la nave è talmente deteriorata da non essere più in grado di prendere il largo. L’interno del relitto è stato convertito tempo fa in taverna ed è possibile alloggiare in una delle camere-cabine che un tempo costituivano la sezione passeggeri.</p><p></p><h4>Grotta delle Luci</h4><p>Si tratta di un complesso di grotte dalle pareti coperte da licheni luminosi, possibili conduttori di bioluminescenza della flora del sottosuolo. Un tempo costituiva un manicomio per via dell’effetto calmante di alcune stanze), ora è un ghetto per emarginati e pazzi. Coloro che vi alloggiano vengono chiamati Assorti, si esprimono tramite gesti e non sembrano avere un leader.</p><p></p><h4>Roccia del Sognatore</h4><p>Uno strano monolite di pietra emerge all’angolo di una strada del distretto. Alto circa due metri, è ricoperto di una sostanza evanescente e gelatinosa che non sembra reagire a nessuna manipolazione esterna. Qualcuno pensa che sia un antico monumento blasfemo eretto da alcuni adoratori di divinità lucertoloidi, altri pensano che sia un focus magico che permetta di entrare in contatto con le Strade dei Sogni.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!LBO5uwvbQrM98ssh.DEQehT8NNYluW1XM"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.LBO5uwvbQrM98ssh",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!LBO5uwvbQrM98ssh",
+  "categories": []
+}

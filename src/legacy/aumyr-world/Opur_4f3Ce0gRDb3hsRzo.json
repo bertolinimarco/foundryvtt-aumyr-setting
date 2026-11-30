@@ -1,0 +1,64 @@
+{
+  "folder": "pYpP7KyM5iZdfh1S",
+  "name": "Opur",
+  "_id": "4f3Ce0gRDb3hsRzo",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Opur",
+      "type": "map",
+      "_id": "9MjGRIORP2vPHpg9",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Un tempo solo un misero villaggio di pescatori sulla costa, Opur ha conosciuto un’enorme espansione commerciale dovuta principalmente alla qualità e alla quantità della sua fauna ittica. Tutto il suo grosso porto è un magazzino a cielo aperto e l’andirivieni delle navi che fanno la spola con le coste di Dreamor e delle regioni vicine è all’ordine del giorno. In molti hanno cercato risposte circa l’innaturale quantità di pesci presente in questa zona ma nessuno è stato in grado di spiegarne l’origine.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!4f3Ce0gRDb3hsRzo.9MjGRIORP2vPHpg9"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!4f3Ce0gRDb3hsRzo",
+  "categories": []
+}

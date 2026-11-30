@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Guardia del Lupo",
+  "_id": "ngMYewL9hKydB3Te",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Guardia del Lupo",
+      "type": "text",
+      "_id": "PTwgH6xYGTXeg6Mq",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Guardia del Lupo Istituita negli stessi anni della Società di Dorne, la Guardia del Lupo è formata da ranger, esploratori e tutti coloro che possano vantare abilità di sopravvivenza nelle terre selvagge. E’ un’organizzazione indipendente, libera dal controllo della Confraternita. La loro storia è antica ed eroica . Solitamente si occupano di pattugliare foreste e boschi, ma anche luoghi meno verdeggianti come montagne, ghiacciai o deserti infuocati. Difendono i villaggi dagli attacchi di creature delle montagne, mantengono accordi diplomatici con tribù selvagge di Nativi, ed altro ancora. Si differenziano dalla Società di Dorne per il fatto che non svolgono un ruolo esplorativo, ma di controllo e di ordine territoriale, una sorta di alternativa alla Confraternita.</p><p></p><h4>Struttura</h4><p>Storicamente hanno come quartier generale il villaggio di Deepwood a Boscoscuro, ma anche varie sedi distaccate, soprattutto in piccoli villaggi di frontiera. Negli ultimi anni il loro numero è aumentato per via delle frequenti esplorazioni di avventurieri in luoghi remoti alla ricerca di tesori o di conoscenze perdute. Alcuni pensano che la loro base sia il mondo stesso e che non possiedano una vera e propria sede ufficiale.</p><p></p><h4>Reputazione</h4><p>Sono tra i primi a svolgere incarichi pericolosi di esplorazione e di bonifica delle terre selvagge. I loro membri sono ranger e guerrieri esperti, in grado di sopravvivere nelle condizioni più estreme. Alcuni di loro preferiscono l’isolamento dalle grandi città, conviniti che la vita possa offrire un’esperienza migliore all’aria aperta piuttosto che in case quadrate identiche e senza una storia da raccontare.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ngMYewL9hKydB3Te.PTwgH6xYGTXeg6Mq"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!ngMYewL9hKydB3Te",
+  "categories": []
+}

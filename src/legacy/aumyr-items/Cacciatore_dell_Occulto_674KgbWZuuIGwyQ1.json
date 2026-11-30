@@ -1,0 +1,37 @@
+{
+  "name": "Cacciatore dell'Occulto",
+  "type": "background",
+  "_id": "674KgbWZuuIGwyQ1",
+  "img": "icons/environment/settlement/city-night.webp",
+  "system": {
+    "description": {
+      "value": "<p>Si tratta di un insieme di avventurieri che ha dedicato la propria vita allo studio dei non morti. Coloro che scelgono la via del Cacciatore dell’Occulto sono spesso chierici, paladini o guerrieri. Svolgono la parte di investigatori e giustizieri, studiando per tutta la vita abitudini e caratteristiche di sette segrete, culti innominabili, orde di zombie, scheletri e altre creature maledette. Molti di loro appartengono alla Fratellanza Rossa, per via dei numerosi obiettivi in comune con questa organizzazione.</p><p>Il tipico Cacciatore dell’Occulto è un avventuriero che ha giurato di scovare e distruggere tutto ciò che non dovrebbe oltrepassare il velo della vita. Durante il Disastro delle Isole dei Morti del 110 EC, migliaia di persone rimasero orfane della propria famiglia o dei propri cari, trucidati da orde di creature infernali. Molti di loro entrarono nell’organizzazione che poi diventò la Fratellanza Rossa, e altri giurarono di distruggere ogni non-morto fino alla fine della loro vita. </p><p>Non è raro vedere anche molti Paladini unire al loro Voto di Vendetta la carriera di Cacciatore e avventuriero itinerante. La maggior parte dei Cacciatori dell’Occulto serve nella Fratellanza Rossa, sempre felice di avere tra i propri ranghi guerrieri specializzati e conoscitori della non-morte. Quelli che si uniscono ai Fratelli bramano di potersi avventurare, un giorno, nella famosa rovina di Gherzul, la Grande Necropoli: un dungeon immenso pieno di creature maledette. </p><p>Alcuni preferiscono offrirsi come mercenari, tentando di guadagnarsi da vivere tra i villaggi e città o cercando vendetta per via di qualche amico, fratello o compagno scomparso. Altri cercano fortuna come esploratori solitari, saccheggiatori di tombe, chierici rinnegati ed eremiti. In tante taverne è possibile sentire racconti di numerosi avventurieri periti tra catacombe dimenticate, circondati nel buio da creature innominabili, ma sono anche molte le storie di eroi leggendari, veri e propri protettori e baluardi di speranza nell’oscurità della non-morte.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr"
+    },
+    "startingEquipment": [],
+    "identifier": "",
+    "advancement": []
+  },
+  "effects": [],
+  "folder": "0QMzw1FmP6jzykb6",
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556741985,
+    "modifiedTime": 1719556741985,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!items!674KgbWZuuIGwyQ1"
+}

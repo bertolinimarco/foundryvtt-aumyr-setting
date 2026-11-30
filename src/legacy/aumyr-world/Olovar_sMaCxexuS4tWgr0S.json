@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Olovar",
+  "_id": "sMaCxexuS4tWgr0S",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Olovar",
+      "type": "map",
+      "_id": "oaXFdRKHJM3lcsE5",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa città-dungeon volante è in realtà un ammasso di roccia gigantesco che, sfruttando il potere antico di enormi cristalli posti alla base si sposta costantemente sospinta dal vento, in ogni angolo di Aumyr. Olovar si può raggiungere solo volando, non essendoci mezzi conosciuti per individuare la sua posizione né per raggiungerla via terra. Stando alle voci, pare che spesso graviti sopra un vulcano per approfittare delle caldi correnti ascensionali generate dal calore e dal magma. Alcuni saggi sostengono che tramite il calore vulcanico i cristalli posti alla base possano ricaricare il loro potere e sostenere il peso megalitico della città. Anche se si parla di “città” in realtà Olovar è un gigantesco dungeon a cielo aperto, in tutti i sensi. Creature demoniache o esseri ancora più antichi, ombre nascoste e altre maledizioni attendono chiunque osi profanare questa tomba nel cielo.</p><p></p><h4>Il Drago dei Cieli</h4><p>Si tratta di un complesso di pietra al centro della città, a forma di gigantesco drago. Al suo interno trova dimora un culto dedito all’adorazione di queste creature, nonchè decine di esse in vari stadi di anzianità. La Società di Dorne pensa che la struttura stessa possa essere un drago leggendario pietrificato e distrutto millenni or sono.</p><p></p><h4>Porto dei Venti</h4><p>La rovina di Olovar è raggiungibile solo volando, e il Porto dei Venti è il luogo perfetto per attraccare la propria nave volante o altro mezzo che solca i cieli. Peccato che ora sia infestata da centinaia di spiriti e demoni del piano elementale dell’aria, che rendono impossibile ogni manovra d’attracco, in uno scenario di relitti fluttuanti, corde e ponti sospesi, pezzi di terra semoventi e altri pericoli.</p><p></p><h4>Grotte Urlanti</h4><p>L’interno della montagna rovesciata che forma la base della città è un dedalo di grotte ricolme di potenti cristalli che con i loro poteri contribuiscono a mantenere in cielo tutta la rovina. Chiunque entri in queste grotte senza protezioni magiche viene assordato dall’assordante rumore del vento che entra tra mille anfratti. Lanciare incantesimi è quasi impossibile dato che il vento e il rumore rendono difficile il lancio degli stessi. Si pensa che da qualche parte in queste grotte vi sia un portale per il piano elementale dell’aria.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!sMaCxexuS4tWgr0S.oaXFdRKHJM3lcsE5"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!sMaCxexuS4tWgr0S",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Zimara",
+  "_id": "0E8U5hXhV7yvVy3T",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Zimara",
+      "type": "map",
+      "_id": "xxrTyd3HrfLIovm9",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Zimara è il sogno proibito di ogni cercatore di tesori. Primo punto di scavo nelle profondità delle montagne, questa città degli Askari è stata ricavata da una serie di miniere e gallerie scavate con tecniche sconosciute, corridoi resi perfettamente lisci e tondi tramite la tecnologia antica. Le vene minerali non sono mai state prosciugate del tutto, e tutto il complesso è ancora un incredibile sito dove è possibile trovare qualsiasi minerale, a patto di trovare poi la strada per la superficie. Si dice che nei tunnel circolari vivano varie comunità di razze reiette formate da un’amalgama di creature senzienti e non senzienti. In ogni caso, i minerali di Zimara sono tra i più ricercati al mondo.</p><p></p><h4>Miniere di Zimara</h4><p>Si tratta di un avamposto che costituisce l’ingresso principale alle miniere della rovina. Qui si possono trovare accampamenti di avventurieri, intagliatori, mastri gioiellieri e altri servizi. Molti rivendono in questo luogo ciò che ritrovano tra le gallerie tortuose sotterranee.</p><p></p><h4>Le camere circolari</h4><p>Si tratta di un complesso di tunnel e stanze circolari scavate con un metodo sconosciuto. Le pareti sono perfettamente lisce e sembrano essere costituite di pietra dura. All’interno vi dimorano strani costrutti e creature senzienti del sottosuolo. La magia delle camere viene alimentata tramite cristalli posti sui soffitti, o sui pavimenti della stanza.</p><p></p><h4>Rovine della Città Splendente</h4><p>Il cuore di Zimara, una città Askari costruita nel centro di una grande grotta sotterranea. É possibile trovare minerali rari e leggendari, a patto di riuscire a sopravvivere in un dungeon immenso popolato da orridi abomini, spore, costrutti fatti di cristalli e gemme e altri pericoli. Si dice infatti che una creatura dai poteri psichici abbia preso il controllo di molte creature.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!0E8U5hXhV7yvVy3T.xxrTyd3HrfLIovm9"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!0E8U5hXhV7yvVy3T",
+  "categories": []
+}

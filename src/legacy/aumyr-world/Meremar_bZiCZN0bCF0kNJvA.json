@@ -1,0 +1,64 @@
+{
+  "folder": "qiTIjjVz1gNzOsVT",
+  "name": "Meremar",
+  "_id": "bZiCZN0bCF0kNJvA",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Meremar",
+      "type": "map",
+      "_id": "2LoezQqp7OuIEtoX",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il viaggiatore che arrivi in città ha si accorge che essa rappresenta solo l’ombra di fasti passati. Il cuore dell’insediamento è il Vecchio Porto, un tempo un immenso cantiere navale. Ora è un punteggiato da prostitute, taverne, pirati e giocatori d’azzardo.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!bZiCZN0bCF0kNJvA.2LoezQqp7OuIEtoX"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.bZiCZN0bCF0kNJvA",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!bZiCZN0bCF0kNJvA",
+  "categories": []
+}

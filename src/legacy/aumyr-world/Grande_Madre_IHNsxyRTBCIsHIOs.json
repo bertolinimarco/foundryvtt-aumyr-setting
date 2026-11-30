@@ -1,0 +1,62 @@
+{
+  "folder": "7sdgDlgmTDZ0TBmO",
+  "name": "Grande Madre",
+  "_id": "IHNsxyRTBCIsHIOs",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Grande Madre",
+      "type": "text",
+      "_id": "gu58PJRxg82YZocG",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La Grande Madre personifica la maternità. E’ la donna ideale, la madre amorevole. Difensore della famiglia, quando si tratta dei figli essa ha un impatto più diretto del Grande Padre sulle questioni più pratiche. E’ la protettrice delle arti magiche dei Nativi, e spesso viene invocata nei momenti del bisogno da maghi, stregoni, chierici e incantatori.</p><blockquote><p>La magia permette ad ogni cosa di controllare e di essere controllata. Attraverso essa noi controlliamo e veniamo controllati in un infinito gioco di luci ed ombre. Non sottovalutare il potere di una mente superiore. Abbraccia ogni manifestazione della vita come parte della magia stessa.</p></blockquote><p></p><h4>Chierici della Grande Madre</h4><p>Il culto è fortemente centrato sulla figura femminile. Spesso le sacerdotesse sono donne giovani e dalla forte personalità orientata al comando. Dopo un periodo di noviziato viene indetta un'assemblea tra le più anziane per eleggere la Matriarca. Sanno essere pazienti e meritevoli di rispetto, ma spesso anche sconsiderate e passionali. Non esitano a porre la salvezza dei propri cari al di sopra di ogni cosa. Quando decidono di intraprendere la carriera di avventuriere, è possibile trovarle impegnate in ricerche spirituali, o in interventi di giustizia.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!IHNsxyRTBCIsHIOs.gu58PJRxg82YZocG"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761461,
+    "modifiedTime": 1719556761461,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!IHNsxyRTBCIsHIOs",
+  "categories": []
+}

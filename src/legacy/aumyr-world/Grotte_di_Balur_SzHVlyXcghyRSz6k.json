@@ -1,0 +1,64 @@
+{
+  "folder": "bLPUZYgM8UP0nqgp",
+  "name": "Grotte di Balur",
+  "_id": "SzHVlyXcghyRSz6k",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Grotte di Balur",
+      "type": "map",
+      "_id": "KIBzSo2lhHOlCntT",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Spesso i pescatori che transitano davanti all’entrata della grotta sostengono di intravedere qualcosa di gigantesco muoversi sopra le acque al suo interno. Recentemente una spedizione esplorativa ha individuato il relitto di un antico galeone da contrabbando e resti di un grosso carico di preziosi. Da allora la grotta è conosciuta anche come “Grotta dei Pirati”.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!SzHVlyXcghyRSz6k.KIBzSo2lhHOlCntT"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!SzHVlyXcghyRSz6k",
+  "categories": []
+}

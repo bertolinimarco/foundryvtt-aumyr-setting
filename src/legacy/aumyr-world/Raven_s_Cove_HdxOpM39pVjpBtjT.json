@@ -1,0 +1,64 @@
+{
+  "folder": "quM2wqVcKw8dUfV1",
+  "name": "Raven's Cove",
+  "_id": "HdxOpM39pVjpBtjT",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Raven's Cove",
+      "type": "map",
+      "_id": "CUSUG2xXa9ia1Ks3",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Se è vero che a Laangor non si trova criminalità rilevante, dipende dal fatto che è tutta concentrata in questa città. In antichità Raven’s Cove era un punto centrale di snodo per i messaggi provenienti da corvi o piccioni viaggiatori. Oggi è un punto di scambio dove è possibile trovare costantemente avventurieri pronti a morire per qualche cassa d’oro, ma anche tagliaborse e gente adatta per lavori poco puliti.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!HdxOpM39pVjpBtjT.CUSUG2xXa9ia1Ks3"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!HdxOpM39pVjpBtjT",
+  "categories": []
+}

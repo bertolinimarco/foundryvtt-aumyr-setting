@@ -1,0 +1,64 @@
+{
+  "folder": "zWeipcTHHW94JqlF",
+  "name": "Boscoscuro",
+  "_id": "fTYDJjmN6u1w5oyc",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Boscoscuro",
+      "type": "map",
+      "_id": "bNhiMMVU7kW5A5by",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Noto soprattutto per ospitare la sede della Guardia del Lupo a Deepwood, Boscoscuro contiene un’incredibile varietà di flora e fauna e molti studiosi si recano qui dalle città circostanti per studiare nuove specie animali o nuove piante.</p><h2></h2>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!fTYDJjmN6u1w5oyc.bNhiMMVU7kW5A5by"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!fTYDJjmN6u1w5oyc",
+  "categories": []
+}

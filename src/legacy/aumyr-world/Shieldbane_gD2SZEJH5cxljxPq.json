@@ -1,0 +1,64 @@
+{
+  "folder": "hvpnB8ZMkg9eqGWo",
+  "name": "Shieldbane",
+  "_id": "gD2SZEJH5cxljxPq",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Shieldbane",
+      "type": "map",
+      "_id": "rC8kNfXigCrSxkVz",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il villaggio fortificato di Shieldbane si trova in una posizione pedemontana, sulla via mercantile per la città di Molos. E' stato il primo avamposto civilizzato ad essere invaso dal disastro delle Isole dei Morti nel 110 EC. Fu in quegli anni che alcuni eroi costituirono, in questo luogo, il primo gruppo della Fratellanza Rossa. La loro sede si erge ancora oggi in un poderoso castello. Il resto della popolazione di Shieldbane vive attorno alla sede rifornendo l'organizzazione, dalla quale ottiene protezione da ogni minaccia oltre le alte mura. Chiunque è benvenuto a Shieldbane, anche se la popolazione condanna alcune pratiche arcane e divine temendo che possano alterare nuovamente l'equilibrio tra la vita e la morte.</p><h2></h2>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!gD2SZEJH5cxljxPq.rC8kNfXigCrSxkVz"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!gD2SZEJH5cxljxPq",
+  "categories": []
+}

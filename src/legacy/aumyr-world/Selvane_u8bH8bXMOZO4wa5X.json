@@ -1,0 +1,64 @@
+{
+  "folder": "ghkUgTghBozC6YCA",
+  "name": "Selvane",
+  "_id": "u8bH8bXMOZO4wa5X",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Selvane",
+      "type": "map",
+      "_id": "DlWJpbtJd8pnboXp",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La prima città a sud di Damodar è solitamente popolata da ex-nobili o vecchi comandanti navali. La cittadina è spesso sotto stretta sorveglianza poiché non tutti gli ex comandanti delle galee mercantili gradiscono un “riposo forzato” a terra. Nonostante questi anziani attaccabrighe che si divertono a giocare alla guerra con piccoli combattimenti tra di loro a scapito dei poveri abitanti della città, è un luogo tranquillo.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!u8bH8bXMOZO4wa5X.DlWJpbtJd8pnboXp"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!u8bH8bXMOZO4wa5X",
+  "categories": []
+}

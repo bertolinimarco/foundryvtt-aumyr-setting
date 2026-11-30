@@ -1,0 +1,64 @@
+{
+  "folder": "4kW1qAdO4fIwSpjL",
+  "name": "Feldris",
+  "_id": "DPi3J6FXzn8m1c8J",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Feldris",
+      "type": "map",
+      "_id": "SyXMBW7CRlfLf2b6",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Posta nel mezzo di una grande pianura ma non troppo distante dalle coste del Mare della Notte, la capitale di Kessen è favorita da un clima quasi sempre mite per via alcuni venti caldi provenienti dalle gole delle Montagne Nebbiose. I quartieri cittadini sostengono un grande flusso di traffico mercantile, proveniente sia dai paesi vicini della costa sia da quelli della vicina valle. Le grandi distese circostanti offrono piccole colline e pascoli con numerose fattorie e villaggi sparsi ovunque.</p><p></p><h4>Storia</h4><ul><li><p>41 EC In questi anni, tutta la Valle dei Tre Fiumi è di fatto una gigantesca palude, piena di streghe, negromanti, criminali, pazzi, reietti e solitari eremiti. I pochi che desiderano avventurarsi tra i suoi acquitrini devono fare i conti con misteriose creature, geyser mortali ed innumerevoli pericoli.</p></li><li><p>540 EC Alcuni giganti delle vicine Montagne Nebbiose vengono provocati dalle empie attività magiche svolte nelle paludi e distruggono gli insediamenti delle valli. Grandi massi volano nel cielo finendo su accampamenti, villaggi, rovine e cittadine, distruggendo ogni cosa. Le valli diventano progressivamente terreno fertile e il territorio paludoso si ritira verso i confini est della regione.</p></li><li><p>1105 EC In questi anni è possibile trovare un primo insediamento di pastori e coltivatori data la terra fertile e gli abbondanti raccolti. A partire da questi anni, la zona sarà oggetto di sfruttamento agricolo intensivo alla pari di Aumar.</p></li><li><p>1289 EC Un gruppo di mercanti fonda la città di Feldris. In pochi ricordano i tumulti del passato e molti avventurieri contribuiscono a rendere sicuri i confini della regione, all’ombra delle Montagne Nebbiose.</p></li></ul><p></p><h3>Distretti</h3><p></p><h4>Quartiere dei Laghi</h4><p>Gran parte degli abitanti risiede in questo distretto, un intrico di stradine tra laghetti, piazze interne, volte, architravi di pietra grezza e case basse dal tetto in legno. Negli ultimi anni acquistare una proprietà in città è diventato molto semplice anche grazie ad una politica di prezzi molto ragionevoli dettata dal Sindacato, con lo scopo di accrescere la popolazione cittadina.</p><p></p><h4>La Vecchia Palude</h4><p>Il territorio a nord della città è formato da diversi strati di terreno bonificato che un tempo costituiva una grande palude. La zona ospita i templi della città, nonché gli edifici governativi accessori al Palazzo del Sindacato, le caserme della milizia cittadina e una grande quantità di taverne per tutte le tasche. Qui si possono anche trovare le migliori abitazioni della città: ville e ricchi manieri nobiliari dalla lunga storia.</p><p></p><h4>Acque Argentate</h4><p>Così chiamato per via della sua posizione a ridosso di un grosso lago artificiale dalle acque argentate, il distretto ospita le botteghe delle attività commerciali della capitale. Si possono trovare sia alchimisti che negozi di oggetti magici, fabbri, falegnami, laboratori di mastri costruttori, sedi di gilde e altro ancora.</p><p></p><h3>Luoghi importanti</h3><p></p><h4>Palazzo del Sindacato</h4><p>Il grande edificio del Sindacato è un palazzo storico di pietra composto da un mastio e svariate torri. Esso ospita la sede del governo oltre a diverse stanze adatte ad ospitare eventi, incontri, fiere e banchetti. In una delle torri è possibile consultare la Biblioteca cittadina, un’importante raccolta di manoscritti nei quali trovare ogni genere di informazione storica, politica o arcana che sia stata riportata nelle cronache storiche della regione. La gestione del palazzo è affidata ad un’organizzazione alle dipendenze del Sindacato e i suoi membri fungono sia da vigilanti che da giudici per questioni legali cittadine.</p><p></p><h4>Vecchia Fonte</h4><p>Si tratta di un’antica distilleria nota per la bontà del suo idromele e attualmente gestita da una famiglia di nani. Il salone centrale di forma circolare ospita duecento posti a sedere ed è possibile riservare alcune stanze private nelle torri adiacenti la struttura. Si pensa che una sorgente magica esista davvero da qualche parte sotto la locanda e possa essere la vera fonte della bontà delle bevande che qui vengono prodotte.</p><p></p><h4>Masso del Furore</h4><p>Una grande roccia ignea caduta in questo luogo nel 540 EC, residuo degli attacchi scatenati dai giganti delle montagne. La roccia pare sia indistruttibile e ogni magia di fuoco lanciata nelle vicinanze del masso viene potenziata. Ai bambini viene raccontato che il Masso del Furore copre l’apertura di un piccolo tunnel attraverso il quale è possibile raggiungere una misteriosa caverna, sede di un potente spirito del fuoco.</p><p></p><h4>Ounemuïl</h4><p>Un antico cimitero elfico. Durante la notte è chiuso al pubblico e viene presidiato da un gruppo scelto di elfi della Fratellanza Rossa. Qualche vecchio stregone vorrebbe ancora essere sepolto in questo camposanto, anche se si pensa che tutta l’area sia oggetto di alcuni influssi negativi provenienti dal sottosuolo. Durante il giorno è possibile visitare l’Occhio della Signora, uno splendido mausoleo in marmo bianco che contiene il sepolcro di una giovane elfa senza nome.</p><p></p><h4>Santuario della Visione</h4><p>Questo tempio funge sia da ospedale che da luogo di ristoro per molti avventurieri, ma anche semplici cittadini. Gran parte delle cure di lieve entità sono gratuite e la struttura si mantiene attraverso la donazione libera e il supporto di vari culti divini. All’interno delle sale è possibile trovare una cura a molte malattie, sia magiche che naturali, maledizioni, condizionamenti mentali e molte altre afflizioni.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!DPi3J6FXzn8m1c8J.SyXMBW7CRlfLf2b6"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!DPi3J6FXzn8m1c8J",
+  "categories": []
+}

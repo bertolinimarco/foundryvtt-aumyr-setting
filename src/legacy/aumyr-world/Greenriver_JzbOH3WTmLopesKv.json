@@ -1,0 +1,64 @@
+{
+  "folder": "mVMsgosiK48IpM2s",
+  "name": "Greenriver",
+  "_id": "JzbOH3WTmLopesKv",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Greenriver",
+      "type": "map",
+      "_id": "Am7LiJ1qDtWwIEgr",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Fondata inizialmente al centro della foresta da un gruppo di contadini, è ora per metà in pianura data le numerose attività di disboscamento operate nel corso dei decenni. Una divisione della Guardia del Lupo governa direttamente la città con l’appoggio della Confraternita, sia per evitare il completo abbattimento degli alberi, sia per mantenere la pace all’interno della città. Di frequente Greenriver è meta di coloro che desiderano addestrarsi e imparare il lavoro del ranger, o del guerriero. Di tanto in tanto, è possibile trovare nella taverna locale un distaccamento della Società di Dorne, che propone ai migliori alcune posizioni tra le sue file.</p><h3></h3><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!JzbOH3WTmLopesKv.Am7LiJ1qDtWwIEgr"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!JzbOH3WTmLopesKv",
+  "categories": []
+}

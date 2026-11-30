@@ -1,0 +1,62 @@
+{
+  "folder": "OZVQA1Qf8ZhmNsSk",
+  "name": "Thanaros",
+  "_id": "Fl6ERx9iGVZzkarE",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Thanaros",
+      "type": "text",
+      "_id": "tTrgWPySlZ1Rsc8C",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-thanaros.webp\" /><p>Una vasta distesa desertica formata da terra e roccia rossastra caratterizza quasi tutta la regione di Thanaros. Il clima caldo e afoso è talmente opprimente da rendere difficili le traversate carovaniere attraverso l’interno, arrivando a denominare la strada principale mercantile la Via della Sete. La popolazione si concentra sulla costa ovest, al di là del deserto, o sull’entroterra ad est, punto di congiunzione con la regione di Gwaldur.</p><p></p><h2>Governo</h2><p>Oligarchia formata da un gruppo di dieci nobili che rappresentano i diversi interessi della regione: Commercio, Mare, Guerra, Religione, Agricoltura, Tradizione, Caccia, Costruzioni, Magia, Popolo. I Lord sono eletti da un’assemblea di anziani di Viriana e di Pendor e la loro carica è a vita. Spesso si tratta di anziani filosofi rinchiusi in torri d’avorio che discutono dei fasti del passato sorseggiando liquori costosi, ma tra essi è anche possibile trovare alcuni ex-avventurieri disposti ad incontrare e a soddisfare le esigenze del popolo, parlando con la gente comune.</p><p></p><h2>Guerra</h2><p>Nessuna guarnigione armata incute timore sul campo di battaglia come gli Scudi Neri. Esperti guerrieri selezionati da un addestramento sempre al limite delle potenzialità e studiato per eliminare tratti di pietà e disobbedienza, questa potente organizzazione è finanziata dal governo della regione e costituisce il grosso delle armate del territorio. La popolazione nutre un grande rispetto per le proprie armate, a volte formate anche da gruppi di ex-avventurieri. In passato alcune gilde di ladri, assassini e mercenari hanno provato ad acquisire il controllo delle armate, sempre senza successo. Dal 2366 EC, il leader dell’organizzazione degli Scudi Neri è il potente guerriero Akum-Ra, un ex gladiatore di Pendor conosciuto anche come “Re delle Fosse”.</p><p></p><h2>Popolazione</h2><p>La gente di Thanaros è divisa in due grossi gruppi e coloro che vivono nell’entroterra sabbioso e desertico vengono definiti “Gente della Polvere”. Anche se non si riscontrano nette differenze nei tratti somatici, la gente che vive nelle Distese del Vuoto ha imparato come sopravvivere alle numerose notti desertiche, o alle tempeste di sabbia, o al calore insopportabile; coloro che vivono sulle altre coste invece hanno imparato a costruire navi, pescare, modellare l’argilla dal colore nero che si trova nel Golfo di Viriana, ed altre attività.</p><p></p><h2>Religione</h2><p>A Thanaros si adorano i Cinque. Data la presenza di numerose tribù lontane dalla civiltà, soprattutto nel deserto, sono sorti nel corso degli anni miti riguardanti spiriti del fuoco e altre forme di sette per lo più di allineamento caotico.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.bvjpFuLOgsN87VQd]{Pendor}</p><p>@UUID[JournalEntry.8rfJF9PoQLiLV9la]{Viriana}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.1MhswrFmaes6JT7E]{Jademar}</p><p>@UUID[JournalEntry.hrVAypwOUJDS31oo]{Sorosh}</p><p></p><h2>Deserti</h2><p>@UUID[JournalEntry.LnQh4wRjaxadk1Yh]{Distese del Vuoto}</p><p>@UUID[JournalEntry.mtu3OygGu99R4p0x]{Ultima Speranza}</p><p></p><h2>Paludi</h2><p>@UUID[JournalEntry.CvLkXlVziM2ATTgf]{Paludi Velate}</p><p></p><h2>Fortezze</h2><p>@UUID[JournalEntry.xZBeRkGd5RLBi3kt]{Blackraven}</p><p>@UUID[JournalEntry.WIiMdiOvRyxPlvi7]{Jalamai}</p><p></p><h2>Montagne</h2><p>@UUID[JournalEntry.4hM1fxnB8Vtxcybv]{Cresta del Mattino}</p><p>@UUID[JournalEntry.PHxsyyYEq1F4fEUs]{Montagne Dorso di Fiamma}</p><p></p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Fl6ERx9iGVZzkarE.tTrgWPySlZ1Rsc8C"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Fl6ERx9iGVZzkarE",
+  "categories": []
+}

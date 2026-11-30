@@ -1,0 +1,64 @@
+{
+  "folder": "OcVqrDdkcCE37yy8",
+  "name": "Monte Atros",
+  "_id": "2INNC2VwD9K2xmRp",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Monte Atros",
+      "type": "map",
+      "_id": "iLJwDQZOymPGan2W",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Anche se si tratta di un singolo monte, Atros è senza dubbio il picco più alto di Aumyr. Le sue vette inaccessibili sono il sogno di ogni scalatore ed esploratore, ma finora nessuno è riuscito a raggiungere la vetta di questo gigante. Si dice che pareti lisce e verticali, frane, tempeste di neve improvvise e creature capaci di muoversi sulle pareti rendano impossibile la scalata anche agli avventurieri più esperti. Queste storie hanno alimentato la convinzione che sulla vetta del monte vi siano nascosti tesori al di là di ogni immaginazione.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!2INNC2VwD9K2xmRp.iLJwDQZOymPGan2W"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!2INNC2VwD9K2xmRp",
+  "categories": []
+}

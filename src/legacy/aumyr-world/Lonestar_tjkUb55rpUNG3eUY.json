@@ -1,0 +1,64 @@
+{
+  "folder": "mVMsgosiK48IpM2s",
+  "name": "Lonestar",
+  "_id": "tjkUb55rpUNG3eUY",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Lonestar",
+      "type": "map",
+      "_id": "MFBVZAYkGpJ7pIp4",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Situata sul confine Sud di Dreamor, al centro di una zona semi-paludosa a ridosso di una montagna, la città è conosciuta per essere stata per anni un punto di controllo doganiero per le carovane provenienti da Laendil, o dalla vicina Gwaldur. Non possiede mura perimetrali, anche se sono ancora visibili le grosse pietre verticali coperte di rune che una volta generavano una barriera perimetrale magica, la quale non consentiva a merci selezionate di passare il confine. Ora la città è governata da un gruppo di soldati scelti capitanati da un mago-guerriero, ma costui è spesso fuori città per via di alcuni incarichi “speciali” assegnati dalla Confraternita. Molti pensano che sia una spia al soldo del Circolo.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!tjkUb55rpUNG3eUY.MFBVZAYkGpJ7pIp4"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!tjkUb55rpUNG3eUY",
+  "categories": []
+}

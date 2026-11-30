@@ -1,0 +1,64 @@
+{
+  "folder": "MtZeCpHR52VqLJiE",
+  "name": "Cresta del Mattino",
+  "_id": "4hM1fxnB8Vtxcybv",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Cresta del Mattino",
+      "type": "map",
+      "_id": "Z2DYGVKUUsL7xtkv",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questo gruppo montano devia i venti marini provenienti da Ovest verso le calde Montagne Dorso di Fiamma, formando un anticiclone che investe a più riprese la regione di Thanaros e contribuisce al suo stato di zona desertica. Le montagne sono rifugio per numerose creature, soprattutto orchi e giganti. Alcuni esploratori della Guardia del Lupo sostengono che sulla sommità delle vette, nelle zone conosciute come “Prati Rocciosi”, un gruppo di ladri e assassini stia costruendo una sorta di tempio sotterraneo.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!4hM1fxnB8Vtxcybv.Z2DYGVKUUsL7xtkv"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.4hM1fxnB8Vtxcybv",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!4hM1fxnB8Vtxcybv",
+  "categories": []
+}

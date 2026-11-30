@@ -1,0 +1,64 @@
+{
+  "folder": "i6foBCbAZle8sqSO",
+  "name": "Miniere Profonde",
+  "_id": "Cvs0i6cok7b10EUI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Miniere Profonde",
+      "type": "map",
+      "_id": "KGrcX3L99hEMK6F6",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Un tempo ricche di minerali preziosi, le Miniere Profonde sono ora un grande complesso sotterraneo di caverne e cunicoli, molti dei quali erosi dal tempo. Nessuno scava più qui da un secolo, da quando un tunnel crollato ha aperto l’accesso ad un grosso pozzo innaturale che pare essere senza fondo.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Cvs0i6cok7b10EUI.KGrcX3L99hEMK6F6"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Cvs0i6cok7b10EUI",
+  "categories": []
+}

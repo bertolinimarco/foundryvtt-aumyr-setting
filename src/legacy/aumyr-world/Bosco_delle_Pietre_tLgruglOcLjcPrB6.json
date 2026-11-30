@@ -1,0 +1,64 @@
+{
+  "folder": "CxHw8TVBwZWAVdb7",
+  "name": "Bosco delle Pietre",
+  "_id": "tLgruglOcLjcPrB6",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Bosco delle Pietre",
+      "type": "map",
+      "_id": "lFiVklNxUwpcEKqa",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa unica macchia di verde nella pianura è chiamata in questo modo per via del grande numero di pietre che compongono i sentieri e il sottobosco in generale. Le leggende narrano che il bosco sia cresciuto su un enorme deposito di pietre utilizzate per erigere le enormi strutture della città di Kartar e parte degli edifici di pietra di Weldun. Il bosco sarebbe opera di un gruppo di druidi che anni prima aveva avuto il compito di rendere verdeggiante l’area Nord della regione, compito peraltro mai portato a termine.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!tLgruglOcLjcPrB6.lFiVklNxUwpcEKqa"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!tLgruglOcLjcPrB6",
+  "categories": []
+}

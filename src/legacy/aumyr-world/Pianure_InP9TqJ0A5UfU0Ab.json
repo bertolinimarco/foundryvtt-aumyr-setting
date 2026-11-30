@@ -1,0 +1,22 @@
+{
+  "name": "Pianure",
+  "sorting": "a",
+  "folder": "mO1zICUZFa1cHymx",
+  "type": "JournalEntry",
+  "_id": "InP9TqJ0A5UfU0Ab",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762537,
+    "modifiedTime": 1719556762537,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!folders!InP9TqJ0A5UfU0Ab"
+}

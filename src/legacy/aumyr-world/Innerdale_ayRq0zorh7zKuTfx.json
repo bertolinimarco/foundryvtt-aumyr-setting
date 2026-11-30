@@ -1,0 +1,64 @@
+{
+  "folder": "usorxysvxQ59ClbA",
+  "name": "Innerdale",
+  "_id": "ayRq0zorh7zKuTfx",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Innerdale",
+      "type": "map",
+      "_id": "qUtK1M2OLcSasxX1",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Porto mercantile di Zeitan, Innerdale è famoso per le stoffe pregiate provienienti da tutto il continente, spezie rare, e sostanze alchemiche ancora più rare. Posto sul confine tra Zeitan, Merosh e Laangor, è un ottimo posto dove trovare merci “particolari” che sfuggano al controllo della monarchia.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ayRq0zorh7zKuTfx.qUtK1M2OLcSasxX1"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.ayRq0zorh7zKuTfx",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!ayRq0zorh7zKuTfx",
+  "categories": []
+}

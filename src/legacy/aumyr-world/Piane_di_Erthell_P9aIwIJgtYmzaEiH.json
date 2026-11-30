@@ -1,0 +1,64 @@
+{
+  "folder": "InP9TqJ0A5UfU0Ab",
+  "name": "Piane di Erthell",
+  "_id": "P9aIwIJgtYmzaEiH",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Piane di Erthell",
+      "type": "map",
+      "_id": "km4EZZpU227C22sb",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa distesa di erbe ingiallite e di rocce è situata a Nord della regione e continua fino ad occupare la parte sud di Laangor. Percorrendone i campi si possono intravedere cavalli correre liberi o villaggi invasi da creature selvagge. Si pensa che la brughiera sia disseminata di rovine risalenti all’epoca delle prime colonizzazioni duecento anni prima, e che sotto le sue rocce vi siano ingressi per molti dungeon. Sia avventurieri che esploratori hanno passato molto tempo a mappare questo territorio, ma la pianura nasconde bene i propri segreti.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!P9aIwIJgtYmzaEiH.km4EZZpU227C22sb"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!P9aIwIJgtYmzaEiH",
+  "categories": []
+}

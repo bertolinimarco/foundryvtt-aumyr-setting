@@ -1,0 +1,64 @@
+{
+  "folder": "yFJ8fE6NSclHFglf",
+  "name": "Faux-Edge",
+  "_id": "bjEqIZ6tNzEDSC3b",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Faux-Edge",
+      "type": "map",
+      "_id": "6SP9ZIMZD6DLmGYC",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa enorme struttura che si erge nel punto più settentrionale tutto il continente, si vocifera essere un antico Monastero. La sua collocazione la rende molto difficile da raggiungere, e i venti del nord sferzano l’anima e il corpo di coloro che provano a percorrere il pericolosissimo cammino tra i ghiacci. Ogni tanto qualche valente eroe viene spronato dagli anziani dei vicini villaggi a percorrere il tortuoso sentiero fino alla fortezza, per cercare di capire se il luogo sia ancora abitato e cosa dimori all’interno delle sue camere interne. Ad oggi nessuno ha mai fatto ritorno.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!bjEqIZ6tNzEDSC3b.6SP9ZIMZD6DLmGYC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.bjEqIZ6tNzEDSC3b",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!bjEqIZ6tNzEDSC3b",
+  "categories": []
+}

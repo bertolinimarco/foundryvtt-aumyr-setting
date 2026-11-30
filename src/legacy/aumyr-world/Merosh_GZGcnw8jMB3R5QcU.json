@@ -1,0 +1,62 @@
+{
+  "folder": "BFjFXl4z7W5HtTxu",
+  "name": "Merosh",
+  "_id": "GZGcnw8jMB3R5QcU",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Merosh",
+      "type": "text",
+      "_id": "PyZasTDXoqbUwBpX",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-merosh.webp\" /><p>Un insieme di catene montuose che si affiacciano su un golfo di pianure e colline. La regione di Merosh racchiude tutto il territorio compreso tra le Colline di Thomulard a ovest e la Via delle Carovane ad est. Merosh è diviso al centro da una catena di monti che taglia in senso obliquo tutta la zona. Grande importanza rivestono le Cascate degli Amanti, un luogo che è rappresentato perfino sullo stendardo regionale.</p><p></p><h2>Governo</h2><p>Composto da un Parlamento formato da politici ed esponenti di varie razze e culture, il governo di Merosh è una partitocrazia democratica elettiva. Tuttavia questo sistema di governo non è ben visto dalla popolazione, ingannata da anni di lotte politiche intestine tra i propri rappresentanti. La gente sfiduciata tenta spesso di aggirare regole e leggi, adottando un proprio modus operandi che non sempre è conforme alla sicurezza e alla moralità generale. Alcuni si barricano in casa e proteggono a costo della vita tutto ciò che possiedono da briganti, criminali e mostri erranti, altri approfittano del caos burocratico per insediarsi a capo di grosse realtà commerciali, o tramano nell’ombra della politica una loro ascesa al potere.</p><p></p><h2>Guerra</h2><p>Merosh dispone di un’armata governativa che risponde direttamente alle decisioni del Parlamento. I soldati, formati da guerrieri professionisti, compongono una grande forza militare che potenzialmente è in grado di mantenere la pace tra i villaggi. L’esercito è comunque un organo costoso e goffo, rallentato da una burocrazia senza fine sotto il controllo del Parlamento. In tempo di guerra il Parlamento nomina un Generale Militare e due Consiglieri, questi ultimi scelti, in base alle necessità, tra le fila dei Figli di Hardon o della Fratellanza Rossa.</p><p></p><h2>Popolazione</h2><p>La popolazione di Merosh è divisa, come il suo territorio. Una grossa parte comunque si occupa del commercio, soprattutto intorno alla capitale. Gli altri sono sparsi per tutta la regione e le occupazioni variano dall’agricoltura alla caccia, dalla produzione di vasellame (soprattutto da esportare) alla forgiatura di armi. Per il fatto che nel territorio coesistono a brevi distanze colline, pianure e montagne, la zona è anche meta di alchimisti e saggi girovaghi, decisi a trovare ingredienti rari per pozioni e rituali alchemici.</p><p></p><h2>Religione</h2><p>A Merosh vengono adorati tutte le divinità, ma solo recentemente il Parlamento ha avviato delle indagini riguardo ad un aumento progressivo di culti sotterranei legati a domini del caos e della distruzione.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.umD6Ebv121Fb8VnZ]{Veloras}</p><p></p><h2>Dungeon</h2><p>@UUID[JournalEntry.NdmbjeCb7JWYD7gZ]{Cascate degli Amanti}</p><p>@UUID[JournalEntry.e7Bf9hnN3fu21X0G]{Grotte delle Ossa}</p><p></p><h2>Colline</h2><p>@UUID[JournalEntry.1ptu5AnKB1ZpB3cJ]{Colline di Thomulard}</p><p>@UUID[JournalEntry.NSEWzAwne9eFeNn8]{Colline Mantogrigio}</p><p></p><h2>Montagne</h2><p>@UUID[JournalEntry.WW4h5MTdvfRs3dl3]{Passo dei Venti}</p><p></p><h2>Pianure</h2><p>@UUID[JournalEntry.246yY6SLSAONuDfP]{Pianure del Riposo}</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!GZGcnw8jMB3R5QcU.PyZasTDXoqbUwBpX"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!GZGcnw8jMB3R5QcU",
+  "categories": []
+}

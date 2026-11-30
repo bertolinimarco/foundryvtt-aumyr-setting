@@ -1,0 +1,64 @@
+{
+  "folder": "yUwHvRGp1TNhsFgv",
+  "name": "Sorgenti del Magma",
+  "_id": "0YFK9kjoXn7loAtM",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Sorgenti del Magma",
+      "type": "map",
+      "_id": "68jiTOTK7QvhWfta",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>E’ il nome dato da alcuni studiosi all’insieme delle svariate pozze infuocate, geyser e caldere che producono incessantemente magma a poca distanza dalla capitale. Non è una zona abitata, la temperatura raggiunge picchi in grado di fondere la roccia e di trasformarla in sabbia bianca finissima soprattutto verso valle, in direzione dell’oceano. La costante attività vulcanica è da sempre oggetto di studio e di preoccupazione da parte delle popolazioni della regione, e gli avvistamenti di draghi sempre più numerosi in queste zone inducono a pensare che le le formazioni rocciose di lava e basalto possano celare, nelle cavità sottostanti, ben più che un semplice lago di fuoco.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!0YFK9kjoXn7loAtM.68jiTOTK7QvhWfta"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!0YFK9kjoXn7loAtM",
+  "categories": []
+}

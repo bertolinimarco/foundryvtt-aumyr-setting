@@ -1,0 +1,56 @@
+{
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "name": "Nodo di Energia",
+  "type": "loot",
+  "_id": "tcq0PnoVgJpeXskb",
+  "img": "icons/commodities/treasure/puzzle-box-glowing-blue.webp",
+  "system": {
+    "description": {
+      "value": "<p>Cubo di trenta centimetri per lato, di pietra levigata simile al quarzo. Antico strumento Askari che permette di raccogliere energia elementale per immagazzinarla come fonte di energia. Tramite alcune pratiche è possibile utilizzare un Nodo di Energia per alimentare fornaci, laboratori alchemici, fonti di calore e altri impianti che richiedono energia elementale o arcana. In molti pensano che i Portali siano alimentati da questi oggetti antichi e potenti.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr"
+    },
+    "identified": true,
+    "unidentified": {
+      "description": "<p>Cubo di trenta centimetri per lato, di pietra levigata simile al quarzo. </p>"
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "properties": [
+      "mgc"
+    ],
+    "type": {
+      "value": "resource",
+      "subtype": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556743659,
+    "modifiedTime": 1719556743659,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!items!tcq0PnoVgJpeXskb"
+}

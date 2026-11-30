@@ -1,0 +1,64 @@
+{
+  "folder": "BVc8ZheEqQp45Kif",
+  "name": "Mistdeep",
+  "_id": "RlBFDuDH7MWUTZ9g",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Mistdeep",
+      "type": "map",
+      "_id": "7jvKmJVEvWCuDMP8",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Protetta da molti druidi e ranger, la città è famosa per la sua ospitalità e per la sua tranquillità, vero e proprio luogo di riposo e di meditazione. Case di legno di quercia collegate da robusti ponti di assi e corde rendono l’architettura rispettosa delle forme naturali del terreno. Se non fosse per le lanterne magiche che la notte la rendono uno spettacolo di luci e colori, l’intera zona verrebbe confusa con gli alberi circostanti. Centro dell’attività cittadina è il “Cuore Antico”, un vecchio albero cavo adornato di rune, che ospita al suo interno un tempio dedicato a Savas.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!RlBFDuDH7MWUTZ9g.7jvKmJVEvWCuDMP8"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!RlBFDuDH7MWUTZ9g",
+  "categories": []
+}

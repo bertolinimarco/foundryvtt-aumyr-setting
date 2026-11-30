@@ -1,0 +1,22 @@
+{
+  "name": "Divinità - I Cinque",
+  "sorting": "a",
+  "folder": "4KGMQswbtBNkX5wg",
+  "type": "JournalEntry",
+  "_id": "jfkWrKAEOkm8ULtn",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761437,
+    "modifiedTime": 1719556761437,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!folders!jfkWrKAEOkm8ULtn"
+}

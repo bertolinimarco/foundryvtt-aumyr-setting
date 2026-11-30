@@ -1,0 +1,64 @@
+{
+  "folder": "LaCqMxK4g3D4QXQK",
+  "name": "Bosco della Prova",
+  "_id": "nDsjJxYjVPJKKHzW",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Bosco della Prova",
+      "type": "map",
+      "_id": "VNonEUr5p3kwJ2be",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Area da secoli utilizzata per l’addestramento dei giovani combattenti di Khoralis, la zona è famosa per essere un fitto ammasso di vegetazione dal terreno infido e dal profondo sottobosco. In origine veniva usato come terreno di prova per i ragazzi che volessero entrare a far parte dei Cacciatori. Oggi, chiunque riesca a sopravvivere nel bosco abbastanza a lungo, viene di fatto accolto come membro dalla società di Khoralis. Il bosco porta ancora i segni di questi duri rituali, ed è pieno di trappole, creature fameliche, sentieri infidi e ripari di fortuna tra gli alberi.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!nDsjJxYjVPJKKHzW.VNonEUr5p3kwJ2be"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!nDsjJxYjVPJKKHzW",
+  "categories": []
+}

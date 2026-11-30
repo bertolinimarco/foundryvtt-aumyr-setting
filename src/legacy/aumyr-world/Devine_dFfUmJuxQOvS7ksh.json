@@ -1,0 +1,64 @@
+{
+  "folder": "1m24zwhPolLMm5hj",
+  "name": "Devine",
+  "_id": "dFfUmJuxQOvS7ksh",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Devine",
+      "type": "map",
+      "_id": "2EUivEmeiCJg84Vb",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Costruita sulle rive di un lago artificiale chiamato semplicemente Lago di Devine, questa cittadina è stata obiettivo di numerose incursioni di creature provenienti dalle montagne a Nord. Nel 2370 EC la situazione è migliorata grazie alla costruzione di una grande torre vedetta e alla presenza di una guarnigione permanente dei Figli di Hardon. Il terreno circostante la città è incolto, a parte qualche zona verde sulle rive del lago. Gli abitanti sono a stretto contatto con i vicini villaggi ma soprattutto con l’avamposto di Avan, con il quale condividono le risorse ittiche del lago.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!dFfUmJuxQOvS7ksh.2EUivEmeiCJg84Vb"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!dFfUmJuxQOvS7ksh",
+  "categories": []
+}

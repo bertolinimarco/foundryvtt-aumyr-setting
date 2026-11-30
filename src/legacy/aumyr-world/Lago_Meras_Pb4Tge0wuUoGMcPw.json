@@ -1,0 +1,64 @@
+{
+  "folder": "G2aEPp3Zl427Vhra",
+  "name": "Lago Meras",
+  "_id": "Pb4Tge0wuUoGMcPw",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Lago Meras",
+      "type": "map",
+      "_id": "E7eGDPaToxGfEIgM",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Se ci si addentra nella Foresta della Voce da est, presto quasi tutti i sentieri condurranno sulle rive del grande Lago Meras. Le sue acque scure e fresche consentono un clima fresco nella zona circostante anche in piena estate e rendono l’intero lago meta di numerosi animali e altre creature che trovano ristoro sulle sue rive.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Pb4Tge0wuUoGMcPw.E7eGDPaToxGfEIgM"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Pb4Tge0wuUoGMcPw",
+  "categories": []
+}

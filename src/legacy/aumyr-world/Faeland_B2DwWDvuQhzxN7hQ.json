@@ -1,0 +1,62 @@
+{
+  "folder": "56ZZBiunRjnGVEqj",
+  "name": "Faeland",
+  "_id": "B2DwWDvuQhzxN7hQ",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Faeland",
+      "type": "text",
+      "_id": "mBuVykdrtocL0y0f",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-faeland.webp\" /><p>Faeland è un grande territorio compreso tra la Baia di Myrdon e la Foresta di Nayalis e caratterizzato dalla presenza di numerosi insediamenti più o meno popolati sparsi per la sua grande estensione. La presenza sulla costa di uno dei tre Osservatori la rende anche una delle mete preferite dagli studiosi degli Askari.</p><p></p><h2>Governo</h2><p>Meritocrazia. Faeland ha visto succedersi molte forme di governo, sino a quando qualche decina di anni fa, il popolo, stanco dell’inquietudine politica apparentemente senza fine, scelse di sovvertire l’élite del potere e di costituire un sistema di governo dove le cariche amministrative, pubbliche e qualsiasi ruolo richieda responsabilità nei confronti degli altri, venga affidato secondo criteri di merito, non di appartenenza lobbistica, familiare o di reddito. Di fatto Faeland è il sogno di ogni individualista. Il lavoro viene affidato secondo criteri di esperienza e competenza, e quasi tutti fanno la loro parte. Un gruppo di saggi chiamati Consiglio Equo, eletti secondo criteri meritocratici, sovrintende alle operazioni amministrative e di governo. Chiunque può far parte del Consiglio Equo, purché dia prova della propria superiorità in quanto a saggezza, discernimento, equità e intelligenza rispetto ai saggi che lo compongono.</p><p></p><h2>Guerra</h2><p>I soldati della regione sono formati da persone che scelgono di intraprendere la professione di guardia cittadina o di difensore dei villaggi, e così via. Non esiste un vero e proprio esercito, ma in caso di guerra il Consiglio Equo stabilirà quante e quali persone proporre alla difesa del territorio, in base alle competenze e alle abilità.</p><p></p><h2>Popolazione</h2><p>La varietà della popolazione dovuta alla forma di governo dinamica e unica della regione, rende Faeland un posto molto allettante per varie attività. Tanti avventurieri scelgono Faeland come base di partenza per le loro imprese e gli avventurieri sono tenuti in altissima considerazione, dedicando loro stessi al superamento dei propri limiti fisici e mentali.</p><p></p><h2>Religione</h2><p>La regione adora i Cinque e tutte le religioni (tranne quelle caotiche, come Vel-Shar), sono generalmente tollerate e rappresentate con templi e altari votivi sparsi per tutti gli insediamenti della regione. La gestione delle problematiche relative ai culti caotici viene affidata a membri della Confraternita o della Fratellanza Rossa.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.fEt8SHx3ua9obQfB]{Elerin}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.dFfUmJuxQOvS7ksh]{Devine}</p><p>@UUID[JournalEntry.pSZ8KW1Hzalb9JCF]{Iratar}</p><p>@UUID[JournalEntry.taPNUTwcPlq4EfIg]{Oloruth}</p><p>@UUID[JournalEntry.UAZprhRf1aTSM7ss]{Riordan}</p><p></p><h2>Dungeon</h2><p>@UUID[JournalEntry.DaklPFLJhn6jtHuO]{Miniere Fontescura}</p><p></p><h2>Fortezze</h2><p>@UUID[JournalEntry.C90qRteX29sbuym2]{Castello Firemag}</p><p>@UUID[JournalEntry.SBcY4r1QxQFWU7dQ]{Città dell'Alba}</p><p>@UUID[JournalEntry.RACOpYqrvgJJHFfj]{Fortezza di Myrdar}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!B2DwWDvuQhzxN7hQ.mBuVykdrtocL0y0f"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!B2DwWDvuQhzxN7hQ",
+  "categories": []
+}

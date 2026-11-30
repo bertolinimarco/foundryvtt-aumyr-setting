@@ -1,0 +1,64 @@
+{
+  "folder": "TkZQBc1E6vGJTAV3",
+  "name": "Portale di Geldast",
+  "_id": "c1zcAAFEVJwm5g6z",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Portale di Geldast",
+      "type": "map",
+      "_id": "QawVeAEEfPr5El8m",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Chi attraversa un Portale per recarsi a Geldast si reca “sull’Isola”, e raramente vi si reca in solitaria. E’ spesso meta di avventurieri e cercatori di misteri, visto che le giungle e i paesaggi dell’isola di Inkari sono ancora largamente inesplorati.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!c1zcAAFEVJwm5g6z.QawVeAEEfPr5El8m"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!c1zcAAFEVJwm5g6z",
+  "categories": []
+}

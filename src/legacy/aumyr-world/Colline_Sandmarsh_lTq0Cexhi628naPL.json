@@ -1,0 +1,64 @@
+{
+  "folder": "LAC6UQqa5fEodFTo",
+  "name": "Colline Sandmarsh",
+  "_id": "lTq0Cexhi628naPL",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Colline Sandmarsh",
+      "type": "map",
+      "_id": "OsBV36QR7MiHXHHi",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La vasta regione collinare nota come Sandmarsh è riarsa dal sole quasi tutto l’anno e solitamente è poco frequentata da carovane o da altri gruppi di mercanti, che preferiscono prendere una via più lunga ma anche più sicura. Qui si trovano molti clan di orchi o troll o altre creature selvagge, avamposti in rovina e villaggi fantasma.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!lTq0Cexhi628naPL.OsBV36QR7MiHXHHi"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.lTq0Cexhi628naPL",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!lTq0Cexhi628naPL",
+  "categories": []
+}

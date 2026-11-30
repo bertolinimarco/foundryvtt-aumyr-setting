@@ -1,0 +1,64 @@
+{
+  "folder": "Tvj61xc1Qoeboq1v",
+  "name": "Bosco di Kur",
+  "_id": "ce5VzaZrePconE44",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Bosco di Kur",
+      "type": "map",
+      "_id": "UnmGHas0OJNL8IV6",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Pineta sull’oceano, il bosco è molto famoso per la presenza di un gruppo di druidi dediti al continuo rinnovamento della flora e della fauna della regione. A volte i druidi vengono interpellati dal popolo per questioni di medicina, o vengono loro offerti doni, portati nella foresta con lunghi pellegrinaggi. Recentemente i druidi si sono dispersi a causa di un gruppo di fanatici di Vel-Shar che si sono impadroniti di parti consistenti del bosco.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ce5VzaZrePconE44.UnmGHas0OJNL8IV6"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!ce5VzaZrePconE44",
+  "categories": []
+}

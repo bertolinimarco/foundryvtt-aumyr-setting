@@ -1,0 +1,62 @@
+{
+  "folder": "jfkWrKAEOkm8ULtn",
+  "name": "Hardon",
+  "_id": "B9gETQiNmsDFsSJT",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Hardon",
+      "type": "text",
+      "_id": "KogRMxXYK0715i4g",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Hardon è la quintessenza del guerriero. Testardo e devoto ad una causa, è la divinità preferita di Guerrieri e Paladini. Spesso non viene considerato il più saggio, ma guai a coloro che subiscono la sua collera o si pongono come suoi nemici. Esso è il consorte di Melian e cerca di compiacerla in ogni modo, senza sapere di essere preda delle sue continue manipolazioni per il suo piacere personale. Per queste caratteristiche particolari, spesso i nuovi padri invocano Hardon affinché protegga i loro primogeniti.</p><blockquote><p>Che la volontà ti guidi, o Figlio. Dalle paludi alle vette delle montagne, nel deserto o tra i ghiacci, possa essa non abbandonarti nei momenti difficili, quando soffri o quando sarai perduto. Possa proteggerti e indicarti la via quando questa è celata, rendendoti più libero.</p></blockquote><p></p><h4>Chierici di Hardon</h4><p>E’ sbagliato pensare che i chierici di Hardon pongano le basi del culto sull’adorazione della forza fisica. La dottrina trova molte interpretazioni tra i vari adoratori. C’è chi pensa che la forza derivi dall’esperienza e dalla saggezza, più che dalle abilità in battaglia. Solitamente un chierico di Hardon è comunque un guerriero. Sia che esso combatta in modo elegante o brutale, la volontà di un adoratore di Hardon è difficile da spezzare e spesso sono considerati tra i chierici meglio preparati in situazioni dove lo scontro è l’unica possibilità di salvezza.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!B9gETQiNmsDFsSJT.KogRMxXYK0715i4g"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761461,
+    "modifiedTime": 1719556761461,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!B9gETQiNmsDFsSJT",
+  "categories": []
+}

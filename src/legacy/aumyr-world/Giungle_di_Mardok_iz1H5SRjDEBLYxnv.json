@@ -1,0 +1,64 @@
+{
+  "folder": "LaCqMxK4g3D4QXQK",
+  "name": "Giungle di Mardok",
+  "_id": "iz1H5SRjDEBLYxnv",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Giungle di Mardok",
+      "type": "map",
+      "_id": "zFidKfeZbXh2WatQ",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Anche i più anziani tra i Nativi evitano di parlare di questo luogo maledetto, un groviglio di rovi senza sentieri, nero come la notte e appestato da nebbie, vapori acidi, nubi venefiche, insetti e malattie. Entrarvi senza una guida significa morte certa, a meno di non possedere estreme motivazioni. La zona è stata battezzata in questo modo dopo la sconfitta della creatura astrale conosciuta come Mardok. Recentemente alcuni guerrieri di Khoralis riferiscono di aver intravisto nella boscaglia orrende creature alte e snelle, senza occhi, fatte della materia stessa dell’ombra.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!iz1H5SRjDEBLYxnv.zFidKfeZbXh2WatQ"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!iz1H5SRjDEBLYxnv",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "0rz2BLdzVGAL83h8",
+  "name": "Radura di Bel-Vor",
+  "_id": "SZcI5tmXwFYJKMNL",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Radura di Bel-Vor",
+      "type": "map",
+      "_id": "yZMjJTh198tyf06u",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questo spazio brullo a nord della foresta è uno dei pochi punti nella regione completamente privo di vegetazione. Il terreno è brullo e la zona è grande centinaia di metri. Solo i druidi più anziani della foresta potrebbero conoscere la storia di questa particolare zona.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!SZcI5tmXwFYJKMNL.yZMjJTh198tyf06u"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!SZcI5tmXwFYJKMNL",
+  "categories": []
+}

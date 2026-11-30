@@ -1,0 +1,60 @@
+# How the website Markdown (aumyr-rpg-setting/docs) becomes Foundry journals.
+#
+# Every source file becomes ONE JournalEntry:
+#   - the first page is named after the H1 and holds the preamble plus every
+#     "## Section" that has no "### " children;
+#   - every "## Section" with "### " children becomes a journal Category and each
+#     "### Place" a page in it ("### " headings with no text before their first
+#     "#### " — e.g. "Distretti" — are merged into the previous page).
+#
+# Per-file options (they reference the ITALIAN heading text; other languages are
+# aligned by position, so translations never need to repeat them):
+#   whole:  true          the whole file is a single page
+#   pages:  [heading]     make this ## (or ### inside an inlined ##) its own page
+#   inline: [heading]     keep this ## and its ### children in the first page
+#   single: [heading]     this ## becomes ONE page that includes its ### children
+#   exclude: [heading]    drop this section (e.g. content that lives in Items)
+#
+# Folder names are translated through lang/<lang>.json (AUMYR.Folders.*).
+
+pack: lore
+
+# v1 packs still compiled as they are from src/legacy (until scenes and dnd5e data are migrated)
+legacyPacks: [aumyr-maps, aumyr-items, aumyr-npcs]
+folders:
+  world: { key: AUMYR.Folders.World, sort: 100 }
+  topics: { key: AUMYR.Folders.Topics, sort: 200 }
+
+entries:
+  - source: geography/README.md
+    folder: world
+    inline: [Confini]
+    pages: [Exus, Osservatori]
+  - { source: geography/aumar.md, folder: world }
+  - { source: geography/dreamor.md, folder: world }
+  - { source: geography/faeland.md, folder: world }
+  - { source: geography/gwaldur.md, folder: world }
+  - { source: geography/inkari.md, folder: world }
+  - { source: geography/jhert.md, folder: world }
+  - { source: geography/kartaren.md, folder: world }
+  - { source: geography/kessen.md, folder: world }
+  - { source: geography/laangor.md, folder: world }
+  - { source: geography/laendil.md, folder: world }
+  - { source: geography/laentas.md, folder: world }
+  - { source: geography/merosh.md, folder: world }
+  - { source: geography/nordavind.md, folder: world }
+  - { source: geography/thanaros.md, folder: world }
+  - { source: geography/valdarn.md, folder: world }
+  - { source: geography/zeitan.md, folder: world }
+  - source: dieties/README.md
+    folder: topics
+  - source: society/README.md
+    folder: topics
+    single: [Nativi, Askari]
+    exclude: [Backgrounds]
+  - source: multiverse/README.md
+    folder: topics
+    whole: true
+  - source: chronology/README.md
+    folder: topics
+    whole: true

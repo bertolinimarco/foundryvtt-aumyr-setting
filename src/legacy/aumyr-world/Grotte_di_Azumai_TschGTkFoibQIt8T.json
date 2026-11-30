@@ -1,0 +1,64 @@
+{
+  "folder": "g1F7tyCOdqumPUfD",
+  "name": "Grotte di Azumai",
+  "_id": "TschGTkFoibQIt8T",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Grotte di Azumai",
+      "type": "map",
+      "_id": "sDOnjUrfFILmYg3b",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Nella parte più a sud della regione, un insieme di canyon e pozzi a cielo aperto formano la catena di Grotte di Azumai. Pare che il nome sia derivato da un antico dio-guerriero dei Nativi, stabilito nelle grotte durante un diluvio che durò interi mesi. Attualmente le Grotte sono meta di spedizioni archeologiche per via dei numerosi reperti Askari trovati, che fanno pensare anche alla presenza di un avamposto sotterraneo risalente all’epoca della pre-colonizzazione.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TschGTkFoibQIt8T.sDOnjUrfFILmYg3b"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!TschGTkFoibQIt8T",
+  "categories": []
+}

@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Spade Crociate",
+  "_id": "8XuavrJ4Pa4qUT1l",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Spade Crociate",
+      "type": "text",
+      "_id": "2xIe4xNPysY2TzTf",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa libera compagnia è specializzata nella sicurezza privata. I membri dell'equipaggio Spade Crociate sono spesso mercenari destinati a proteggere magioni o carovane e altri sono assoldati come guardie del corpo personali da ricchi esponenti della nobiltà. Il lavoro è generalmente noioso ma la paga è stabile, con bonus elargiti per vari servizi eccezionali.</p><p></p><h4>Struttura</h4><p>Si occupano di scorta armata, protezione mercenaria, reclutamento e addestramento truppe di soldati o incantatori specializzati in scontri magici. Spesso sono visti a fianco di carovane di ricchi mercanti, o a piedi come guardie del corpo di nobili o celebrità. Si pensa che utilizzino un sistema magico di comunicazione che consenta loro di scambiarsi velocemente informazioni segrete o comunicazioni per conto dei loro clienti. Data la riservatezza dei loro incarichi, non esiste un metodo preciso di entrare nell’organizzazione se non quello di cercare di essere notati da qualche affiliato. In questo ambiente conoscere il proprio lavoro è fondamentale, e i nuovi arrivati sono spesso messi a dura prova tra incarichi impossibili, missioni suicide e altro ancora. Centro del potere è il Foro delle Spade, una sorta di consiglio di membri anziani e particolarmente potenti.</p><p></p><h4>Reputazione</h4><p>Chi assume una Spada Crociata sa di ottenere il massimo della sicurezza. Anche se solo nobili e grandi mercanti possono permettersi le cifre proposte dai membri di questa organizzazione, nel corso degli ultimi tempi sono aumentate le richieste di arruolamento. Probabilmente alcuni pensano che una vita di servizio attivo sia facile, quando in realtà non è così. Molti sono assunti in modo quasi permanente dai loro datori di lavoro e i più fortunati arrivano spesso ad occupare incarichi di potere considerevoli.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!8XuavrJ4Pa4qUT1l.2xIe4xNPysY2TzTf"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!8XuavrJ4Pa4qUT1l",
+  "categories": []
+}

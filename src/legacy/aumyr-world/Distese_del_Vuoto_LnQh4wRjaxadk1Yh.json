@@ -1,0 +1,64 @@
+{
+  "folder": "r6tTSajRvp1eRUeS",
+  "name": "Distese del Vuoto",
+  "_id": "LnQh4wRjaxadk1Yh",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Distese del Vuoto",
+      "type": "map",
+      "_id": "jOsUbp5VaxuPzKdE",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il deserto di sabbia rossa, parte centrale della regione, prende il nome di Distese del Vuoto. Un luogo solitario, punteggiato da avamposti di alcuni coraggiosi commercianti che fanno la spola tra Viriana e Pendor. Abbandonare la Via della Sete è pura follia e soltanto chi non ha nulla da perdere cerca di sfidare le sabbie infuocate.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!LnQh4wRjaxadk1Yh.jOsUbp5VaxuPzKdE"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.LnQh4wRjaxadk1Yh",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!LnQh4wRjaxadk1Yh",
+  "categories": []
+}

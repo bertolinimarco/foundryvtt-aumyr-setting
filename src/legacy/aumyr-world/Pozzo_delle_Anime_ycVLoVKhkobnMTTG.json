@@ -1,0 +1,64 @@
+{
+  "folder": "i6foBCbAZle8sqSO",
+  "name": "Pozzo delle Anime",
+  "_id": "ycVLoVKhkobnMTTG",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Pozzo delle Anime",
+      "type": "map",
+      "_id": "qyasVUl0CisGIZ1o",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Alcune oscure leggende narrano che nel dungeon conosciuto come Pozzo delle Anime, vi sia sepolta una camera contenente un’Altare degli Askari, dai poteri straordinari. Esso pare che possa infondere in un corpo morto l’anima di una persona deceduta, prima che essa raggiunga il Piano del Giudizio. Se fosse vero, molti ucciderebbero per impadronirsi di questo potere.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ycVLoVKhkobnMTTG.qyasVUl0CisGIZ1o"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!ycVLoVKhkobnMTTG",
+  "categories": []
+}

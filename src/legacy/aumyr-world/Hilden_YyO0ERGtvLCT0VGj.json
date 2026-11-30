@@ -1,0 +1,64 @@
+{
+  "folder": "qiTIjjVz1gNzOsVT",
+  "name": "Hilden",
+  "_id": "YyO0ERGtvLCT0VGj",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Hilden",
+      "type": "map",
+      "_id": "7rWnLcZKJKrGQSOO",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Avamposto portuale, è la fonte principale del commercio via mare della regione. Qui approdano galee, navi mercantili e spesso navi pirata. Non è un luogo particolarmente sicuro, ma si possono trovare mercenari disposti a qualsiasi cosa in cambio di monete l’oro.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!YyO0ERGtvLCT0VGj.7rWnLcZKJKrGQSOO"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.YyO0ERGtvLCT0VGj",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!YyO0ERGtvLCT0VGj",
+  "categories": []
+}

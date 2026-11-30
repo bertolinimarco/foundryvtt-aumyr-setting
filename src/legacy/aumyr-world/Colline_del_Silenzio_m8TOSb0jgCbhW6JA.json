@@ -1,0 +1,64 @@
+{
+  "folder": "croVlixSP3ebsFX2",
+  "name": "Colline del Silenzio",
+  "_id": "m8TOSb0jgCbhW6JA",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Colline del Silenzio",
+      "type": "map",
+      "_id": "Zvu2ivUawPsimxpQ",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Sebbene costituiscano una parte molto estesa della regione, poco si sa sulla storia di queste colline. La singolare assenza di creature animali e in generale di flora o fonti d’acqua lo rende un posto abbastanza inospitale e ben pochi vi si addentrano se non per motivi importanti. Le colline sono infestate da mostri o altre creature, probabilmente provenienti dalla Torre Solitaria.</p><h2></h2>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!m8TOSb0jgCbhW6JA.Zvu2ivUawPsimxpQ"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!m8TOSb0jgCbhW6JA",
+  "categories": []
+}

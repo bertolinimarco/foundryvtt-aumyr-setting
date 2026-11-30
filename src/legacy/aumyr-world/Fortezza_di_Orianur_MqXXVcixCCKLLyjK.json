@@ -1,0 +1,64 @@
+{
+  "folder": "YzhVtxAMv7o9whdb",
+  "name": "Fortezza di Orianur",
+  "_id": "MqXXVcixCCKLLyjK",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fortezza di Orianur",
+      "type": "map",
+      "_id": "KHc4a2XGia9jfgoa",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Conosciuta anche come La Fortezza Senza Mura, questa singolare struttura è formata da un grosso torrione quadrato del tutto privo di fortificazioni. L’interno è formato da un dungeon costituito da sale infestate da spiriti e altre creature. Praticamente nessuno vive nelle vicinanze di questo luogo, rendendo le oscure leggende sulla sua costruzione ancora più misteriose.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!MqXXVcixCCKLLyjK.KHc4a2XGia9jfgoa"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!MqXXVcixCCKLLyjK",
+  "categories": []
+}

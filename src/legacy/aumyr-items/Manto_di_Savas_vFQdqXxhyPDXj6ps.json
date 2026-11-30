@@ -1,0 +1,174 @@
+{
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "name": "Manto di Savas",
+  "type": "equipment",
+  "_id": "vFQdqXxhyPDXj6ps",
+  "img": "icons/equipment/back/cloak-simple-tan.webp",
+  "system": {
+    "description": {
+      "value": "<p>Lunga cappa color verde scuro, consacrato a Savas. Il lato interno del mantello è di un tessuto liscio e opaco simile al raso di seta. La parte esterna è fitta di scaglie e modifica la propria pigmentazione in base all’ambiente circostante, rendendo chi lo indossa difficilmente individuabile in un’ambiente selvaggio. Chi la indossa può mimetizzarsi in paesaggi naturali, diventare invisibile, cambiare forma una volta al giorno (purché non ecceda la sua taglia), comprendere e parlare tutti i linguaggi.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Aumyr"
+    },
+    "identified": true,
+    "unidentified": {
+      "description": "<p>Lunga cappa color verde scuro. Il lato interno del mantello è di un tessuto liscio e opaco simile al raso di seta. La parte esterna è fitta di scaglie e modifica la propria pigmentazione in base all’ambiente circostante, rendendo chi lo indossa difficilmente individuabile in un’ambiente selvaggio.</p>"
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "activation": {
+      "type": "",
+      "cost": null,
+      "condition": ""
+    },
+    "duration": {
+      "value": "",
+      "units": ""
+    },
+    "cover": null,
+    "crewed": false,
+    "target": {
+      "value": "",
+      "width": null,
+      "units": "",
+      "type": "",
+      "prompt": true
+    },
+    "range": {
+      "value": null,
+      "long": null,
+      "units": ""
+    },
+    "uses": {
+      "value": null,
+      "max": "",
+      "per": null,
+      "recovery": "",
+      "prompt": true
+    },
+    "consume": {
+      "type": "",
+      "target": null,
+      "amount": null,
+      "scale": false
+    },
+    "ability": null,
+    "actionType": "",
+    "attack": {
+      "bonus": "",
+      "flat": false
+    },
+    "chatFlavor": "",
+    "critical": {
+      "threshold": null,
+      "damage": ""
+    },
+    "damage": {
+      "parts": [],
+      "versatile": ""
+    },
+    "enchantment": null,
+    "formula": "",
+    "save": {
+      "ability": "",
+      "dc": null,
+      "scaling": "spell"
+    },
+    "summons": null,
+    "armor": {
+      "value": null,
+      "magicalBonus": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "clothing",
+      "baseItem": ""
+    },
+    "properties": [
+      "mgc"
+    ],
+    "speed": {
+      "value": null,
+      "conditions": ""
+    },
+    "strength": null,
+    "proficient": null
+  },
+  "effects": [
+    {
+      "name": "Manto di Savas",
+      "origin": "Item.vFQdqXxhyPDXj6ps",
+      "duration": {
+        "rounds": null,
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {}
+      },
+      "img": "icons/equipment/back/cloak-simple-tan.webp",
+      "_id": "EGtFw1j6wBrGm518",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "<p>Chi la indossa può mimetizzarsi in paesaggi naturali, diventare invisibile, cambiare forma una volta al giorno (purché non ecceda la sua taglia), comprendere e parlare tutti i linguaggi.</p>",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vFQdqXxhyPDXj6ps.EGtFw1j6wBrGm518"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556743659,
+    "modifiedTime": 1719556743659,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!items!vFQdqXxhyPDXj6ps"
+}

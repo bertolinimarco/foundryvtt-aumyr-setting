@@ -1,0 +1,64 @@
+{
+  "folder": "ubMpWq6kqIs9yFQU",
+  "name": "Sale del Tramonto",
+  "_id": "E6EZ66o8kcGqtYr7",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Sale del Tramonto",
+      "type": "map",
+      "_id": "Glug1L2ULgEhp5pf",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Ai margini di un lago al centro delle Piane di Erthell si apre una cava collegata ad una vecchia fortezza. Nei pressi della cava sorge un avamposto ormai abbandonato circondato da una palizzata eretta da alcuni avventurieri intenzionati ad esplorare la fortezza. Chi ha esplorato queste sale racconta di spaventosi orrori corazzati, di un’enorme camera centrale che a volte è colma di cadaveri appesi al soffitto con delle catene e che altre volte è vuota, e di molte sentinelle fantasma che infestano l’intera area.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!E6EZ66o8kcGqtYr7.Glug1L2ULgEhp5pf"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!E6EZ66o8kcGqtYr7",
+  "categories": []
+}

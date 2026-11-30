@@ -1,0 +1,22 @@
+{
+  "name": "Fortezze",
+  "sorting": "a",
+  "folder": "56ZZBiunRjnGVEqj",
+  "type": "JournalEntry",
+  "_id": "VlJGGzcMIFYzIlON",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762537,
+    "modifiedTime": 1719556762537,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!folders!VlJGGzcMIFYzIlON"
+}

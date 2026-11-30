@@ -1,0 +1,64 @@
+{
+  "folder": "n2wWj28tnyQiLBj7",
+  "name": "Nur-Batosh",
+  "_id": "rClAZh7vnefSD6fo",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Nur-Batosh",
+      "type": "map",
+      "_id": "PaseNCE7uu8y7Rt6",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Centro culturale della regione, l’avamposto è sede di un gruppo di avventurieri chiamati “La Compagnia Argentata”. Formata da un elfo, un’umana, un halfling e un nano, questo gruppo ha guadagnato popolarità scoprendo gli accessi segreti che conducono ad una misteriosa struttura chiamata Pozzo delle Anime. Corrono voci che si stiano preparando per una spedizione definitiva all’interno della struttura, e che la Confraternita stia monitorando segretamente sia le loro imprese che quelle di altri gruppi di avventurieri attratti dai numerosi dungeon ancora nascosti tra le montagne.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!rClAZh7vnefSD6fo.PaseNCE7uu8y7Rt6"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!rClAZh7vnefSD6fo",
+  "categories": []
+}

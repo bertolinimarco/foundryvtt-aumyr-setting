@@ -1,0 +1,64 @@
+{
+  "folder": "VlJGGzcMIFYzIlON",
+  "name": "Castello Firemag",
+  "_id": "C90qRteX29sbuym2",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Castello Firemag",
+      "type": "map",
+      "_id": "uSXS39gxf9nzuCYa",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questo antico castello di pietra lavica si erge ancora intatto sulle pendici delle montagne. E’ possibile vederlo da grandi distanze, e la sua sinistra fama lo rende un luogo temibile anche per gli avventurieri più esperti. In origine sede di un’antica organizzazione di maghi dediti ai patti demoniaci, fu oggetto di “bonifiche” a più riprese da parte della Confraternita. Oggi sembra che sia sede di un gruppo di maghi dai poteri elementali, ma non è chiara la loro presenza in massa all’interno del castello.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!C90qRteX29sbuym2.uSXS39gxf9nzuCYa"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!C90qRteX29sbuym2",
+  "categories": []
+}

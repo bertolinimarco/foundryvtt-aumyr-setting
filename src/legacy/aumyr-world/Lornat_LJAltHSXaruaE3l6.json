@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Lornat",
+  "_id": "LJAltHSXaruaE3l6",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Lornat",
+      "type": "map",
+      "_id": "tux6rDNgDa1WIQhi",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Una grande fontana, ora prosciugata, costituisce tutto ciò che resta dell’antica città di Lornat, al centro dei monti di Merosh. Coloro che si sono avventurati alla ricerca di questa rovina perduta riferiscono di costrutti in grado di animarsi secondo metodi arcani e meccanici, grandi stanze punteggiate da fontane e fauna sconosciuta, colonne intarsiate con motivi impossibili, spiriti erranti e altre stranezze. Tutte le voci sembrano comunque concordare sulla presenza di una o più grandi sale, una sorta di tempio sotterraneo, dove pare sia possibile trovare risposte sul proprio futuro. Le scarse testimonianze sull’esistenza di tutto questo rendono Lornat oggetto di supposizioni e mito.</p><p></p><h4>La Fonte</h4><p>Le uniche rovine visibili di Lornat consistono in una grande fonte (o fontana) distrutta al centro di una piccola sulle montagne di Merosh. La costruzione è oggi considerata solo un mucchio di rovine dalla maggior parte degli avventurieri e ogni tentativo di divinazione in cerca di sorgenti arcane risulta vano.</p><p></p><h4>I Misteri</h4><p>La Fonte è in realtà un potente dispositivo dimensionale che permette di raggiungere un gruppo di varie dimensioni che costituiscono la struttura di Lornat, chiamate “Misteri”. Questi piani assumono forme diverse in base a chi vi accede, e la natura del piano varia in base all’allineamento e alla morale del viaggiatore. Si tratta sostanzialmente di un dungeon infinito, creato dagli antichi Askari per scopi misteriosi. Le ultime ipotesi della Società di Dorne riguardo questo luogo sono frammentarie. Sicuramente si tratta di uno dei più grossi interrogativi di Aumyr e più in generale uno dei maggiori riguardo la cultura e la società Askari. L’unica testimonianza riguardo l’esistenza di Lornat è contenuta nelle frammentarie note personali del grande esploratore Arvath Lindale. Ritrovato sulle montagne nel 1566 EC, il suo diario è attualmente conservato dalla Società di Dorne.</p><blockquote><p>La ricerca della Città Perduta di Lornat procede a passo spedito […]. Il segreto per accedervi risiede tra le montagne. … la conformazione del crinale di ponente […]. Scesi nel tunnel abbiamo subito la sensazione di essere osservati. Lastre di ciò che sembra […] … subito ci ha meravigliati. Le camere interne sono lavorate in modo magnifico, niente fa pensare che la […] … un sistema così complesso. La creazione di […]. Abbiamo perso […] … giorni senza fare nulla di rilevante, se non […] … ormai scrivo queste note senza la speranza che qualcuno un giorno le trovi […] … pensare a ciò che si trova dentro ognuno di noi. Spero che tramite […] …la via per l’esterno.</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!LJAltHSXaruaE3l6.tux6rDNgDa1WIQhi"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!LJAltHSXaruaE3l6",
+  "categories": []
+}

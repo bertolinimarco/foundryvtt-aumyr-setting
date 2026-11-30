@@ -1,0 +1,64 @@
+{
+  "folder": "MgXhIRalZSxEhL6o",
+  "name": "Cava delle Pietre Rosse",
+  "_id": "wo0vmxsTJqDqEZfG",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Cava delle Pietre Rosse",
+      "type": "map",
+      "_id": "wE3mY54MFym0lhcW",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>E’ la principale miniera della regione, da cui si estraggono le famose pietre con venature color rosso fuoco. La caverna è un dedalo di tunnel, alcuni molto antichi (si dice che risalgano ai tempi della dominazione dei nani). Anche se la maggior parte della miniera è sicura ed esplorata, sono molti coloro che, armati di torcia e qualche pasto, non hanno mai fatto ritorno da qualche nuovo tunnel inesplorato. Le leggende parlano di goblin, coboldi e altre creature più grandi che dimorerebbero in alcuni dungeon inferiori ai livelli delle miniere.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!wo0vmxsTJqDqEZfG.wE3mY54MFym0lhcW"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!wo0vmxsTJqDqEZfG",
+  "categories": []
+}

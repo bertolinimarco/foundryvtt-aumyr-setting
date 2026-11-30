@@ -1,0 +1,64 @@
+{
+  "folder": "ZlKNPNbZP5QgZ6v8",
+  "name": "Damodar",
+  "_id": "5Zt1VicqTAcZ0wqf",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Damodar",
+      "type": "map",
+      "_id": "ELYMdTiw7m7GyL5Q",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Damodar, il porto principale sulla Costa Splendente, è un caleidoscopio di colori e di strutture propri di un grande avamposto mercantile. Dalla Corte del Mare alle alla Porta Ovest, Damodar è stata da sempre teatro di moltissime avventure e racconti. In molti pensano che sia la seconda città più popolata del continente, subito dopo Fivestar. La città è anche il simbolo della potenza navale del Consorzio, un’associazione che ha contribuito a plasmarne l’aspetto attuale.</p><p></p><h4>Storia</h4><ul><li><p>91 EC I primi abitanti fondano la città nei pressi di un luogo allora conosciuto come “La Prima Pietra”.</p></li><li><p>1013 EC La città si espande fino a diventare capitale della regione, sotto il regno del Re-Eroe Argonos.</p></li><li><p>1717 EC Durante la povosa notte che verrà ricordata per sempre come “Notte dei Terrori”, il monarca viene assassinato e la città precipita in un periodo oscuro, governata da una setta di assassini.</p></li><li><p>1722 EC Un potente gruppo di fuorilegge e corsari del Mare della Notte si unisce sotto un’unica bandiera e contribuisce a riportare la città sotto il controllo della popolazione.</p></li><li><p>2081 EC Nasce la prima Organizzazione per il Controllo Portuale e Mercantile sul Commercio nel Mare della Notte, che in seguito prenderà il nome di Consorzio.</p></li></ul><p></p><h3>Distretti</h3><p></p><h4>Bazaar</h4><p>Non esiste merce che non sia stata scambiata tra gli anfratti di pietra di questi vicoli. Un tempo l’area del Bazaar era estesa quasi quanto la città stessa; anche se oggi si tratta di un quartiere, è impossibile trovare una superficie che non sia stata incisa per gestire inventari, calcolare partite di merci, e altro ancora. Perdersi è molto facile, tanto che scolpite nella strada si trovano indicazioni per le varie aree all’interno del distretto.</p><p></p><h4>Quartiere Rosso</h4><p>L’area che ospita i templi, gli archivi cittadini e le strutture organizzative. Il nome suggerisce la sfumatura rossa tenue emanata dal vicino Distretto delle Lanterne. Si possono notare molti giardini pensili, e le strade sono spesso coperte da petali multicolore. E’ un quartiere ricco, il preferito da molti ambasciatori, facoltosi mercanti e avventurieri itineranti.</p><p></p><h4>Distretto delle Lanterne</h4><p>Dicono che nulla sia paragonabile alla vista del Distretto nelle ore notturne. Fino al porto, la zona viene avvolta da aloni di luce rossa proveniente dalle lanterne appese in mezzo ai tortuosi vicoli cittadini. In questa zona è possibile gustare ottimi liquori prodotti da commercianti locali.</p><p></p><h4>Vie del Mago</h4><p>Quartiere caratteristico per via di case dal tetto a punta, ospita esclusivamente maghi, stregoni ed incantatori famosi. Le abitazioni vengono assegnate ai vincitori del Torneo di Skyreel, che acquisiscono il diritto di vivere in un’elegante magione di questa zona per l’intera durata della propria vita.</p><p></p><h3>Luoghi importanti</h3><p></p><h4>Corte del Mare</h4><p>L’antica roccaforte che ospita il governo del Gran Consiglio delle Repubbliche è una struttura singolare, frutto di multiple fusioni tra stili architettonici di diverse razze. La centenaria esposizione alla salsedine proveniente dall’oceano ne ha reso le mura multicolori, tanto che l’intera struttura sembra essere appena emersa dalle acque.</p><p></p><h4>Porto Vecchio</h4><p>Un dedalo di strade che inevitabilmente portano verso la costa. Il nome indica il luogo del primo approdo dei coloni, una zona un tempo salmastra e rocciosa. E’ famoso per ospitare a Locanda del Nuovo Sole, una costruzione maestosa in pietra e legno che funge da punto di ritrovo per molti avventurieri del continente.</p><p></p><h4>Prima Pietra</h4><p>Un piccolo crocevia a nord della città ospita la Prima Pietra, un monolite di basalto nero, attraversato da luminose linee azzurre vorticanti. Si ritiene che il masso sia proietti una zona magica in grado di rilassare i nervi e calmare le paure. Molti si recano nelle vicinanze della pietra prima di prendere delle decisioni importanti, convinti che l’energia del monolite possa aiutarli a dipanare questioni spinose o decisioni difficili.</p><p></p><h4>Il Consorzio</h4><p>Si tratta di una costruzione in mattoni rossi immersa in un’area di magazzini mercantili. Da questa sede si organizza il controllo della sicurezza portuale per i carichi navali operanti nel Mare della Notte, ed è un intrico di stanze, aree comuni, sale ripiene di merci, mercanti e marinai. La struttura possiede anche delle celle sotterranee per ospitare coloro che vengono accusati di crimini dal Tribunale delle Repubbliche.</p><p></p><h4>Auditorium</h4><p>E’ il luogo dove vengono celebrati spettacoli di magia, manifestazioni e incontri cittadini. La struttura viene eretta dal Consorzio nel 172 EC per celebrare l’anno della libertà e dell’indipendenza.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!5Zt1VicqTAcZ0wqf.ELYMdTiw7m7GyL5Q"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!5Zt1VicqTAcZ0wqf",
+  "categories": []
+}

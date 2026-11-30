@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Società di Dorne",
+  "_id": "84FViZW328o2SAwQ",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Società di Dorne",
+      "type": "text",
+      "_id": "KUTCMlqmt9krASCg",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Gli avventurieri della Società di Dorne sono noti per aver esplorato i dungeon più remoti e aver ucciso mostri molto difficili da scovare. E’ formata da molti esploratori, avventurieri ed eroi che hanno contribuito a mappare la maggior parte del mondo su incarico della Confraternita. Il loro lavoro è molto pericoloso, ma può essere anche molto lucrativo, i nuovi membri alle prime missioni spesso guadagnano abbastanza tesori da ritirarsi permanentemente dopo alcuni mesi.</p><p></p><h4>Struttura</h4><p>La Società possiede molti avamposti dislocati in tutto il continente (e oltre). La maggior parte dei membri è talmente esperta da operare in solitaria o in piccoli gruppi, ma sono soliti anche organizzare intere spedizioni quando il pericolo diventa maggiore, così come il rischio delle missioni. Sono comunque tutt’altro che avventati: il loro cameratismo è leggendario e per molti appartenenti alla Società, servire nel corpo scelto è un onore e un privilegio. A capo di questa organizzazione viene eletto tramite votazione segreta un Grande Esploratore, che è spesso un avventuriero o un eroe che con le sue azioni ha contribuito all’avanzamento della Conoscenza o alla scoperta di nuove informazioni di interesse storico o archeologico.</p><p></p><h4>Reputazione</h4><p>La Società di Dorne, come la Guardia del Lupo, è molto ben vista anche dalla popolazione delle frontiere e in tutti i luoghi dove la protezione offerta dalla Confraternita è meno presente. Alcuni dei loro membri più navigati e coraggiosi vengono chiamati “Grandi Esploratori”, una sorta di riconoscimento d’élite della compagnia, e spesso anche veri e propri comandanti della Società stessa. Alcune teorie ritengono che questa organizzazione nutra obiettivi diversi dal semplice amore per l’esplorazione: essi potrebbero infatti essere custodi di conoscenze segrete, celate agli occhi del mondo.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!84FViZW328o2SAwQ.KUTCMlqmt9krASCg"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!84FViZW328o2SAwQ",
+  "categories": []
+}

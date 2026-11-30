@@ -1,0 +1,62 @@
+{
+  "folder": "7sdgDlgmTDZ0TBmO",
+  "name": "Grande Padre",
+  "_id": "Y1MNrxmNTCRan6p0",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Grande Padre",
+      "type": "text",
+      "_id": "v5ksxqSkBsv20X86",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il Grande Padre è la personificazione della paternità. Protegge la casa, ed è il protettore della Tradizione. Spesso si raccontato favole dense di significati per tramandare il suo credo. E’ anche il protettore dei combattenti, nonché di coloro che cercano di sopravvivere contando sulle proprie forze.</p><blockquote><p>Sconfiggi i tuoi nemici nel clamore di una battaglia, nel silenzio di una stanza buia o tra le fronde della foresta. Caccia il cacciatore, onora la preda. Le tue azioni potranno parlare per te.</p></blockquote><p></p><h4>Chierici del Grande Padre</h4><p>Coloro che desiderano diventare chierici devono porsi sotto le attenzioni di un precettore, solitamente un chierico anziano. Ottenere il grado di apprendista è un percorso iniziatico molto duro per la maggior parte di coloro che si vogliono sottoporre alle prove del credo. I meritevoli ottengono il rispetto e l’onore della loro tribù, se sono Nativi. Uno dei compiti del chierico del Grande Padre è preservare la Tradizione e gli antichi riti degli antenati, conoscenza che gli verrà tramandata una volta raggiunta la necessaria maturità per comprenderne i segreti.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Y1MNrxmNTCRan6p0.v5ksxqSkBsv20X86"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761461,
+    "modifiedTime": 1719556761461,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Y1MNrxmNTCRan6p0",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "TkZQBc1E6vGJTAV3",
+  "name": "Portale di Highpine",
+  "_id": "QaU3phPq8KW1hgjc",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Portale di Highpine",
+      "type": "map",
+      "_id": "wMRbb1vPtOQJ1vco",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Andare al “Nord” è un’espressione piuttosto comune per i viaggiatori che attraversano un Portale diretti a Highpine, nel Laangor. Per chi proviene dal Sud è consigliabile fare attenzione al cambio repentino di temperatura e clima dovuto alla posizione settentrionale della regione.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!QaU3phPq8KW1hgjc.wMRbb1vPtOQJ1vco"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!QaU3phPq8KW1hgjc",
+  "categories": []
+}

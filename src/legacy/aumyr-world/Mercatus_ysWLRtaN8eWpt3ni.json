@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Mercatus",
+  "_id": "ysWLRtaN8eWpt3ni",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Mercatus",
+      "type": "text",
+      "_id": "vMYlp4XXGlVea6iH",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Organizzazione segreta costituita da un’élite di commercianti riunita per la gestione dell’economia mondiale, per scopi di controllo e potere. La loro esistenza non è ufficiale, ma è stata teorizzata di recente da parte di un folto gruppo di fanatici complottisti. Se consideriamo il commercio un organismo vero e proprio, essi sono coloro che lo controllano in modo occulto, attraverso il controllo del denaro e delle ricchezze. Sono generalmente di allineamento caotico.</p><p></p><h4>Struttura</h4><p>Non hanno una sede conosciuta, e sembra siano divisi in gruppi territoriali che reclutano privatamente ogni nuovo membro. Alcuni di essi vengono contattati dopo essere stati testimoni di eventi particolari legati alle loro macchinazioni. Gran parte della popolazione è comunque ignara della presenza di questa organizzazione, convinta che non sia possibile esercitare nessun tipo di controllo su prezzi, domanda e offerta, per via della complessità commerciale e della frammentazione del mercato fra i territori.</p><p></p><h4>Reputazione</h4><p>Spesso è considerata il mandante occulto di molti episodi enigmatici e oscuri della storia. Alcune azioni di questa organizzazione comprendono: sparizioni di carovane con merci particolari, impoverimento di zone strategiche atte a scatenare rivolte e controllare la paura del popolo, complotti nelle corti reali, e molti altri eventi di importanza sociale, storica o politica. Molti pensano che il loro vero potere risieda nel fatto di avere tra le proprie fila intere corti, o rami meno famosi di governi, come i controlli commerciali, la gestione delle comunicazioni e in generale di tutti i servizi svolti all’ombra di organizzazioni più in vista.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ysWLRtaN8eWpt3ni.vMYlp4XXGlVea6iH"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!ysWLRtaN8eWpt3ni",
+  "categories": []
+}

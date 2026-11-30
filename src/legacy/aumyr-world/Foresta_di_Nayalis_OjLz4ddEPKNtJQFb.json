@@ -1,0 +1,64 @@
+{
+  "folder": "DNShMeCxoCS0WFF9",
+  "name": "Foresta di Nayalis",
+  "_id": "OjLz4ddEPKNtJQFb",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Foresta di Nayalis",
+      "type": "map",
+      "_id": "gAlfWnimxLYyJjag",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>I druidi sostengono che la Foresta di Nayalis sia un luogo protetto da Savas. Se fosse vero, si spiegherebbe come la foresta sia potuta sopravvivere alle asce dei tagliaboschi praticamente intatta. La zona è troppo grande perché un gruppo qualsiasi possa averne il predominio. Al momento, i guardiani di questo grande spazio verdeggiante sono gli elfi, i centauri, i treant, le fate e altre creature tra cui gli spiriti naturali. I viaggiatori vengono spesso messi in guardia dai chierici di Savas o dai gruppi di druidi che camminano per i sentieri: i pericoli che le profondità inesplorate di questo territorio boscoso possono nascondere sono antiche rovine nascoste, mostri e numerose creature pronte a scatenare la loro furia millenaria su coloro che tentano di sconvolgere l’equilibrio naturale.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!OjLz4ddEPKNtJQFb.gAlfWnimxLYyJjag"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!OjLz4ddEPKNtJQFb",
+  "categories": []
+}

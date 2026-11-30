@@ -1,0 +1,62 @@
+{
+  "folder": "V8Wyzf1fRRIm8uue",
+  "name": "Società",
+  "_id": "uS3dkBcyWzWTL09o",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Società",
+      "type": "text",
+      "_id": "EU0A2AC8zTM4ls9y",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Aumyr è un continente popolato da centinaia di creature ed è sede di numerose razze e culture. Ogni civiltà ne succede ad un’altra, in un ciclo eterno che non sembra avere fine. Accade quasi sempre che la civiltà successiva scopra i resti di una razza passata e ne tragga potere e conoscenza. Lo stato attuale del mondo è il risultato di migliaia di anni di storie ed eventi.<br /></p><h2>Nativi</h2><p>@UUID[JournalEntry.cyyKmy7OvhFuUKpS]{Nativi}</p><p></p><h2>Askari</h2><p>@UUID[JournalEntry.DtvEq6vMM0Q28COv]{Askari}</p><p></p><h2>Organizzazioni</h2><p>@UUID[JournalEntry.uzUsGULGHmUQqyjG]{Confraternita}</p><p>@UUID[JournalEntry.jXmRpyoKr9pRmz47]{Custodi del Sapere}</p><p>@UUID[JournalEntry.XePOZNjm958YDwzI]{Fede Primordiale}</p><p>@UUID[JournalEntry.oYJYIY84s61e0pK6]{Figli di Hardon}</p><p>@UUID[JournalEntry.x6B70a1YVg617e19]{Fratellanza Rossa}</p><p>@UUID[JournalEntry.ngMYewL9hKydB3Te]{Guardia del Lupo}</p><p>@UUID[JournalEntry.u5mFlH7ahjBwufl9]{Il Circolo}</p><p>@UUID[JournalEntry.ysWLRtaN8eWpt3ni]{Mercatus}</p><p>@UUID[JournalEntry.CvwBI9MhbODNDma8]{Ordine di Gnosis}</p><p>@UUID[JournalEntry.84FViZW328o2SAwQ]{Società di Dorne}</p><p>@UUID[JournalEntry.8XuavrJ4Pa4qUT1l]{Spade Crociate}</p><p>@UUID[JournalEntry.olibAgBlK8kz7R68]{Xao-Thol}</p><p></p><h2>Backgrounds</h2><p>@UUID[Item.V5EclDx82njerUGM]{Adepto della Confraternita}</p><p>@UUID[Item.SEzRs98t9EBnbS9G]{Adepto della Fede Primordiale}</p><p>@UUID[Item.674KgbWZuuIGwyQ1]{Cacciatore dell'Occulto}</p><p>@UUID[Item.GIwR7zF9fLfsIIYU]{Esploratore di Dorne}</p><p>@UUID[Item.jV8MdJQrPJkqcLjM]{Figlio di Hardon}</p><p>@UUID[Item.pLwJaU2yN5PriFrb]{Guardiano della Frontiera}</p><p>@UUID[Item.pWU2tMmX0veFdmvY]{Luce di Melian}</p><p>@UUID[Item.9uu6AqXFaNB2A6JD]{Maestro Costruttore}</p><p>@UUID[Item.WZkrWkletgurpC6s]{Mietitore}</p><p>@UUID[Item.N3QIAUGxw52TZ2T1]{Saggio di Gnosis}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!uS3dkBcyWzWTL09o.EU0A2AC8zTM4ls9y"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!uS3dkBcyWzWTL09o",
+  "categories": []
+}

@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Fede Primordiale",
+  "_id": "XePOZNjm958YDwzI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fede Primordiale",
+      "type": "text",
+      "_id": "QoBAYUz3P1qff4sM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Nelle isole di Inkari, prima della colonizzazione, una ristretta cerchia di Nativi, abitanti della parte settentrionale dell’isola, piuttosto che ai culti tipici del luogo rivolse la propria fede verso l’essenza divina della natura, sviluppando una concezione animista dell’universo. Fu così che nacque quella che attualmente su Aumyr è conosciuta come la Fede Primordiale. Durante l’Era Antica la Fede, nata ad Inkari, si diffuse man mano in tutta Aumyr a seguito delle varie peregrinazioni dei sacerdoti. Al giorno d’oggi esistono ancora dei celebranti della Fede, per lo più Druidi e Sciamani. Per celebrare rituali ancestrali, formulare potenti incantesimi naturali e scambiarsi messaggi segretamente, i fedeli adottano un linguaggio criptico e celato ai più: il Primevo.</p><p></p><h4>Struttura</h4><p>Su Aumyr non vi è una sede fissa della Fede, in quanto nel tempo si sono formati in tutto il mondo vari Circoli nei vari biomi, prevalentemente autonomi e diversificati tra di loro per quanto concerne gli aspetti della Natura riveriti. I Circoli non sono molto numerosi, formati da un anziano che ricopre il ruolo di Saggio e Capo delle cerchia; il ruolo dura da quando si viene eletti fino alla propria morte. Il ruolo di un Saggio è carico di responsabilità, conoscenza e potere. Nonostante le attività della Fede rimangano segrete alla maggior parte delle persone, in realtà i vari circoli si riuniscono spesso in occasione di eventi legati alla natura, come l’inizio di una nuova stagione, per celebrare ricorrenze sacre per la fratellanza.</p><p></p><h4>Reputazione</h4><p>Su Aumyr è raro incontrare un sacerdote della Fede Primordiale in luoghi civilizzati, piuttosto può capitare di imbattersi in uno di loro se si viaggia attraverso luoghi antichi e intrisi di magia naturale. Spesso si tratta di solitari ma cordiali eremiti disposti ad aiutare chi ne ha bisogno. Per questo è generalmente riconosciuto dalla popolazione che un druido o uno sciamano siano di buon cuore, dato il loro legame con la Magia Primeva, associata all’equilibrio della Natura e al bene. Tuttavia, alcune dicerie suggeriscono che all'interno della Palude Nera si celi la dimora di un Circolo di Drudi con intenti misteriosi, praticanti rituali blasfemi e crudeli e oscuri sacrifici.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!XePOZNjm958YDwzI.QoBAYUz3P1qff4sM"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!XePOZNjm958YDwzI",
+  "categories": []
+}

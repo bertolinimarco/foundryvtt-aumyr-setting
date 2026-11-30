@@ -1,0 +1,64 @@
+{
+  "folder": "y7QYpyVTDdDnjQmb",
+  "name": "Silverstone",
+  "_id": "os37HBHLVN8zP3rA",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Silverstone",
+      "type": "map",
+      "_id": "LsptI7Yq4vKAEjwA",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa città costiera ospita la maggior parte della popolazione fuggita dalle Isole dei Morti dopo il disastro del 110 EC. E’ circondata da una rete di monoliti detti Rune del Velo che proteggono la città dagli attacchi dei non-morti. Gli abitanti temono che la città possa essere ancora oggetto di empie incursioni. A tal proposito una guarnigione della Fratellanza Rossa si è da tempo insediata nella capitale.</p><p></p><h4>Storia</h4><ul><li><p>110 EC Durante tutto questo anno nefasto, una grande massa di profughi, disperati e afflitti, si stabilisce in una zona che sarebbe poi diventata il centro della città, a seguito del disastro sulle Isole dei Morti.</p></li><li><p>341 EC Per proteggere al meglio il nuovo insediamento, unico punto di luce nel raggio di vari chilometri di desolazioni infestate dai non-morti, viene costituito un governo temporaneo formato da paladini ed ex-avventurieri.</p></li><li><p>902 EC Alcuni eroi cittadini fondano un’organizzazione scelta di combattenti esperti nelle arti clericali, che in seguito sarebbe divenuta la Fratellanza Rossa. Nello stesso anno vengono erette le Rune del Velo.</p></li><li><p>1234 EC La regione vede nuovamente una grande invasione di non-morti dal sottosuolo. Si scopre l’esistenza di Gherzul. La città aumenta di grandezza, acquistando popolarità come rifugio e luogo sicuro.</p></li></ul><p></p><h3>Distretti</h3><p></p><h4>Quartiere Stretto</h4><p>Cumuli di case popolari a basso costo e piccole attività commerciali che si affacciano sulla via. Negli anni è diventato un ghetto per la criminalità organizzata, ed è spesso oggetto di incursioni su larga scala per stanare organizzazioni di ladri e altre sette segrete.</p><p></p><h4>Rune del Velo</h4><p>Intorno alla città è possibile ammirare una serie di pietre verticali, alte diversi metri, ricoperte di rune incise e simboli sbiaditi. Se attivate, producono una serie di potenti campo di forza che avvolgono la città come una cupola. Furono create per proteggere la città dagli assalti dei non-morti. Oggi risultano essere poco più che delle rovine avvolte da un tenue bagliore azzurro, ma si pensa che esse siano solo spente, in attesa di essere nuovamente attivate.</p><p></p><h4>Porto dei Tramonti</h4><p>Il porto di Silverstone viene citato spesso da bardi e menestrelli data la bellezza del suo paesaggio. In questa zona è possibile trovare taverne, negozi, banchetti, mercati a cielo aperto, sedi di organizzazioni e servizi vari. Alcuni marinai vagano per le strade raccontando storie incredibili di viaggi verso coste sconosciute oltre il Mare del Tramonto, ma la popolazione tende a non far caso a coloro che frequentano troppo le locande.</p><p></p><h3>Luoghi importanti</h3><p></p><h4>Casa degli Scambi</h4><p>Si tratta di un emporio dove è possibile trovare oggetti di ogni tipo lasciati in pegno o venduti da qualche avventuriero. La stranezza di alcuni oggetti presenti in questo luogo lo rende un posto adatto a chi vuole acquistare qualcosa di insolito, conoscere la storia di un’arma magica, sbarazzarsi di un oggetto maledetto o cancellare una maledizione. Data la natura pericolosa dell’attività di questo luogo, è possibile trovare un costante afflusso di visitatori e avventurieri provenienti da ogni parte di Aumyr.</p><p></p><h4>Rifugio di Melian</h4><p>Silverstone deve molto agli sforzi congiunti di avventurieri e membri di organizzazioni che negli anni hanno sacrificato la propria vita per proteggere la città dalle invasioni dei non-morti. In questa zona sacra, dove si crede che Melian abbia vissuto per un certo periodo nella sua forma un tempo mortale, sorge un tempio a lei dedicato. Durante la Festa del Tramonto tutti i governanti provenienti dai vicini villaggi o gli ospiti importanti, vengono ospitati in alcune sale sotterranee del tempio fino al termine dei festeggiamenti, che durano tre giorni.</p><p></p><h4>Il Canto della Notte</h4><p>Costruita con un tipo di legno scuro appartenente ad un bosco ora distrutto, questa grande taverna si vanta di aver ospitato numerosi eroi e avventurieri famosi. Le sue stanze, a basso costo, sono ampie e confortevoli come poche taverne del continente. Alcune stanze sul retro ospitano un distaccamento della Fratellanza Rossa, insediato in pianta stabile nella città.</p><p></p><h4>Le Vie del Mare</h4><p>E’ il nome di un grosso complesso di magazzini, cantieri e piccole abitazioni situati nel Porto dei Tramonti. Per il giusto prezzo è possibile noleggiare dei trasporti per raggiungere altre regioni via mare, o addirittura ordinare la costruzione di una nave personale. In questo quartiere lavorano un centinaio di artigiani, mastri fabbri, falegnami e costruttori. Le vie del porto sono pattugliate da una milizia cittadina formata anche da ex-avventurieri, dai quali è difficile sfuggire o nascondersi.</p><p></p><h4>Eiburn</h4><p>Questo grosso maniero, in origine un importante monastero elfico, ha visto un susseguirsi di destinazioni diverse. E’ stato prigione, tempio, caserma, dungeon, negozio di oggetti magici e altro ancora. Oggi l’edificio ospita di una scuola di magia. Al suo interno è possibile trovare diversi piani divisi di aule più o meno grandi, una grande cantina sotterranea con vari laboratori e una torre-osservatorio.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!os37HBHLVN8zP3rA.LsptI7Yq4vKAEjwA"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!os37HBHLVN8zP3rA",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "UIpy0UiytbLUANve",
+  "name": "Sale dei Ricordi",
+  "_id": "QFxbHFTEql8rMIR7",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Sale dei Ricordi",
+      "type": "map",
+      "_id": "KA44vTwgmNFWfbKW",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Interamente scavata nel fianco della montagna, questa struttura rappresenta uno dei punti massimi della sapienza artistica e culturale degli Askari. Grandiose sale dalle volte ancora parzialmente affrescate e numerosi bassorilievi raccontano quasi tutto quello che sappiamo su questa civiltà perduta. La zona è posta sotto la massima tutela architettonica da un gruppo di Sapienti formato sia da esperti del continente che da Nativi. La Società di Dorne esclude la presenza di un dungeon o di qualche rovina al suo interno oltre alle camere conosciute, e la natura del luogo è ancora oggetto di dibattiti storici.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!QFxbHFTEql8rMIR7.KA44vTwgmNFWfbKW"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!QFxbHFTEql8rMIR7",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "KNeGP6FbFIq6rqd7",
+  "name": "Etheris",
+  "_id": "ctFN1uuqdsmgDcSU",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Etheris",
+      "type": "map",
+      "_id": "ISSqdAtWwb312KyU",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>L’isola è ignorata dai pescatori della vicina città di Molos, vista l’assenza di pesce nelle sue vicinanze. Grazie anche alla sua fama di isola maledetta e solitaria, spesso viene utilizzata dai pirati della zona come deposito di merci di contrabbando o tesori sottratti ad altre navi mercantili della costa. Sembra che un misterioso capitano chiamato Morris Moran abbia riunito molti criminali sotto un unico stendardo e stia costruendo un avamposto navale protetto nella parte sud dell’isola, trasformandolo in una base operativa per i traffici illeciti di tutti i pirati delle coste vicine.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ctFN1uuqdsmgDcSU.ISSqdAtWwb312KyU"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!ctFN1uuqdsmgDcSU",
+  "categories": []
+}

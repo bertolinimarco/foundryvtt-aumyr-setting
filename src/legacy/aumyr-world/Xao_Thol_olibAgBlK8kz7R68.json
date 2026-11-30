@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Xao-Thol",
+  "_id": "olibAgBlK8kz7R68",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Xao-Thol",
+      "type": "text",
+      "_id": "i8b9R59YsyWmMvIs",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Maghi reietti, pazzi stregoni, guerrieri sanguinari, assassini sono solo una parte del famigerato gruppo degli Xao-Thol. Individualisti senza limiti, questa organizzazione comprende tutti coloro che non hanno problemi nello sbarazzarsi degli ostacoli per raggiungere i loro obiettivi, a qualsiasi livello di follia o ambizione. Sono generalmente di allineamento caotico.</p><p></p><h4>Struttura</h4><p>Non hanno una sede. Si dice che reclutino solitamente tramite raccomandazione di altri membri, che svolgono un ruolo di garante per il nuovo arrivato. Sembra che a capo di questo misterioso gruppo di indipendentisti si celi una fitta rete di cellule o gruppi autonomi a cui fanno capo altre cellule, rendendo impossibile risalire ai vertici dell’ogranizzazione, sempre se ne esistono. Ogni membro sa di appartenere ad una cellula, un gruppo di persone che spesso sostituisce la sua famiglia, tanta è la quantità di tempo che alcuni di loro le dedicano. Le cellule così formate vengono incaricate di diverse missioni, che possono andare dall’approvvigionamento di merci al sabotaggio di carovane o laboratori arcani.</p><p></p><h4>Reputazione</h4><p>Benché ritenuti dai più un gruppo sconclusionato di pazzi, eremiti o individui singolari, si dice che questa organizzazione nasconda una storia antica, che trova le proprie radici con l’arrivo dei Cinque su Aumyr. Le cellule di Xao-Thol sono spesso piccoli gruppi di maghi che si riuniscono in segreto per rispondere al volere dell’organizzazione, che manda loro messaggi segreti o in codice. La natura degli incarichi è sempre diversa, ma le ricompense per servire gli Xao-Thol non tardano mai ad arrivare, sotto forma di favori, poteri o Conoscenza perduta.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!olibAgBlK8kz7R68.i8b9R59YsyWmMvIs"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!olibAgBlK8kz7R68",
+  "categories": []
+}

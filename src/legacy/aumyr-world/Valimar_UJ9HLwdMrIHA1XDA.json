@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Valimar",
+  "_id": "UJ9HLwdMrIHA1XDA",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Valimar",
+      "type": "map",
+      "_id": "rmPvCkSk4InXcxOm",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Valimar è l’argomento preferito dalla gente di mare. Pare che esista una gigantesca città sottomarina al largo delle coste tra Laentas e Nordavind. Le storie marinare narrano di avamposti di creature del mare per scambi commerciali con le razze della superficie e continentali, navi sommerse convertite in abitazioni, tesori e statue sparse sul fondo, una luce verdastra che permea ogni costruzione rendendo la città visibile sul fondo dell’oceano. I racconti contengono un fondo di verità, poiché recenti esplorazioni hanno effettivamente dimostrato che la città esiste, ma non sono molti coloro che possiedono i mezzi necessari per raggiungere il fondo del mare, e altrettanto pochi coloro che riescono a rapportarsi con le strane e senzienti creature che popolano questo regno sottomarino.</p><p></p><h4>L’Isola</h4><p>Una piccola isola di superficie, non indicata sulle mappe per via della difficoltà nel trovarla. Costituisce la parte superiore della città subacquea di Valimar nonché un modo per arrivare nella città senza possedere mezzi di immersione o capacità acquatiche. L’isoletta è abitata da diversi clan di creature marine, che stabiliscono un insediamento governato in modo indipendente.</p><p></p><h4>Torre degli abissi</h4><p>E’ un tunnel subacqueo verticale che porta alla città dalla superficie, lungo quasi un chilometro. Simile ad una grande torre sottomarina, questo luogo permette di accedere alla città tramite piattaforme interne semoventi. Viene controllato e pattugliato da orde di sirene, marid, salamandre acquatiche e altre creature del mare.</p><p></p><h4>La Città Sottomarina</h4><p>Il cuore della città é formato da costruzioni di materiale simile al vetro e dalle forme piu strane, che contengono sia abitazioni che avamposti commerciali. E’ possibile ottenere il potere di respirare sott’acqua tramite una strana alga dai poteri magici, venduta quasi ogni dove. Gli stranieri e gli avventurieri non sono i benvenuti e ogni abitante del luogo osserva con estremo sospetto chiunque entri nella città.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!UJ9HLwdMrIHA1XDA.rmPvCkSk4InXcxOm"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!UJ9HLwdMrIHA1XDA",
+  "categories": []
+}

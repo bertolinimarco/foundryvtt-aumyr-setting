@@ -1,0 +1,64 @@
+{
+  "folder": "JnFodaKARyYMfiGh",
+  "name": "Palude Nera",
+  "_id": "Q8GGXHC3eA6xQYOT",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Palude Nera",
+      "type": "map",
+      "_id": "DCj0ct4uee1cub3Q",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questo luogo era in origine un grosso appezzamento di terreno costiero coltivato e molto rigoglioso. Ora si dice che sia dimora di una tribù delle paludi dedita a pratiche misteriose e ancestrali che coinvolgono lo spiritismo, il cannibalismo e alcune forme perverse di non-morte. Le altre popolazioni tollerano questi vecchi culti purché la loro influenza non si estenda anche fuori dalle paludi. Ogni tanto qualche giovane cacciatore impavido e curioso tenta di raggiungere i villaggi di fango e legno marcio costruiti verso l’interno, ma raramente costoro fanno ritorno.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Q8GGXHC3eA6xQYOT.DCj0ct4uee1cub3Q"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Q8GGXHC3eA6xQYOT",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "AbEYKHpDpCFPp7Wz",
+  "name": "Pindar",
+  "_id": "df3A36c2zBKeDqeI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Pindar",
+      "type": "map",
+      "_id": "EbdqgGcK88oMcipk",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La città di Pindar, originariamente fondata da alcuni halfling selvaggi, è utilizzata come punto di ristoro carovaniero per chi proviene da ovest o dal Cammino dei Cinque. La piazza è famosa per la sua forma triangolare ed è sede di alcune attività commerciali molto famose. La Forgia Verde, una fucina di proprietà di Leyna Laskill, abile nel forgiare armi e protezioni particolarmente efficaci contro i non morti che infestano la regione. Il Tizzone Ardente, una taverna dai soffitti alti costruita attorno ad un grosso camino che si vocifera essere formato da pietre indistruttibili, di proprietà di Soran Malthas, un vecchio umano basso e tarchiato. Il terzo è il Tempio del Sogno, un luogo singolare dove è possibile affittare comodi letti in quercia e seta.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!df3A36c2zBKeDqeI.EbdqgGcK88oMcipk"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!df3A36c2zBKeDqeI",
+  "categories": []
+}

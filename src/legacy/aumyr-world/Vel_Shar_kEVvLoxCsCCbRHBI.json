@@ -1,0 +1,62 @@
+{
+  "folder": "jfkWrKAEOkm8ULtn",
+  "name": "Vel-Shar",
+  "_id": "kEVvLoxCsCCbRHBI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Vel-Shar",
+      "type": "text",
+      "_id": "PKJzQl35w6gLwbnE",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Vel-Shar è la rappresentazione del genio folle e sconsiderato. la leggenda narra che il suo mortale talento arcano fu la causa scatenante di molti incidenti interplanari e che ancora oggi parte del suo potere stia ancora dormendo in cripte nascoste. Vel-Shar è la quintessenza della distruzione e dell’inganno. I suoi seguaci, per lo più caotici, sono divisi in fasce di anzianità in base al numero di “mietiture” (una sorta di sacrificio rituale) e in base al sesso: le sacerdotesse svolgono un ruolo fondamentale all’interno della gerarchia di potere del tempio, e sono chiamate anche Figlie dell’oscurità, mentre i maschi sono detti Mietitori.</p><blockquote><p>Il caos è l’unica via che conduce ad una più consapevole comprensione di sé stessi. Attraverso l’istinto, il talento e la passione qualsiasi ostacolo può essere superato. Non imporre dei limiti al tuo potere, lascia che esso di pervada così che tu possa elevarti al di sopra di ogni creatura vivente.</p></blockquote><p></p><h4>Chierici di Vel-Shar</h4><p>I chierici di Vel-Shar non condividono la creazione di una struttura clericale verticale, pensando invece che come la loro dea, anche l’individuo più insignificante, ma devoto e capace, meriti rispetto. Questa filosofia, associata all’aspetto organizzativo e politico interno, costituisce la definizione del Volere di Vel-Shar. La loro struttura orizzontale permette una gestione più agile (ma sempre ben definita) dei ruoli ricoperti dagli adepti. Grande importanza rivestono le femmine, sesso della dea, in questo culto. Sebbene solo gli iniziati siano a conoscenza di questi misteri, alcuni sostengono che in realtà il culto sia solo una copertura per una gigantesca e antica setta di assassini con a capo un’entità soprannaturale. Anche se non possiedono un vero e proprio centro del culto, si possono trovare in numerosi “santuari” sparsi per Aumyr, alcuni posti in luoghi poco accessibili.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!kEVvLoxCsCCbRHBI.PKJzQl35w6gLwbnE"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761461,
+    "modifiedTime": 1719556761461,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!kEVvLoxCsCCbRHBI",
+  "categories": []
+}

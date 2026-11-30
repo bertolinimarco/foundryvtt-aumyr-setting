@@ -1,0 +1,64 @@
+{
+  "folder": "dV4raJf70eCD7HaK",
+  "name": "Ghar-Melon",
+  "_id": "IUzTnajGLFFtMvFY",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Ghar-Melon",
+      "type": "map",
+      "_id": "arRx1cIQo7MhXTNK",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Anche se il nome significa “La Prima Casa”, nella lingua del continente, è oggetto di controversie il fatto che una fortezza così antica e non di origine Nativa possa trovarsi in queste zone. La popolazione dei villaggi locali sta alla larga da questo luogo che considerano “immondo” o “malato”. Alcuni scavi recenti hanno portato alla luce una serie di oggetti utilizzati tipicamente in un laboratorio alchemico, perfettamente conservati in bauli magici: l’uso di numerosi incantesimi di divinazione sulla zona ha inoltre rivelato parte di un complesso sotterraneo invaso dalla sabbia, stanze crollate e una grossa fonte di potere sconosciuto nascosta nel profondo della terra.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!IUzTnajGLFFtMvFY.arRx1cIQo7MhXTNK"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!IUzTnajGLFFtMvFY",
+  "categories": []
+}

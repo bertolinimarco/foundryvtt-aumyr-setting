@@ -1,0 +1,64 @@
+{
+  "folder": "Eg6wDnwR52ybnglf",
+  "name": "Bocca di Pietra",
+  "_id": "TxenrB8BTboU1NNm",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Bocca di Pietra",
+      "type": "map",
+      "_id": "XKDSa3qRcdsTjVKD",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Uno dei luoghi più sacri di Inkari, la Bocca di Pietra è un’ampia radura nota per la presenza di un grande monolite di pietra levigata, provvisto di un foro centrale ad altezza d’uomo. Sebbene i Nativi conoscano molto bene le leggende in cui questa grossa pietra è protagonista, non accennano volentieri agli stranieri la completa storia di questo luogo. Tuttavia sembra che la pietra “parli” a chi è degno, attraverso uno speciale rituale tribale conosciuto da alcuni anziani dei villaggi circostanti.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!TxenrB8BTboU1NNm.XKDSa3qRcdsTjVKD"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!TxenrB8BTboU1NNm",
+  "categories": []
+}

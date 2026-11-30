@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Perdol",
+  "_id": "K8m2rfSaCoMO9SG4",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Perdol",
+      "type": "map",
+      "_id": "eUCFM4ZMCJrK2qeC",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Si dice che ben pochi abbiano sofferto quanto gli abitanti dell’antica città di Perdol. Alcune testimonianze trovate in superficie mostrano i resti di un insediamento splendente e ricchissimo, nel quale era possibile trovare ogni sorta di benessere materiale o spirituale. Successivamente, nel corso di un epocale terremoto, la terra sprofondò per diverse centinaia di metri nel buio del sottosuolo. Decine di migliaia di persone trovarono la morte in un abbraccio buio e soffocante mentre tonnellate di terra ricoprivano e modificavano il terreno sovrastante. “La Frattura” di Perdol è una profonda fossa larga abbastanza da essere visibile dalle montagne circostanti. Ciò che resta della città è frammentato sul fondo, formato da diversi livelli collegati da ponti di pietra ormai quasi scomparsi. Si dice che sia l’ultima dimora di alcuni spiriti del male e che chiunque voglia esplorare l’antica città trovi una fine simile a coloro che la abitavano.</p><p></p><h4>La Spaccatura</h4><p>La faglia di roccia in superficie è larga diverse centinaia di metri e spacca come una ferita il paesaggio circostante. Ai lati è possibile intravedere fragili strutture di legno e pietra ancorate a speroni di roccia. Il fondo del cratere è un denso insieme di nubi, nebbie, odori fetidi ed echi di creature senza nome.</p><p></p><h4>La Città dei Ponti</h4><p>Parte del centro cittadino di Perdol era costituito da una serie di abitazioni collegate da ponti e questo fa pensare che la città sorgeva già in antichità su un canyon naturale, punteggiato da bastioni di roccia centrale che sostenevano un intrico di insediamenti ancorati sulla loro sommità. In questa zona il terreno è instabile e si rischia costantemente di scivolare o di smarrire la via per il fondo del cratere.</p><p></p><h4>Palude Profonda</h4><p>Il fondo della rovina pare essere costituito da una immensa palude sulfurea, le cui nebbie eterne impedirebbero alla luce del sole di filtrare. Vi dimorano spiriti, funghi e altre creature ancora più pericolose, frutto della perversa evoluzione della fauna e della flora di questa stranezza geologica.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!K8m2rfSaCoMO9SG4.eUCFM4ZMCJrK2qeC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!K8m2rfSaCoMO9SG4",
+  "categories": []
+}

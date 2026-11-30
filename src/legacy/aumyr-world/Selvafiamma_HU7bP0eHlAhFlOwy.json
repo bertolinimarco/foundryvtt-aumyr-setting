@@ -1,0 +1,64 @@
+{
+  "folder": "V25gj32CppMoSD7T",
+  "name": "Selvafiamma",
+  "_id": "HU7bP0eHlAhFlOwy",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Selvafiamma",
+      "type": "map",
+      "_id": "QjLRY4w4K5Oc9boU",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Gli halfling, i druidi e i ranger sono tra coloro che riescono a muoversi più agevolmente tra le nebbie di questa foresta sempreverde. Gli altri hanno la sgradevole sensazione di essere degli intrusi, specialmente le creature selvagge che di tanto in tanto si intrufolano nei suoi sentieri provenendo da nord. La parte settentrionale di questo bosco è formata da un territorio paludoso ricco di pozze salmastre, geyser e vapori acidi. Il cuore della foresta è raggiungibile tramite un piccolo sentiero che dalla città di Pindar si snoda verso l’interno, e solo alcuni anziani druidi conoscono la strada giusta per evitare di essere assaliti dalle creature della foresta.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!HU7bP0eHlAhFlOwy.QjLRY4w4K5Oc9boU"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!HU7bP0eHlAhFlOwy",
+  "categories": []
+}

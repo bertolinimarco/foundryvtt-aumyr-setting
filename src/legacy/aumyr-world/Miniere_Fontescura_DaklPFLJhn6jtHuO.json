@@ -1,0 +1,64 @@
+{
+  "folder": "ZOlBTxFvqKiFzsBu",
+  "name": "Miniere Fontescura",
+  "_id": "DaklPFLJhn6jtHuO",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Miniere Fontescura",
+      "type": "map",
+      "_id": "cusOGd3yRs3wDYTe",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Antica miniera elfica d’oro e di argento, Fontescura è ora una rete di gallerie allagate e abbandonate. Anche se non si estraggono più le favolose quantità d’oro delle epoche passate, alcune vene contengono ancora abbastanza minerale da essere oggetto di scavi continui da parte delle popolazioni dei villaggi circostanti, convinte di trovare enormi segreti lasciati dagli elfi.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!DaklPFLJhn6jtHuO.cusOGd3yRs3wDYTe"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!DaklPFLJhn6jtHuO",
+  "categories": []
+}

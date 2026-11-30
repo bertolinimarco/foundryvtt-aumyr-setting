@@ -1,0 +1,64 @@
+{
+  "folder": "D5gfgKb55DzCl6Mg",
+  "name": "Exus",
+  "_id": "Vhmqtx38OuWRBX4y",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Exus",
+      "type": "map",
+      "_id": "B4KA6mmdJZuyH5gJ",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>In una posizione imprecisata, molto al di là dei confini Ovest di Faeland e oltre il Mare delle Anime, si trova il complesso chiamato Isole di Exus. L’intera area è avvolta da un campo di forza magico costituito da una moltitudine di incantesimi mantenuti da un’amalgama di magia e tecnologia degli Askari. Exus funge da carcere e da struttura di contenimento per gli esseri senzienti più pericolosi del pianeta (e qualcuno sostiene anche di altri pianeti).</p><p>Quasi tutti utilizzatori di arti arcane, gli “abitanti” di Exus sono tenuti in stasi in “celle” costituite da accessi a semipiani dispersi nell’infinito Vuoto Astrale. In pratica l’intero complesso funziona come un enorme archivio. La struttura carceraria, l’unico punto visibile in lontananza, è formata da una torre di basalto e ossidiana nera che svetta sull’isola più piccola, avvolta da quella che sembra nebbia perenne. In realtà si tratta di una serie di zone di magia morta semoventi che rendono gli incantesimi di divinazione, di teletrasporto e di altre forme di spostamento del tutto impossibili sia all’interno del complesso e sia sull’isola stessa. L’altra isola, leggermente più grande e situata a pochi chilometri, è priva di qualsiasi elemento identificativo. Non vi è flora né fauna e probabilmente costituisce la parte superiore di un qualche complesso sotterraneo. Nessuno conosce l’esatto aspetto o la natura di queste strutture. Fuggire da Exus è considerato impossibile.</p><p></p><h4>I Guardiani</h4><p>La gestione dell’intero complesso è sotto la responsabilità di un’organizzazione chiamata semplicemente “I Guardiani”. Nessuno sceglie di diventare un Guardiano. Forti di un accordo millenario con la Confraternita e con il benestare di tutte le regioni civilizzate, alcuni dei neonati abbandonati in templi o nelle città vengono scelti per essere iniziati come Guardiano e iniziare la propria vita sull’isola.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Vhmqtx38OuWRBX4y.B4KA6mmdJZuyH5gJ"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Vhmqtx38OuWRBX4y",
+  "categories": []
+}

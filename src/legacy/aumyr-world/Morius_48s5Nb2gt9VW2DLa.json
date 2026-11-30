@@ -1,0 +1,64 @@
+{
+  "folder": "B0UOjcLxb06l99f6",
+  "name": "Morius",
+  "_id": "48s5Nb2gt9VW2DLa",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Morius",
+      "type": "map",
+      "_id": "gYJPqzU9QOMPl3Q6",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Molti avventurieri affermano che chiunque si immerga nelle acque di una sorgente sul fondo di una grotta segreta, a sua volta in fondo ad un pericoloso dungeon sotto i Picchi della Mente chiamato Morius, diventi immune a qualsiasi danno per diversi giorni. Se l’acqua della sorgente viene bevuta, garantisce l’immunità ai danni per alcune ore. Si dice anche che nel dungeon si trovi la tana di un antico drago bianco.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!48s5Nb2gt9VW2DLa.gYJPqzU9QOMPl3Q6"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.48s5Nb2gt9VW2DLa",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!48s5Nb2gt9VW2DLa",
+  "categories": []
+}

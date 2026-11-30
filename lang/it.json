@@ -1,10 +1,12 @@
 {
-  "AUMYR.Title": "Aumyr (IT)",
+  "AUMYR.Title": "Aumyr",
   "AUMYR.Description": "Aumyr è un'ambientazione fantasy per giochi di ruolo pronta per le tue avventure. Scopri di più su https://www.aumyr.world",
   "AUMYR.Packs.World": "Aree",
   "AUMYR.Packs.Items": "Oggetti",
   "AUMYR.Packs.Spells": "Incantesimi",
   "AUMYR.Packs.Bestiary": "Bestiario",
   "AUMYR.Packs.NPCs": "Personaggi",
-  "AUMYR.Packs.Maps": "Mappe"
+  "AUMYR.Packs.Maps": "Mappe",
+  "AUMYR.Folders.World": "Mondo",
+  "AUMYR.Folders.Topics": "Ambientazione"
 }

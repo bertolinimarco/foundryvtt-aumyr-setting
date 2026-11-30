@@ -1,0 +1,64 @@
+{
+  "folder": "quM2wqVcKw8dUfV1",
+  "name": "Thoras",
+  "_id": "1eKNv3KAl1iqAUvN",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Thoras",
+      "type": "map",
+      "_id": "MyNehHRHdNAfV8lY",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La popolazione di Thoras è formata principalmente da poeti, bardi e da tutti coloro che vogliono godersi ogni sfumatura di pace e di bellezza in un tramonto. La città è famosa per i suoi paesaggi da sogno, che si affacciano direttamente sul Mare del Tramonto. Spesso è possibile vedere vecchi avventurieri che qui ritrovano il piacere degli ultimi anni che resta loro da vivere, con il ricordo delle avventure passate. Non è per questo una città “anziana”: le navi si fermano spesso in questa città marina e le avventure dei marinai tornati dall’estremo Est sono spesso materiale per infiniti racconti.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!1eKNv3KAl1iqAUvN.MyNehHRHdNAfV8lY"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!1eKNv3KAl1iqAUvN",
+  "categories": []
+}

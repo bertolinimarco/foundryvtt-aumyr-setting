@@ -1,0 +1,64 @@
+{
+  "folder": "pYpP7KyM5iZdfh1S",
+  "name": "Ponte Orros",
+  "_id": "7CDNnnErby8hcbWX",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Ponte Orros",
+      "type": "map",
+      "_id": "rOrsYY8EeSVY2j7P",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Un grosso ponte di pietra nera attraversa il Grande Fiume e rappresenta il confine nord tra Kessen e Aumar lungo la Via Dorata. La struttura attuale è l’ultimo di una serie di ponti costruiti sul posto. Non esistono insediamenti permanenti, a parte la presenza di tende di mercanti o carovane da viaggio. In un qualsiasi momento, le tende possono ospitare da venti a cento tra mercanti, viaggiatori o perditempo che stazionano su entrambi i lati del ponte.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!7CDNnnErby8hcbWX.rOrsYY8EeSVY2j7P"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!7CDNnnErby8hcbWX",
+  "categories": []
+}

@@ -1,0 +1,63 @@
+{
+  "folder": "NBkcz2xfW9xWGzHx",
+  "name": "Dreamor",
+  "_id": "3E8J8CEJ88EY4JRw",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Dreamor",
+      "type": "text",
+      "_id": "AeQBFXwGaKAC69Qz",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-dreamor.webp\" /><p>Dreamor costituisce il centro del mondo per molti aspetti, soggettivi e oggettivi. E’ la regione più estesa: dalle fronde di Boscoscuro a Nord fino alle Colline del Silenzio a Sud, Dreamor è anche sede della più grande metropoli di Aumyr, Fivestar, nonché sede della Confraternita. E’ la regione più densamente popolata di tutto il continente, data la sua importanza storica e religiosa.</p><p></p><h2>Governo</h2><p>Magocrazia oligarchica elitaria. Una potente organizzazione chiamata la Confraternita possiede sia il potere politico che religioso e, tramite il Consiglio, sovrintende a tutte le attività amministrative della regione, incluso il controllo territoriale.</p><p></p><h2>Guerra</h2><p>Dreamor dispone di un grosso esercito formato dalle guarnigioni di Fivestar addestrate dai Figli di Hardon. La Confraternita può contare sull’appoggio di migliaia di uomini, nel caso fosse necessario difendere la capitale o la regione stessa. Data la sua posizione centrale, Fivestar può anche disporre di armate provenienti dalle vicine regioni, sfruttando la sua posizione vicina al Mare della Notte. La gente di Dreamor ha raramente subito degli attacchi da parte di qualche regione, perché essi sanno che la loro indipendenza governativa dipende da un tacito accordo di non belligeranza con il potente gruppo della Confraternita.</p><p></p><h2>Popolazione</h2><p>La gente di Dreamor persegue gli ideali di conoscenza e ricchezza. Sono generalmente tolleranti verso ogni forma di cultura e di integrazione, sostenendo che lo scambio di informazioni sia una vera e propria forma di commercio, al pari dell’oro. Anche se gran parte della popolazione vive a Fivestar o negli insediamenti vicini, la regione è discretamente popolata per via della sua posizione centrale rispetto alle regioni circostanti. I traffici carovanieri e marittimi sono molto frequenti e piccoli villaggi sorgono un po’ ovunque a ridosso delle strade principali. Da Dreamor vengono i migliori sapienti, studiosi e incantatori di tutta Aumyr.</p><p></p><h2>Religione</h2><p>Culto dei Cinque: (Hardon, Melian, Normod, Vel-Shar, Savas), inclusi il Grande Padre e la Grande Madre. Fivestar è il centro del Culto dei Cinque, data la sua importanza chiave nella storia del mondo. Dreamor è una delle regioni più tolleranti: sia a Fivestar sia nelle città circostanti è generalmente possibile trovare templi di quasi tutte le religioni conosciute, ma il loro influsso è comunque monitorato direttamente o indirettamente dalla Confraternita.</p><h2><br />Capitali</h2><p>@UUID[JournalEntry.jUQ2oDmROgdJLem4]{Fivestar}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.JzbOH3WTmLopesKv]{Greenriver}</p><p>@UUID[JournalEntry.ZBMzduURmNItTVVI]{Greywall}</p><p>@UUID[JournalEntry.E7CeeVg9jdpa7KhE]{Kinderun}</p><p>@UUID[JournalEntry.tjkUb55rpUNG3eUY]{Lonestar}</p><p>@UUID[JournalEntry.SRJ1WZOsJ0Y9uE9V]{Morun}</p><p>@UUID[JournalEntry.0m9iLC2LarRrsqDk]{Quadris}</p><p></p><h2>Colline</h2><p>@UUID[JournalEntry.m8TOSb0jgCbhW6JA]{Colline del Silenzio}</p><p></p><h2>Dungeon</h2><p>@UUID[JournalEntry.SzHVlyXcghyRSz6k]{Grotte di Balur}</p><p>@UUID[JournalEntry.3dQZ7fyIQCPAz8y6]{Torre Solitaria}</p><p></p><h2>Foreste</h2><p>@UUID[JournalEntry.HsoQwYIOLfIdTWYl]{Bosco della Moneta}</p><p>@UUID[JournalEntry.fTYDJjmN6u1w5oyc]{Boscoscuro}</p><p></p><h2>Fortezze</h2><p>@UUID[JournalEntry.LRn0Ah3vNaBrNi0q]{Amakur}</p><p></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!3E8J8CEJ88EY4JRw.AeQBFXwGaKAC69Qz"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!3E8J8CEJ88EY4JRw",
+  "categories": []
+}

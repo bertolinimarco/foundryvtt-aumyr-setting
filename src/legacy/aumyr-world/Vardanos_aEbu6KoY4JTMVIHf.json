@@ -1,0 +1,64 @@
+{
+  "folder": "n2wWj28tnyQiLBj7",
+  "name": "Vardanos",
+  "_id": "aEbu6KoY4JTMVIHf",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Vardanos",
+      "type": "map",
+      "_id": "Ml5fIFYIWUUKoxzc",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Sorta su un vecchio punto centrale carovaniero che collega i traffici provenienti dalla penisola del Sud ai territori di Lagoprofondo, la città è stata costruita sui resti di un antico insediamento di Nativi. La storia cittadina non è chiara in proposito: sembra che i Nativi affidarono il controllo della città ad un potente mago che in seguito impazzì e cominciò ad avvelenare lentamente la popolazione attraverso esperimenti su nubi di vapore venefico prodotte nei recessi del suo laboratorio. Parte del maniero posseduto da questo antico mago è ancora intatta, anche se l’intero complesso è chiuso al pubblico per motivi di sicurezza.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!aEbu6KoY4JTMVIHf.Ml5fIFYIWUUKoxzc"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!aEbu6KoY4JTMVIHf",
+  "categories": []
+}

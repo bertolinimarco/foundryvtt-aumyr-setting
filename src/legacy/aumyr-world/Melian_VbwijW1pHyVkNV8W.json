@@ -1,0 +1,62 @@
+{
+  "folder": "jfkWrKAEOkm8ULtn",
+  "name": "Melian",
+  "_id": "VbwijW1pHyVkNV8W",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Melian",
+      "type": "text",
+      "_id": "SwgBTpEq0sciiP9S",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Melian è la consorte di Hardon. Dotata di personalità mutevole, a volte manipolatrice, a volte incredibilmente generosa, viene spesso raffigurata come un’elfa attraente. Nel gruppo dei Cinque, essa deteneva poteri divini, cosa che ha portato il suo Culto ad essere uno dei più adorati da guaritori e chierici.</p><blockquote><p>Il Caos porta verso la Distruzione. Così come il velo separa il regno dei vivi da quello dei morti, così l’anima deve potersi arrendere alle leggi naturali, in quanto depositarie del vero equilibrio. Contribuisci a preservare la vita, e salverai molto più che te stesso.</p></blockquote><p></p><h4>Chierici di Melian</h4><p>Il Culto di Melian è cresciuto nei secoli come la più grande istituzione clericale di Aumyr. I suoi membri rispettano l’ordine, ma tendono a vedere il mondo come un insieme di cose “giuste” e “sbagliate”, anche se spesso le cose non stanno in questo modo. Data la loro natura storica sono da sempre a stretto contatto con la Confraternita. Possiedono sedi tra le capitali e sono ben radicati in tutte le regioni di Aumyr.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!VbwijW1pHyVkNV8W.SwgBTpEq0sciiP9S"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761461,
+    "modifiedTime": 1719556761461,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!VbwijW1pHyVkNV8W",
+  "categories": []
+}

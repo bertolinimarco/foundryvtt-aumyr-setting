@@ -1,0 +1,64 @@
+{
+  "folder": "5ahv9bMArx1VZHj4",
+  "name": "Daxxos",
+  "_id": "xsDn9B4IdcUgKE3H",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Daxxos",
+      "type": "map",
+      "_id": "38Bo4iomorb23HhI",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il grande avamposto sulle Fauci di Orne è formato da piattaforme di terra ferrosa collegate da ponti di energia, sospese magicamente sopra geyser naturali e pozze acide. E’ un luogo molto pericoloso e non pochi sono morti cadendo dalle sue alture semoventi. Tutto il territorio è attraversato da forti folate di vento acido che corrode pietra, case e tessuti di ogni genere nel giro di qualche anno, rendendo molto difficile una lunga permanenza nel posto. Data la natura estrema di questo luogo, si può trovare poca sorveglianza sia da parte del governo locale che della Confraternita, il che consente la fioritura di commerci illeciti e mercato nero.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!xsDn9B4IdcUgKE3H.38Bo4iomorb23HhI"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.xsDn9B4IdcUgKE3H",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!xsDn9B4IdcUgKE3H",
+  "categories": []
+}

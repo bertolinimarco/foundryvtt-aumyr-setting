@@ -1,0 +1,7 @@
+node_modules/
+/packs/
+/dist/
+.DS_Store
+*.log
+/build/
+/assets/site/

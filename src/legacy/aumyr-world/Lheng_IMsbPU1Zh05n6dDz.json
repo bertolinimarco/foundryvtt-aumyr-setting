@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Lheng",
+  "_id": "IMsbPU1Zh05n6dDz",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Lheng",
+      "type": "map",
+      "_id": "68DzMJMoCQCz5rQ0",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il modo migliore per descrivere Lheng è immaginarsi una torre rovesciata, o un cratere circolare, che si apre nel terreno, largo trecento metri e profondo almeno cinque volte tanto. Ai lati di questo cratere, una sentiero incastonato nella roccia e costellato da numerose grotte scavate sul fianco della voragine, consente agli esploratori di raggiungere il fondo, o almeno così si pensa, considerando che nessuno è sopravvissuto per raccontarlo. Alcuni maghi, sorvolando la zona con degli incantesimi di divinazione, giurano di aver intravisto numerose creature spostarsi e volare fra i piani più bassi dello strano cratere, prima che un potere mai visto prima impedisse la visione di qualsiasi cosa si celasse sul fondo.</p><p></p><h4>La Torre Inversa</h4><p>La grande apertura esterna. E’ possibile scendere ai livelli inferiori percorrendo un pericoloso sentiero laterale, formato da migliaia di lastre di varie dimensioni incastonate nella nuda roccia. Durante la discesa si possono osservare numerose caverne che si aprono nella parete del gigantesco pozzo. Le aperture sono nidi di svariate creature molto pericolose, spesso volanti come imp e altre entità, che si divertono a far precipitare nel vuoto gli esploratori.</p><p></p><h4>Koiansterruu</h4><p>Si dice che un gruppo di esseri alati mostruosi simili a gargoyle dimori in un castello di roccia lavica formato da stalattiti a strapiombo, a circa metà altezza del sentiero discendente. La zona è avvolta da migliaia di catene di metallo ancorate ad ogni lato del gigantesco pozzo circolare. Si pensa che queste possano servire ai gargoyle per intrappolare qualunque malcapitato che precipiti dal sentiero laterale discendente. L’esatta natura di questo luogo è ancora oggetto di accertamenti da parte della Società di Dorne. Alcuni esploratori pensano si tratti di un luogo maledetto: a Lheng è fin troppo facile perdere la vita, il senno o qualcosa di peggio.</p><p></p><h4>Nido di Tholkor</h4><p>Data la pericolosità di questa antica rovina, da sempre si crede che sul fondo di Lheng si trovi un enorme tesoro, o un oggetto dai poteri leggendari. Nessuno finora è riuscito ad esplorarne le profondità più recondite, anche se alcuni maghi specializzati in divinazione riferiscono di aver intravisto nella nebbia tentacoli, strane appendici prensili e numerose altre suggestioni di una creatura innominabile ed aliena.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!IMsbPU1Zh05n6dDz.68DzMJMoCQCz5rQ0"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!IMsbPU1Zh05n6dDz",
+  "categories": []
+}

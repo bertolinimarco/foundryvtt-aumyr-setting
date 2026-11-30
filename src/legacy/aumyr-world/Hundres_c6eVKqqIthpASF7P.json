@@ -1,0 +1,64 @@
+{
+  "folder": "quM2wqVcKw8dUfV1",
+  "name": "Hundres",
+  "_id": "c6eVKqqIthpASF7P",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Hundres",
+      "type": "map",
+      "_id": "VTw5lKpxssV85MKx",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>E’ una città formatasi in seguito agli scambi e ai commerci tra Highpine, raggiungibile attraverso la Foresta di Beloras, e i villaggi circostanti. Ricca e senza un apparente governo, si erge come una città indipendente fondata sugli scambi carovanieri. E’ un punto importante sulla Via delle Carovane.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!c6eVKqqIthpASF7P.VTw5lKpxssV85MKx"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!c6eVKqqIthpASF7P",
+  "categories": []
+}

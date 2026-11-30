@@ -1,0 +1,64 @@
+{
+  "folder": "BVc8ZheEqQp45Kif",
+  "name": "Tamalen",
+  "_id": "tW804FeJRbGol3zH",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Tamalen",
+      "type": "map",
+      "_id": "iP1PFNETnbhLFid7",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La città è incastonata in una piccola depressione formata da una grande fenditura nel terreno. E’ posta su diversi livelli collegati da un dedalo di scale di pietra, e sul fondo della parete rocciosa è presente un fiume che viene sfruttato dagli abitanti come risorsa idrica. L’interno di alcune case è caratterizzato dalla presenza di pareti affrescate risalenti almeno a due secoli prima. Poco si sa riguardo ai nani che abitavano precedentemente la città, ma alcuni anziani riferiscono che i primi esploratori trovarono le rovine abbandonate come se gli abitanti fossero fuggiti dalla città in tutta fretta.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!tW804FeJRbGol3zH.iP1PFNETnbhLFid7"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!tW804FeJRbGol3zH",
+  "categories": []
+}

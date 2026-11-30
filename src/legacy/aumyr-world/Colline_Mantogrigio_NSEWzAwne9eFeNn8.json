@@ -1,0 +1,64 @@
+{
+  "folder": "Bh42nHSR57aegKtt",
+  "name": "Colline Mantogrigio",
+  "_id": "NSEWzAwne9eFeNn8",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Colline Mantogrigio",
+      "type": "map",
+      "_id": "P2rBMM7Xcsku0Ehr",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>E’ un percorso stradale che collega la città di Veloras con le Colline di Thomulard. Nel corso degli anni la strada ha subito alcune variazioni di percorso dovute alla natura collinare di questa zona, che costringeva spesso le carovane a tentare strade più lunghe e meno sicure, per evitare che le ruote dei carri si spezzassero sotto la pietra sconnessa. Come se non bastasse, la zona è spesso teatro di assalti di banditi e sedi di avamposti criminali.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NSEWzAwne9eFeNn8.P2rBMM7Xcsku0Ehr"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.NSEWzAwne9eFeNn8",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!NSEWzAwne9eFeNn8",
+  "categories": []
+}

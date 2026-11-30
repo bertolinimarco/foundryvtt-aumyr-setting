@@ -1,0 +1,64 @@
+{
+  "folder": "KCLgShHeStWxluQN",
+  "name": "Torre di Pietra",
+  "_id": "LPRwAXI5WH1O13vA",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Torre di Pietra",
+      "type": "map",
+      "_id": "sYQIcmTDLdB8xZuQ",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Molti credono che questo ammasso di pietre gigantesche sia una grande tomba all’aperto per alcuni antichi sovrani nanici. Tuttavia, non vi sono prove che sostengano questa ipotesi, a parte il fatto che le pietre simili più vicine si trovano a quasi duecento chilometri di distanza. Il luogo è ancora oggetto di indagini archeologiche e sul posto è spesso presente un insediamento di aspiranti Sapienti o studenti.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!LPRwAXI5WH1O13vA.sYQIcmTDLdB8xZuQ"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!LPRwAXI5WH1O13vA",
+  "categories": []
+}

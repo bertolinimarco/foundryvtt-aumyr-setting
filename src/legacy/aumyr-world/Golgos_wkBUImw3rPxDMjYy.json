@@ -1,0 +1,64 @@
+{
+  "folder": "DfTkUgOpxoPWVQqB",
+  "name": "Golgos",
+  "_id": "wkBUImw3rPxDMjYy",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Golgos",
+      "type": "map",
+      "_id": "pR3FwtfzK5yxFLcr",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Si dice che chiunque visiti Golgos e vi rimanga per più di qualche giorno, inizi ad avvertire un senso pesante di stanchezza e depressione. Il villaggio di Golgos era uno degli insediamenti più frequentati di Kartaren, la cui storia non viene ricordata neanche dai più anziani. Quello che si sa è che il villaggio venne inghiottito dalla palude e dal terreno circostante nel giro di una notte e nessun abitante sopravvisse al disastro.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!wkBUImw3rPxDMjYy.pR3FwtfzK5yxFLcr"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!wkBUImw3rPxDMjYy",
+  "categories": []
+}

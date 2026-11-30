@@ -1,0 +1,64 @@
+{
+  "folder": "hOIYqlNJuFQQNa5v",
+  "name": "Foresta Ombrosa",
+  "_id": "YvbKRB14NVxB5r6a",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Foresta Ombrosa",
+      "type": "map",
+      "_id": "xFPgJXBOPlEwu0nv",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questa zona posta sul confine Nord della regione è coperta perennemente da un alone di ombra grigia che scende dalle vicine montagne e rende la zona teatro di numerose leggende. C’è chi parla di spiriti maligni che uccidono solamente sussurrando, chi di enormi bestie tentacolate che si spostano tra gli alberi. Le ultime voci riguardano un contadino sicuro di aver intravisto nel profondo della foresta una razza di nani mai visti prima, dalla pelle verdastra, intenti a seppellire qualcosa di grosso nel sottobosco.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!YvbKRB14NVxB5r6a.xFPgJXBOPlEwu0nv"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!YvbKRB14NVxB5r6a",
+  "categories": []
+}

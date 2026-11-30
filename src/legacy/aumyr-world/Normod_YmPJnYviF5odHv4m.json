@@ -1,0 +1,62 @@
+{
+  "folder": "jfkWrKAEOkm8ULtn",
+  "name": "Normod",
+  "_id": "YmPJnYviF5odHv4m",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Normod",
+      "type": "text",
+      "_id": "5G7JtQIuwp1rnhBE",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Normod è spesso rappresentato come un mezzuomo dai capelli color grigio scuro. Era il mortale dei Cinque depositario della Conoscenza magica. Le sue arti e abilità hanno contribuito alla creazione delle prime strutture e costruzioni su Aumyr. E’ anche adorato dall’Ordine dei Costruttori, oltre che da quello dei Maestri.</p><blockquote><p>La disciplina forma il carattere e rende la mente libera. Scopri i segreti del creato attraverso la manipolazione degli elementi che lo compongono. Costruisci il tuo impegno su solide basi e coltiva l’amore per tutto ciò che è eterno ed immutabile.</p></blockquote><p></p><h4>Chierici di Normod</h4><p>Anche se gran parte dell’attività clericale è dedicata all’insegnamento, dai docenti dell’Accademia Grigia a Fivestar, ai Custodi del Sapere sparsi per i villaggi e le città, molto spesso gli affiliati al culto sono anche divulgatori o avventurieri itineranti. Possono essere spinti da varie motivazioni: la curiosità dell’esplorazione, il desiderio di proteggere la propria gente o la volontà di misurarsi con forze al di là della loro portata.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!YmPJnYviF5odHv4m.5G7JtQIuwp1rnhBE"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556761461,
+    "modifiedTime": 1719556761461,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!YmPJnYviF5odHv4m",
+  "categories": []
+}

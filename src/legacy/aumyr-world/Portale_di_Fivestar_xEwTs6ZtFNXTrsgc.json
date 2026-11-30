@@ -1,0 +1,64 @@
+{
+  "folder": "TkZQBc1E6vGJTAV3",
+  "name": "Portale di Fivestar",
+  "_id": "xEwTs6ZtFNXTrsgc",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Portale di Fivestar",
+      "type": "map",
+      "_id": "bEbr2hlyMJeyKUJ8",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Detto anche “il Centro” si trova su una piccola collina nelle vicinanze di Fivestar. Il Portale è snodo principale per i commerci con la capitale e le regioni circostanti, ed è attraversato ogni giorno da migliaia di persone che si recano in altre città o in altre parti del continente, chi per lavoro, chi per avventura.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!xEwTs6ZtFNXTrsgc.bEbr2hlyMJeyKUJ8"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!xEwTs6ZtFNXTrsgc",
+  "categories": []
+}

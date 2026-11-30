@@ -1,0 +1,13 @@
+# Bridges between the v1 compendium (src/legacy) and the generated one.
+
+# The v1 entry had a different name: reuse its id for the page with the new name.
+# new page name: v1 entry name
+renames:
+  Qadris: Quadris
+
+# v1 entries merged into another page. Map notes and links that pointed to them are
+# redirected to that page (key as in content/ids.json).
+redirects:
+  Osservatorio Akar: "geography/README#osservatori"
+  Osservatorio Gaulur: "geography/README#osservatori"
+  Osservatorio Nembus: "geography/README#osservatori"

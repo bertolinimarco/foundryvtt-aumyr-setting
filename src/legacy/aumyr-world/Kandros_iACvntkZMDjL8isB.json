@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Kandros",
+  "_id": "iACvntkZMDjL8isB",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Kandros",
+      "type": "map",
+      "_id": "KeZGZN92hkCeJA5Y",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Kandros è considerata la Fucina del Mondo. Situata all’interno del più grande complesso vulcanico di Aumyr, è un dedalo di stanze di pietra lavica e ossidiana, temprate dal fuoco e dal magma. La città vera e propria consiste di molte parti sprofondate nella lava, inaccessibili corridoi spezzati e altri paesaggi infuocati. Tutto il complesso è sottoposto a frequenti crolli e a cambiamenti dettati dal comportamento instabile del vulcano, parti si rimescolano e si rifondono continuamente, rendendo molto difficile la mappatura e l’esplorazione completa del luogo. Ogni sorta di creatura ha preso il possesso delle stanze superiori del dungeon, e solo un paio di persone al mondo possono ancora riferire cosa si trovi nelle profondità del vulcano: una Forgia Antica, una enorme fucina dove è possibile creare oggetti meravigliosi e leggendari.</p><p></p><h4>La Città del Fuoco</h4><p>Un grosso insediamento semidistrutto costruito su vari speroni di roccia immersi in una grotta gigantesca punteggiata da laghi di magma. Da qui si generano i vapori che si trasformano poi nella spessa foschia delle Montagne Nebbiose. E’ un dungeon ricolmo di salamandre del fuoco, elementali, potenti incantatori e sette elementali (che qui hanno la loro dimora) e altre pericolose creature.</p><p></p><h4>Camini Oscuri</h4><p>Una serie di precipizi senza fine, intervallati da gruppi di rocce che stazionano e si spostano magicamente tra vapori alcalini provenienti dalle profondità. Tana di numerose creature illusorie (mutaforma, mimic, spiriti, nebbie vampiriche ecc) che manipolano i vapori per incenerire o far precipitare nel vuoto i malcapitati esploratori. Il sentiero per proseguire ai livelli inferiori della rovina passa tra questi speroni di roccia a strapiombo su precipizi mortali, costituendo anche l’unica strada percorribile via terra per raggiungere il sottosuolo.</p><p></p><h4>Cava dei Cento Sentieri</h4><p>Un’enorme labirinto di grotte, caverne, cunicoli, anfratti e laghi sotterranei immersi nella totale oscurità. Dimora di aberrazioni, incubi senza nome e tentacoli che afferrano silenziosi nel buio.</p><p></p><h4>La Forgia Antica</h4><p>Nella parte più profonda della montagna si trova una enorme stanza dalla volta semicircolare contenente un macchinario complesso, probabilmente di origine Askari. Si dice che in questo luogo sia possibile manipolare l’essenza del creato, il tessuto stesso della realtà, al fine di creare oggetti meravigliosi.</p><p></p><h4>Uulumatsu</h4><p>Un complesso di grotte invase da vapori acidi in grado di sciogliere all’istante qualsiasi creatura che vi metta piede. Si dice sia la dimora di un antico drago nero e che questo essere abbia costruito la sua tana utilizzando potenti artefatti.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!iACvntkZMDjL8isB.KeZGZN92hkCeJA5Y"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!iACvntkZMDjL8isB",
+  "categories": []
+}

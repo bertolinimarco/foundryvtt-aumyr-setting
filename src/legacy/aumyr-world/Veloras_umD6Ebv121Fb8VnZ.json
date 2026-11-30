@@ -1,0 +1,64 @@
+{
+  "folder": "uEgEVOLLReMJhEaJ",
+  "name": "Veloras",
+  "_id": "umD6Ebv121Fb8VnZ",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Veloras",
+      "type": "map",
+      "_id": "aHKKisKfk0fK9CTC",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Entrando a Veloras passando dall’ampia strada pedemontana, si ha l’impressione di trovarsi in uno dei luoghi più belli dell’intera regione. La vista delle Cascate, onnipresente per chi percorre la strada salendo verso il centro della città, è stupefacente e l’intero paesaggio sembra essere un quadro appena disegnato da un pittore di talento. La città è spesso punteggiata da piccoli chioschi e da molti visitatori: le attività commerciali fanno a gara su come ottenere monete extra dal prossimo cliente. La criminalità dilaga, soprattutto nella parte ovest della costa, nonostante la guardia cittadina sorvegli costantemente.</p><p></p><h4>Storia</h4><ul><li><p>24 EC Ritrovamento delle Cronache del Mago, una serie di appunti di uno stregone deciso a costruire la propria dimora tra le montagne. Egli segnala di essersi insediato vicino ad un antico tempio di pietra a guardia di una fonte d’acqua misteriosa.</p></li><li><p>204 EC Le Cronache del Mago riportano di come in questa data il territorio venga distrutto da un potente incantesimo che erode gran parte della costa verso l’interno. Questo incidente causerà la formazione delle Isole degli Spiriti.</p></li><li><p>206 EC Un gruppo di esploratori si insedia nella zona, fondando la città. Si pensa che fossero studiosi, per via della mole di informazioni storiche sulla regione che hanno tramandato attraverso delle pergamene che sono rimaste intatte fino ad oggi.</p></li><li><p>1983 EC Data della probabile Tragedia degli Amanti, una leggenda di Merosh che narra di tradimento e vendetta. Da queste storie si formeranno le credenze locali che porteranno la città a diventare conosciuta anche come Città degli Amanti.</p></li></ul><p></p><h3>Distretti</h3><p></p><h4>Isole degli Spiriti</h4><p>Si tratta di un’insieme di isole alte abbastanza da consentire di essere raggiunte solo da un sistema di passerelle sovrastanti l’insenatura cittadina, a meno di scalare una parete di roccia alta diversi metri, a strapiombo sulle tortuose acque dell’insenatura.</p><p></p><h4>Colle delle Arti</h4><p>Questa collina è abitata principalmente di arcanisti e incantatori: quasi tutte le case sono protette magicamente. Nel “quartiere magico” qualcuno offre i propri servizi con una bottega al pianterreno, altri preferiscono restarsene isolati nello studio, nella meditazione o nella contemplazione.</p><p></p><h4>Montecorvo</h4><p>In questo quartiere scuro si concentra il giro degli affari illeciti della città. E’ ricco di taverne oleose, negozi ammuffiti, odori pungenti, senza contare il frastuono sempre presente delle vicine cascate. La gente di Montecorvo risulta ostile con gli avventurieri e spesso tenta di raggirare gli stranieri vendendo loro cianfrusaglie, oggetti maledetti o potenti veleni camuffati da normali pozioni curative.</p><p></p><h3>Luoghi importanti</h3><p></p><h4>Parlamento</h4><p>Un palazzo semplice, di pianta pentagonale, svetta su una delle Isole. E’ la sede del governo e tra le sue sale si possono trovare messaggeri, politici, storici, saggi ed esperti. Gran parte delle controversie della regione vengono risolte in queste sale austere, sovente teatro di accesi scontri politici ed etici. In un’area sotterranea è custodita la raccolta delle Cronache del Mago.</p><p></p><h4>Tempio della Fonte</h4><p>La presenza di questa zona viene segnalata da prima della costruzione della città. Oggi è possibile ammirare un tempio decorato d’aquamarina e pietra calcarea, con numerosi bassorilievi raffiguranti diverse divinità. Una volta l’anno, costituisce meta di pellegrinaggio da parte di una congrega di maghi convinti che la fonte custodisca un grande potere.</p><p></p><h4>Piazza degli Amanti</h4><p>Nella parte Sud-Ovest della città è possibile ammirare questa zona singolare. Un grande mosaico di pietra forma una figura roteante di due spiriti che si contrappongono in cerchio. Su tutta la piazza è presente una potente magia che fa aumentare il carisma, il magnetismo personale e la sicurezza di sé. Dato questo potere, sono in molti a sostare in questa zona in cerca del grande amore.</p><p></p><h4>Taverna del Salto</h4><p>Struttura fatiscente posta sul pezzo di terra più vicino alle cascate, la locanda è famosa per i suoi liquori forti e la sua posizione pericolosa. Dietro pagamento, come prova di coraggio è possibile cercare di attraversare una rete di passerelle invisibili poste sul retro della taverna. Il percorso è molto infido e denso di trappole, anch’esse invisibili, superabili solo grazie a incantesimi di divinazione o pura abilità.</p><p></p><h4>Torre dell’Oracolo</h4><p>Si tratta di una strana pagoda, chiusa al pubblico. La gente di Merosh pensa che vi dimori una veggente solitaria. Ogni tanto pare sia possibile intravedere una chioma rossa attraverso le feritoie della torre, e si dice che una presenza risponda sempre alle richieste di chi riesca a contattarla, anche se sono in molti a credere che sia solo una farsa per attirare nuovi visitatori.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!umD6Ebv121Fb8VnZ.aHKKisKfk0fK9CTC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.umD6Ebv121Fb8VnZ",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!umD6Ebv121Fb8VnZ",
+  "categories": []
+}

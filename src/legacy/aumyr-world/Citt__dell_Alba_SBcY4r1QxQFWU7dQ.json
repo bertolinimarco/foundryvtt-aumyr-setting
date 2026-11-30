@@ -1,0 +1,64 @@
+{
+  "folder": "VlJGGzcMIFYzIlON",
+  "name": "Città dell'Alba",
+  "_id": "SBcY4r1QxQFWU7dQ",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Città dell'Alba",
+      "type": "map",
+      "_id": "ssKVcezuspoqiQ13",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Sebbene il nome possa evocare immagini di un magnifico castello splendente, Città dell’Alba è un luogo molto pericoloso. La dea Vel-Shar scelse questo luogo due secoli fa per erigere una maestosa dimora simbolo del suo potere sulla non-morte. Gli incantesimi lanciati tempo addietro dovevano essere molto potenti poiché la struttura non sembra invecchiata di un giorno: un grosso mastio centrale e una murata dalla forma triangolare formano un’area al cui solo avvicinarsi si prova un senso di nausea e disagio. Attualmente la struttura è spesso meta di pellegrinaggi degli appartenenti al Volere di Vel-Shar ed è stata convertita in sito archeologico, anche se si pensa che possa essere ancora un luogo di ritrovo occulto per gli iniziati della dea.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!SBcY4r1QxQFWU7dQ.ssKVcezuspoqiQ13"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!SBcY4r1QxQFWU7dQ",
+  "categories": []
+}

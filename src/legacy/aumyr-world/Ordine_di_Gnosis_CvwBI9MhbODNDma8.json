@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Ordine di Gnosis",
+  "_id": "CvwBI9MhbODNDma8",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Ordine di Gnosis",
+      "type": "text",
+      "_id": "oM6X4ynrAZj3aDvd",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Rappresenta un antico ordine di ex-avventurieri ed eroi, saggi ed eremiti. Coloro che riescono ad acquisire una conoscenza superiore sugli Askari o sulla loro oscuro passato, a padroneggiare magie pericolose e ad osservare la natura stessa del creato, sono invitati ad unirsi all’Ordine di Gnosis, un piccolo gruppo di esperti, soprattutto formato da avventurieri veterani o famosi saggi, molto elitario e molto misterioso.</p><p></p><h4>Struttura</h4><p>Non hanno una sede fissa e pochi conoscono gli affiliati in quanto vengono convocati quasi sempre da membri anziani della Confraternita e solo in occasioni speciali. Si pensa che il loro rapporto con la Confraternita sia molto stretto e che il loro luogo di riunione segreto siano le Cripte di Fivestar, luogo dell’Arrivo dei Cinque.</p><p></p><h4>Reputazione</h4><p>Essendo spesso interpellati in occasione di grandi dilemmi, consulte per problemi di guerre tra Regioni e altre problematiche maggiori, ogni membro è considerato al pari di un anziano della Confraternita: un individuo molto potente. Molti sanno che la loro natura li rende spesso al di là di ogni forma di contenimento o di legge. In alcuni di loro si sviluppa un senso di superiorità e arroganza che nel peggiore dei casi può contribuire a destabilizzare l’equilibrio politico o sociale di intere regioni. Se vengono riconosciuti, tendono a preferire la solitudine o una vita molto modesta: sentendo il peso della Conoscenza su di essi, tendono a preferire ruoli da consiglieri o da maestri dietro le quinte degli eventi del mondo. I detrattori di questa organizzazione pensano che essi partecipino ad incontri segreti volti a manipolare le coscienze di interi governi solo per il gusto di vederli “danzare” in base al loro desiderio o alle loro ambizioni personali.</p><h3></h3><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!CvwBI9MhbODNDma8.oM6X4ynrAZj3aDvd"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!CvwBI9MhbODNDma8",
+  "categories": []
+}

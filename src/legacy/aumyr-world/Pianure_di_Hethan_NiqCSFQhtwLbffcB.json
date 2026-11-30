@@ -1,0 +1,62 @@
+{
+  "folder": "yGucfbo0lEWJ0N0K",
+  "name": "Pianure di Hethan",
+  "_id": "NiqCSFQhtwLbffcB",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Pianure di Hethan",
+      "type": "text",
+      "_id": "j71Jedm1vqftTO0a",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Originariamente Noomber, uno dei pochi villaggi dispersi nelle pianure, era un avamposto militare di addestramento dove venivano inviate le reclute della guarnigione cittadina, o più in generale coloro che il Generale riteneva bisognosi di disciplina militare avanzata. Ad oggi l’avamposto viene usato come punto di isolamento per teste calde e militari indisciplinati destinati alla rieducazione. Nel villaggio è possibile trovare una taverna, ma non è un luogo in cui sia consigliabile sostare a lungo.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!NiqCSFQhtwLbffcB.j71Jedm1vqftTO0a"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!NiqCSFQhtwLbffcB",
+  "categories": []
+}

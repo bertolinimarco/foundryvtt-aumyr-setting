@@ -1,0 +1,64 @@
+{
+  "folder": "AbEYKHpDpCFPp7Wz",
+  "name": "Molos",
+  "_id": "A9mU0QHFlqNB3voA",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Molos",
+      "type": "map",
+      "_id": "rxdtH6x4BE4PNtXp",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Gli abitanti di Molos sanno di vivere in una zona tristemente famosa per la presenza di non morti, dovuta soprattutto alla presenza non distante della famosa rovina Askari di Gherzul. Tuttavia si sentono relativamente al sicuro, sapendo che la Fratellanza Rossa ha eletto Shieldbane come principale base operativa per le sue attività. Data la penuria di pesce nell’arcipelago, è raro che la gente di Molos si trovi a pescare sulla costa. I suoi artigiani preferiscono dedicarsi alla lavorazione del ferro, proveniente dalle montagne vicine, o alla mescita dell’ottimo “Vino di Molos”, per il quale la città è famosa.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!A9mU0QHFlqNB3voA.rxdtH6x4BE4PNtXp"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!A9mU0QHFlqNB3voA",
+  "categories": []
+}

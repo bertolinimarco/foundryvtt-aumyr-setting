@@ -1,0 +1,64 @@
+{
+  "folder": "VlJGGzcMIFYzIlON",
+  "name": "Fortezza di Myrdar",
+  "_id": "RACOpYqrvgJJHFfj",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fortezza di Myrdar",
+      "type": "map",
+      "_id": "ujPEDBwg31SK17cs",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Più che una vera e propria fortezza, Myrdar è ora un insieme di grosse pietre e rovine. L’area di forma pentagonale è formata da un colonnato e un pozzo nel cortile centrale: anche se il pozzo è stato murato, alcuni viandanti giurano di aver sentito alcune strane voci provenire da sottoterra.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!RACOpYqrvgJJHFfj.ujPEDBwg31SK17cs"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!RACOpYqrvgJJHFfj",
+  "categories": []
+}

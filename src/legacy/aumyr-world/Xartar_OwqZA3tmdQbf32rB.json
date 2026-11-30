@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Xartar",
+  "_id": "OwqZA3tmdQbf32rB",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Xartar",
+      "type": "map",
+      "_id": "jFSFVvL9ReIoeJL4",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Ex metropoli e probabilmente capitale degli Askari, Xartar è il più grande complesso sotterraneo conosciuto, formato da svariati dungeon collegati che si snodano nelle profondità della terra. Il centro del complesso si trova in una caverna gigantesca e per lo più preservata da tempo immemore. Creature di ogni tipo, mostri, fauna del sottosuolo, luce artificiale dagli edifici della città in rovina, provenienti da fonti sconosciute rendono Xartar uno dei più grandi tesori archeologici di Aumyr. Numerosi avventurieri sono periti tra le sue grandi stanze popolate di mostri e altre creature innominabili.</p><p></p><h4>Avamposto degli Esploratori</h4><p>Un insediamento nel sottosuolo funge da campo base per le spedizioni nella rovina di Xartar. E’ presieduto da un gruppo d’élite della Società di Dorne, ma la sua posizione cambia spesso per evitare che troppi avventurieri attirino orde di creature verso la superficie.</p><p></p><h4>Gli Anelli di Xartar</h4><p>La città in rovina è costruita in un’immensa grotta sotterranea ed formata da diversi anelli o quartieri, ognuno con diverse protezioni e interdizioni arcane. Orde di creature di ogni tipo sembrano come rigenerarsi, alimentate dalla potenza dell’obelisco, e attirate in qualche modo dal centro della città.</p><p></p><h4>Quartiere Nord</h4><p>A Nord la città è un dedalo di strade sepolte e abitazioni crollate. Grosse radici semoventi avvolgono ogni costruzione e l’aria è spesso resa irrespirabile a causa di numerosi vapori e gas provenienti da alcuni geyser sotterranei. In questa parte del dungeon è possibile imbattersi in drow, beholder, myconid, creature fungiformi e altre aberrazioni.</p><p></p><h4>Quartiere Sud</h4><p>Tutta l’area è avvolta da una coltre spettrale e da una foschia che rende quasi impossibile orientarsi. Molti esploratori vengono afferrati da qualcosa che si aggira in questa nebbia aliena, nido di creature invisibili e sussurranti. La nebbia assorbe gli incantesimi, per cu non è possibile lanciare nessun incantesimo nè arcano nè divino, a meno che non si trovi un modo per dissolverla temporaneamente.</p><p></p><h4>Quartiere Est</h4><p>La parte orientale del complesso è il dominio di una potente creatura conosciuta come Orgul. Gli esploratori della Società di Dorne riferiscono che esso possa essere un diavolo imprigionato in un corpo mortale e costretto a passare l’eternità rinchiuso e incatenato nel Pozzo dell’Ascensione, un vero e proprio sotto-dungeon ricolmo di servitori demoniaci, creature esterne e forse perfino un portale per l’inferno.</p><p></p><h4>Quartiere Ovest</h4><p>Una potente enclave di creature psioniche ha preso il controllo del quartiere ovest di Xartar, stabilendo qui un campo base presieduto da una Mente Antica attratta dalla sconfinata energia psichica emanata dall’Obelisco. Queste creature tendono a imprigionare e a schiavizzare ogni creatura diversa da loro, per servirsene come forza lavoro o come perverso divertimento.</p><p></p><h4>L’Obelisco</h4><p>Al centro della Rovina si trova un’enorme scultura chiamata semplicemente l’Obelisco. La struttura è come conficcata profondamente nel terreno, e misura quasi un centinaio di metri d’altezza. Nessuno conosce la reale natura di questa costruzione, ma l’energia bluastra che emana pare abbia numerose proprietà magiche, tanto da alimentare potenti macchinari e altre strutture circostanti la rovina. Molti pensano che sia addirittura più antica degli stessi Askari e che una volta toccata la sua superficie, si possano ricevere poteri immensi e al di là di ogni immaginazione. Il problema ovviamente è riuscire a raggiungere il centro di Xartar, impresa molto al di sopra di qualunque essere mortale.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!OwqZA3tmdQbf32rB.jFSFVvL9ReIoeJL4"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!OwqZA3tmdQbf32rB",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "Iy1B5NvgCN1qBffA",
+  "name": "Gamaran",
+  "_id": "3yyxpeRpiw2GBNO8",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Gamaran",
+      "type": "map",
+      "_id": "ebCU7On6jvxOM4ON",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>E’ anche chiamata La Città Alta, data la sua posizione piuttosto elevata. Originariamente assunse la funzione di avamposto di frontiera, ed oggi la cittadina è famosa per le sue numerose terrazze da dove è possibile osservare, nelle giornate di sole, tutte le Pianure di Eldeen.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!3yyxpeRpiw2GBNO8.ebCU7On6jvxOM4ON"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!3yyxpeRpiw2GBNO8",
+  "categories": []
+}

@@ -1,0 +1,62 @@
+{
+  "folder": "7QMcX9zZomii8lOh",
+  "name": "Valdarn",
+  "_id": "R1U857YtVHAkDlwy",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Valdarn",
+      "type": "text",
+      "_id": "atKan6zfdDvlfHBV",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-valdarn.webp\" /><p>Valdarn è conosciuta come “tutto quello che si trova tra le Fauci e le Montagne”, ovvero un grande territorio collinare, se si escludono i suoi confini e il Dorso del Serpente. Valdarn è famosa per i suoi giacimenti minerari, la fierezza del suo popolo (forse retaggio degli scambi commerciali con Nordavind) e la bellezza dei suoi paesaggi. Quasi tutti i più grandi avventurieri sono stati in qualche modo attirati dalle miniere a nord della regione, dove si trovano anche le rovine dell’antica Zimara.</p><p></p><h2>Governo</h2><p>Da sempre Valdarn ha attraversato guerre intestine dovute al fatto di essere la regione avente il maggior numero di giacimenti minerari del continente. Questo ha permesso a ricchi mercanti, padroni senza scrupoli e altre figure di emergere dal popolo e conquistare il potere. Dopo numerose dittature e oligarchie di stampo commerciale, la regione pare essersi ripresa gran parte della democrazia attraverso campagne tese al controllo degli scambi. Anche se al momento Valdarn è guidata da un gruppo di Mercanti eletti dal popolo, il tutto sotto stretto controllo della Confraternita, qualcuno dice che la regione è uno dei punti chiave del potere del Mercatus.</p><p></p><h2>Guerra</h2><p>Le armate di Valdarn, inizialmente sotto il controllo stesso della Confraternita, sono state sostituite nel tempo da mercenari o altri guerrieri di ventura, in modo che chiunque fosse al governo potesse esercitare il proprio potere senza il controllo costante della Confraternita. Costoro sono anche parte dell’esercito della regione in caso di guerra e vengono pagati molto per via della loro esperienza in battaglia.</p><p></p><h2>Popolazione</h2><p>La gente di Valdarn possiede un cuore in apparenza duro come la pietra stessa delle montagne, anche se il concetto di nucleo familiare è tenuto in altissima considerazione. La professione di Gioielliere o Intagliatore è una delle massime espressioni della cultura della regione. Qui, mani sapienti riescono a modellare la pietra come se fosse argilla, dando forme fantastiche a gioielli e tesori brillanti.</p><p></p><h2>Religione</h2><p>A Valdarn si adorano i Cinque, ma anche e soprattutto il Grande Padre, per la sua influenza nei commerci e negli scambi. Non è raro trovare anche templi dedicati a Normod, o altari dedicati a qualche divinità della pietra, sui sentieri impervi delle montagne.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.7vFGO6XxWDHCwtAe]{Brean}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.xsDn9B4IdcUgKE3H]{Daxxos}</p><p></p><h2>Montagne</h2><p>@UUID[JournalEntry.jPVUjpEba2PGmLhE]{Fauci di Orne}</p><p></p><h2>Colline</h2><p>@UUID[JournalEntry.lTq0Cexhi628naPL]{Colline Sandmarsh}</p><p></p><h2>Isole</h2><p>@UUID[JournalEntry.jzTTvQUtvjbc0M6k]{Bariaur}</p><p></p><h2>Templi</h2><p>@UUID[JournalEntry.CTc2QlqMYWNazAL8]{Pietre Parlanti}</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!R1U857YtVHAkDlwy.atKan6zfdDvlfHBV"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!R1U857YtVHAkDlwy",
+  "categories": []
+}

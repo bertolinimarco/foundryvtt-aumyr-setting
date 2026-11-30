@@ -1,0 +1,64 @@
+{
+  "folder": "OjJo1gxf8XilRJfu",
+  "name": "Irem",
+  "_id": "mrWnxNGnMacvLhml",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Irem",
+      "type": "map",
+      "_id": "ZLUMwYqzb5wxMBu0",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Nessuno è in grado di stabilire dove si trovi con certezza. Avventurieri narrano di spedizioni nel deserto alla ricerca di questa favolosa “Città dalle Mille Colonne”, e l’unica testimonianza di un luogo simile è giunta tramite degli scritti di un avventuriero reso pazzo dai pericoli mortali del deserto. Gli scritti parlano di una città piena di colori e di vita, alimentata da mille fontane che a loro volta sono alimentate da fonti di acqua sotterranea purissima e quasi divina. Irem è resa invisibile dalle tempeste di sabbia che la avvolgono e i frequenti miraggi che genera portano alla pazzia e alla morte anche gli avventurieri più esperti.</p><p></p><h4>Il Sentiero Perduto</h4><p>La città vera e propria è raggiungibile soltanto attraversando una dimensione parallela nella quale è confinata. Vagando nel deserto è possibile imbattersi in alcuni pilastri sepolti nella sabbia. Attivare uno dei pilastri permette di raggiungere la dimensione e quindi la città. Essa è piena di creature “fuori fase”, spostate su piani diversi, stranezze dimensionali come terre volanti e altro ancora.</p><p></p><h4>Il Sogno Eterno</h4><p>Irem è un sogno e questa è la definizione più adatta per descriverne la struttura. I pilastri del Sentiero Perduto non sono altro che un “diapason” che consente di “sintonizzarsi” sulle vibrazioni planari della dimensione in cui la città è confinata. In pratica Irem esiste nella dimensione del sogno ed è accessibile solo sognando vicino a uno dei pilastri attivati. Il passaggio tra le dimensioni non viene notato proprio per via della difficoltà a distinguere la realtà dal sogno. Le creature di Irem sono principalmente razze miste, djinni, dao e altri elementali. Non sanno di essere stati confinati in una dimensione parallela per cui ogni tentativo di comunicazione con i suoi abitanti in in merito risulta vana, come se fossero magicamente convinti a non comprendere ogni argomentazione in tal senso. In città è possibile trovare botteghe, mercanti e altre curiosità. E’ possibile lasciare la città solo sognando Aumyr e aggrappandosi ad un ricordo passato particolarmente potente che ha avuto luogo sul continente “reale”. Molti esploratori non possiedono ricordi abbastanza potenti da poter effettuare il passaggio dimensionale e si smarriscono per sempre tra le bellezze della città perduta, tentando di sognare in eterno e diventando parte della struttura della città stessa.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!mrWnxNGnMacvLhml.ZLUMwYqzb5wxMBu0"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!mrWnxNGnMacvLhml",
+  "categories": []
+}

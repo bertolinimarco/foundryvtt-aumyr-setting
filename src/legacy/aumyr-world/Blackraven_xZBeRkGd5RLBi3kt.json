@@ -1,0 +1,64 @@
+{
+  "folder": "k445r8nlCSr3lAcA",
+  "name": "Blackraven",
+  "_id": "xZBeRkGd5RLBi3kt",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Blackraven",
+      "type": "map",
+      "_id": "oALCNSptZgdJ2lYN",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il Castello di Blackraven era stato eretto come rifugio estremo per i Dieci Anziani di Viriana in caso di attacco marittimo. La struttura è presidiata da alcune guardie in periodo di pace e funge da deposito militare, anche se di recente un gruppo di criminali pare interessato a prendere possesso del Castello.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!xZBeRkGd5RLBi3kt.oALCNSptZgdJ2lYN"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.xZBeRkGd5RLBi3kt",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!xZBeRkGd5RLBi3kt",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "zWeipcTHHW94JqlF",
+  "name": "Bosco della Moneta",
+  "_id": "HsoQwYIOLfIdTWYl",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Bosco della Moneta",
+      "type": "map",
+      "_id": "AlnZsHR6lzGw72ZC",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Oltre a fornire il legname necessario per la costruzione delle barche dei pescatori lungo la costa, il Bosco si dice sia infestato da numerose specie di licantropi e ogni zona disboscata di solito è il preludio ad un attacco da parte di queste creature ai villaggi circostanti. La popolazione dei villaggi vicini al Bosco della Moneta ha imparato da molti anni a difendersi da queste bestie, costruendo trappole, forgiando armi argentate e altri congegni mortali.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!HsoQwYIOLfIdTWYl.AlnZsHR6lzGw72ZC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!HsoQwYIOLfIdTWYl",
+  "categories": []
+}

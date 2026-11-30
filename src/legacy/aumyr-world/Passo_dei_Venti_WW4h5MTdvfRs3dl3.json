@@ -1,0 +1,64 @@
+{
+  "folder": "AA1y58RLR8pqozQ1",
+  "name": "Passo dei Venti",
+  "_id": "WW4h5MTdvfRs3dl3",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Passo dei Venti",
+      "type": "map",
+      "_id": "7zDr0YWGv4SaR1ih",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Conosciuto anche come il Sentiero Bianco, il Passo dei Venti è una piccola strada che sale per le montagne, con lo scopo di offrire un passaggio più veloce che non sia costeggiare le montagne. Grazie agli sforzi della Guardia del Lupo, il passo è relativamente sicuro anche se vista la presenza di numerose correnti d’aria gelida provenienti dalle vette circostanti, non è consigliabile transitare con un carico pesante o di grandi dimensioni.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!WW4h5MTdvfRs3dl3.7zDr0YWGv4SaR1ih"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.WW4h5MTdvfRs3dl3",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!WW4h5MTdvfRs3dl3",
+  "categories": []
+}

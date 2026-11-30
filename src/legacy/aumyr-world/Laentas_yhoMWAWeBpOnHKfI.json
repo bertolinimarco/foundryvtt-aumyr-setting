@@ -1,0 +1,62 @@
+{
+  "folder": "9DVUgN5rkpYgCDrj",
+  "name": "Laentas",
+  "_id": "yhoMWAWeBpOnHKfI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Laentas",
+      "type": "text",
+      "_id": "u2ap550g3VIdktQH",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-laentas.webp\" /><p>Laentas è la variegata regione che si trova tra la Foresta Dorata ad est, le Isole dell’Alba a ovest e il Golfo di Acquescure a sud. Comprende una penisola principale e un arcipelago di varie isole secondarie, ma non meno importanti. La regione è un territorio variegato, formato sia da paesaggi costieri che da creste montane, soprattutto nell’entroterra. Le sue coste sono spesso rifugio di avventurieri e pirati, ma anche di eclettici, solitari e liberi pensatori.</p><p></p><h2>Governo</h2><p>Il centro del potere è formato da un’associazione di Repubbliche mercantili marinare che si uniscono in un Gran Consiglio una volta all’anno. Il potere viene demandato a sindaci locali che gestiscono le città e i villaggi, occupandosi di mantenere l’ordine sia sulle isole che nei mari, attraverso la costituzione di una propria flotta o forza militare. In passato questa usanza ha permesso ad alcuni potenti principi mercanti di salire al potere attraverso il controllo di numerose navi e attività commerciali. Anche se la popolazione è convinta che le Repubbliche siano il risultato di una democrazia diretta di stampo meritocratico, sono in molti a pensare che il governo non sia sotto il controllo diretto del popolo.</p><p></p><h2>Guerra</h2><p>La spina dorsale dell’esercito di Laentas è formata da una flotta navale congiunta costituita dall’insieme degli eserciti dei sindaci e dalle armate della Repubblica. In caso di guerra, la posizione strategica delle isole consente la costruzione o la riparazione rapida di navi, al riparo da attacchi via terra. I tanti anfratti costieri possono fungere da depositi marittimi per artiglieria e provviste di vario genere. I marinai di Laentas sono famosi per la loro tenacia e abilità: molti di loro servono come guardie private nelle Spade Crociate o addirittura come guide in caso di spedizioni marittime della Società di Dorne.</p><p></p><h2>Popolazione</h2><p>Gli abitanti dell’entroterra tendono a raggrupparsi in piccoli villaggi e a divenire stanziali, mentre il grosso della popolazione è sparso tra le isole o le città costiere e si muove spesso tra le rotte marittime in cerca di nuove opportunità. La popolazione è variegata come il territorio della regione, riflettendo caratteristiche diversificate in base al paese o alla città di provenienza.</p><p></p><h2>Religione</h2><p>Melian (dominio dell’Aria) e Savas (dominio dell’Acqua) costituiscono il grosso del credo della popolazione, anche se il culto di tutte le divinità è tollerato. In ogni città della costa è possibile trovare sacerdoti in grado di curare numerose malattie, nell’entroterra i chierici sono invece più specializzati nelle arti divinatorie.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.5Zt1VicqTAcZ0wqf]{Damodar}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.eCeWnDToqRfErV9J]{Ponte Spezzato}</p><p>@UUID[JournalEntry.u8bH8bXMOZO4wa5X]{Selvane}</p><p>@UUID[JournalEntry.Q20FJ8Mrzdytw6gE]{Thiros}</p><p>@UUID[JournalEntry.IxfhFvEBS4QgwG1A]{Yaras}</p><p></p><h2>Foreste</h2><p>@UUID[JournalEntry.ce5VzaZrePconE44]{Bosco di Kur}</p><p>@UUID[JournalEntry.GLZ5Ce8ovmzlqJAI]{Fiumi Denteblu}</p><p>@UUID[JournalEntry.rPSjtCuW3VhDLQPs]{Foresta Dorata}</p><p></p><h2>Isole</h2><p>L’arcipelago è formato, oltre alle tre maggiori, anche da piccole isole o da isole senza nome. Di solito data la loro ampiezza non risultano abitate, servendo più come approdi di fortuna in attesa che passi qualche nave o come luoghi di meditazione solitaria. Tuttavia è probabile che alcune di loro possano custodire tesori di qualche pirata, abbandonati o sepolti.</p><p></p><h3 id=\"dusken\" tabindex=\"-1\" style=\"font-weight:700;line-height:1.25;overflow-wrap:break-word;font-size:22px;margin-top:calc(.5rem - var(--navbar-height));margin-right:0px;margin-bottom:0px;margin-left:-8px;padding-top:calc(1rem + var(--navbar-height));padding-right:0px;padding-bottom:0px;padding-left:0px;font-family:'Asul Bold', sans-serif;color:rgb(173, 186, 199);font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgb(17, 17, 17);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"><span style=\"font-family:'Asul Bold', sans-serif\"><a class=\"header-anchor\" href=\"https://www.aumyr.world/geography/laentas.html#dusken\" aria-hidden=\"true\" style=\"font-weight:500;color:var(--c-brand);text-decoration:none;overflow-wrap:break-word;font-size:0.85em;float:left;margin-left:-0.87em;padding:2px 6px;margin-top:0.125em;opacity:0;user-select:none;background-color:var(--c-bg);border-radius:6px;font-family:'Asul Bold', sans-serif\"><strong>#</strong></a></span></h3><p>@UUID[JournalEntry.95YLnsX6wjFRgS22]{Dusken}</p><p>@UUID[JournalEntry.kIKP43r0yhmHJG9E]{Lightbringer}</p><p>@UUID[JournalEntry.ucs87ehghPhEL4Wo]{Skyreel}</p><p>@UUID[JournalEntry.M7QuA8xNl4kQ8N1Y]{Sunwatch}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!yhoMWAWeBpOnHKfI.u2ap550g3VIdktQH"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!yhoMWAWeBpOnHKfI",
+  "categories": []
+}

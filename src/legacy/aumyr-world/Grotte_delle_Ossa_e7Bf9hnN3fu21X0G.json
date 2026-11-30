@@ -1,0 +1,64 @@
+{
+  "folder": "3RUmsHs1jUHCjFjo",
+  "name": "Grotte delle Ossa",
+  "_id": "e7Bf9hnN3fu21X0G",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Grotte delle Ossa",
+      "type": "map",
+      "_id": "CfkXLBHQj0N1evEr",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Si crede che in passato queste grotte naturali siano state utilizzate dalle popolazioni Native come luogo di preghiera e di tumulazione. Oggi le grotte costituiscono un complesso sotterraneo di alcove e piccoli anfratti adornati da teschi e ossa. La zona è spesso oggetto di controllo da parte della Fratellanza Rossa, soprattutto per preservarne la struttura e la storia.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!e7Bf9hnN3fu21X0G.CfkXLBHQj0N1evEr"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.e7Bf9hnN3fu21X0G",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!e7Bf9hnN3fu21X0G",
+  "categories": []
+}

@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Confraternita",
+  "_id": "uzUsGULGHmUQqyjG",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Confraternita",
+      "type": "text",
+      "_id": "7fWEtgedeLH2Kn6Z",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La Confraternita controlla la maggior parte del mondo, è sede di alcuni tra i più potenti utilizzatori di magia e gestisce di tutto, dagli avventurieri alle taglie, dalla giustizia alla religione. E’ l’organizzazione che detiene il potere politico (supervisione territori, commercio e altro ancora). Benché incoraggi la scoperta della Conoscenza degli Askari da parte di vari avventurieri o esploratori, la Confraternita tiene spesso sotto controllo l’attività dei cercatori di tesori nelle rovine più estese o più antiche, principalmente per impedire distruzioni o crolli, preservando alcuni dungeon come se fossero importanti siti archeologici.</p><p></p><h4>Struttura</h4><p>Il centro del potere è rappresentato dal Consiglio, un gruppo ristretto di membri anziani della Confraternita. Sono famosi sia per possedere una straordinaria longevità, che per mantenere la carica fino alla loro morte. Ogniqualvolta si rende necessario eleggere uno o più anziani membri del Consiglio, viene indetto un Concilio che vede tutti i membri della Confraternita proporsi per il titolo. La votazione è un processo segreto che avviene nelle Stanze Interne del Palazzo dei Cinque, a Fivestar. La Confraternita recluta spesso avventurieri per svolgere qualche missione particolare, come recuperare antiche reliquie, esplorare dungeon o snidare mostri e creature in villaggi e città. La loro potenza li rende un ottimo datore di lavoro per gli avventurieri bisognosi di denaro.</p><p></p><h4>Reputazione</h4><p>La loro duplice gestione di potere politico e religioso li ha resi molto potenti, quasi come se rappresentassero il mondo stesso di Aumyr. Come ogni gruppo di potere, è sia amato che odiato. Generalmente il Consiglio della Confraternita appare pubblicamente per sermoni sulla diffusione della magia nelle sue varie forme, per promuovere la pace e la conoscenza. Alcuni fanatici cospirazionisti sostengono che sia solo un governo fantoccio e che ben altre realtà possiedano il vero controllo politico e territoriale del mondo.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!uzUsGULGHmUQqyjG.7fWEtgedeLH2Kn6Z"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!uzUsGULGHmUQqyjG",
+  "categories": []
+}

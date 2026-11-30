@@ -1,0 +1,64 @@
+{
+  "folder": "yFJ8fE6NSclHFglf",
+  "name": "Cittadella del Vuoto",
+  "_id": "kuU7ljZ50uO4dXnu",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Cittadella del Vuoto",
+      "type": "map",
+      "_id": "oYkntPT3BmnUH65m",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Situata su un promontorio in mezzo ai picchi della Valle di Samard, la Cittadella del Vuoto è un’insediamento fortificato formato da un bastione di basalto nero e ossidiana, con numerose torri a punta che svettano minacciose sopra il panorama circostante. Benché tutta la zona sembri apparsa direttamente da un piano demoniaco, essa è un porto sicuro per i viaggiatori e i pellegrini che giungono a Zeitan in cerca di riposo. E’ un porto franco interplanare e si pensa sia una sorta di città “ponte” tra Aumyr e gli altri piani. La cittadella è governata da uno spirito globulare, una creatura eterea che osserva la città dall’alto di una delle torri. Si tratta un luogo sicuro di ristoro, anche se molti avventurieri considerano le numerose attività della Cittadella solo una copertura per nascondere scopi ben più oscuri e misteriosi.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!kuU7ljZ50uO4dXnu.oYkntPT3BmnUH65m"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.kuU7ljZ50uO4dXnu",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!kuU7ljZ50uO4dXnu",
+  "categories": []
+}

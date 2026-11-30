@@ -1,0 +1,62 @@
+{
+  "folder": "aG9LdQ7Umm3sAMUO",
+  "name": "Nordavind",
+  "_id": "wojm7fAILs4HRk4E",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Nordavind",
+      "type": "text",
+      "_id": "nQmZ7DdtEm266sTP",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-nordavind.webp\" /><p>Nordavind è la regione degli uomini del nord, pirati e razziatori dalla pelle dura le cui navi sono viste spesso attraccare sulle coste del mondo conosciuto. Il territorio è un luogo spesso freddo e inospitale, così come la sua gente, montanari gretti con neve perfino nelle ossa. Le valli, i fiordi e passi montani sono conosciuti per essere popolati da giganti, draghi e altre strane creature. Isolati gruppi di elfi e nani sono stanziati nelle regioni selvagge, ma raramente tendono a rapportarsi in modo amichevole con i visitatori. La maggior parte della gente si concentra negli avamposti, unici luoghi dove è possibile coltivare un po’ di terra e trovare risorse utili a passare lunghe stagioni sulle montagne.</p><p></p><h2>Governo</h2><p>La popolazione di Nordavind è governata da dozzine di Capiclan, molti in guerra l’uno contro l’altro. Ogni tanto un grande condottiero arriva ad unire la popolazione sotto un’unico stendardo, ma sono passati diversi anni dall’ultima volta che è successo.</p><p></p><h2>Guerra</h2><p>Il regno di Nordavind non possiede un’armata regionale. Al suo posto, ogni Capoclan mantiene la propria guardia d’onore. Il combattimento è così centrale nell’aspetto della vita di ogni abitante di Nordavind che quasi tutti i maschi adulti sono in grado di prendere le armi in caso di periodi di guerra. I guerrieri sono tipicamente abbigliati in elmi di ferro, armature di cuoio o anelli, e scudi tondi. Le armi preferite includono la lancia (a distanza o ravvicinata), la spada lunga e l’ascia da battaglia. Una rara élite di guerrieri è inoltre in grado di sviluppare una frenesia da battaglia che si trasforma in un’abilità detta Furia del Sangue, che consente loro di aumentare la loro forza in modo proporzionale allo spargimento di sangue di cui sono protagonisti.</p><p></p><h2>Popolazione</h2><p>La cultura di Nordavind è centrata attorno alla guerra e alla sopravvivenza nelle lande ghiacciate. Nordavind è forse l’unica regione che non sia completamente sotto il controllo della Confraternita, o cosciente delle moderne questioni politiche e di governo. La gente è solitamente alta, forte e in salute. Gli uomini sono feroci combattenti e le donne vivono prevalentemente in casa. Lealtà, onore e famiglia sono valori celebrati.</p><p></p><h2>Religione</h2><p>Il Nordavind conosce i Cinque, ma la maggior parte dei credenti preferisce rendere tributo ad Hardon, in quanto dio-guerriero.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.t4nLNitgXRw9K1WN]{Dunmere}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.QAMGoY8cTfy2HYrv]{Endur}</p><p>@UUID[JournalEntry.YyO0ERGtvLCT0VGj]{Hilden}</p><p>@UUID[JournalEntry.HRhPrxpzqSvwcLP6]{Icegate}</p><p>@UUID[JournalEntry.bZiCZN0bCF0kNJvA]{Meremar}</p><p></p><h2>Isole</h2><p>@UUID[JournalEntry.yam5eOESxmfjUuZc]{Penisola di Voros}</p><p></p><h2>Montagne</h2><p>@UUID[JournalEntry.IMRxrmUaM1ihy6fp]{Passo Skard}</p><p>@UUID[JournalEntry.gFMsJafDxKpBdlA4]{Picco di Kharnat}</p><p></p><h2>Fortezze</h2><p>@UUID[JournalEntry.3R4Xe5OlT0WYO6kP]{Torregrigia}</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!wojm7fAILs4HRk4E.nQmZ7DdtEm266sTP"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!wojm7fAILs4HRk4E",
+  "categories": []
+}

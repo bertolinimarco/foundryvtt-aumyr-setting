@@ -1,0 +1,64 @@
+{
+  "folder": "G2aEPp3Zl427Vhra",
+  "name": "Lago Thun",
+  "_id": "d70uWNTkJZxANkAD",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Lago Thun",
+      "type": "map",
+      "_id": "w8qXYUulAt633oLp",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Qualcuno sostiene che le acque del Lago Thun siano aumentate di livello dopo la bonifica del villaggio di Lakeside, fatto sta che questo piccolo lago naturale è anche uno dei più profondi dell’intera regione. E’ privo di pesci, si pensa che il fondo a questa fossa naturale dimori qualche misteriosa creatura.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!d70uWNTkJZxANkAD.w8qXYUulAt633oLp"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!d70uWNTkJZxANkAD",
+  "categories": []
+}

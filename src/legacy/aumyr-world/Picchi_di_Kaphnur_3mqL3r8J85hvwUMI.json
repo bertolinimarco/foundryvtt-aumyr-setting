@@ -1,0 +1,64 @@
+{
+  "folder": "yUwHvRGp1TNhsFgv",
+  "name": "Picchi di Kaphnur",
+  "_id": "3mqL3r8J85hvwUMI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Picchi di Kaphnur",
+      "type": "map",
+      "_id": "0AWGpeuKtFWLq30A",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Originariamente i Picchi di Kaphnur consistevano in una catena montuosa che si espandeva da Kaphnur fino al confine con Dreamor, più a Nord. Ora la formazione rocciosa occupa solo la zona Sud del territorio, essendo l’altra metà sprofondata nella terra e caratterizzata dalla presenza del profondo cratere di Perdol. Su queste montagne i sentieri sono infidi e spesso percorribili solamente premendo la schiena contro la parete rocciosa a strapiombo. E’ raro trovare qualche creatura senziente su queste montagne, è assai più probabile cadere in crepacci, morire di fame, perdersi tra le roccie, o venire assaliti da interi gruppi di bestie fameliche.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!3mqL3r8J85hvwUMI.0AWGpeuKtFWLq30A"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!3mqL3r8J85hvwUMI",
+  "categories": []
+}

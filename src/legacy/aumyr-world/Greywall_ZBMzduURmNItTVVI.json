@@ -1,0 +1,64 @@
+{
+  "folder": "mVMsgosiK48IpM2s",
+  "name": "Greywall",
+  "_id": "ZBMzduURmNItTVVI",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Greywall",
+      "type": "map",
+      "_id": "8EvPJ7tTfnqAxeql",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Posto sul confine della foresta, questa città fortificata fu eretta dai Custodi del Sapere come sede di insegnamento e conoscenza per le popolazioni dei territori meridionali di Dreamor. In città è possibile visitare la Corte del Sapere, unica nel suo genere: un complesso di edifici e alloggi dove è possibile consultare sia libri rari che partecipare a corsi sulla creazione di incantesimi, nuove forme di magia e sperimentazioni arcane. Anche se la popolazione cittadina pratica poco la magia, occupandosi principalmente di fornire servizi alla Corte, sono molti gli stranieri che ogni anno si recano in questa città per cercare di approfondire le loro conoscenze arcane.</p><h3></h3>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!ZBMzduURmNItTVVI.8EvPJ7tTfnqAxeql"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!ZBMzduURmNItTVVI",
+  "categories": []
+}

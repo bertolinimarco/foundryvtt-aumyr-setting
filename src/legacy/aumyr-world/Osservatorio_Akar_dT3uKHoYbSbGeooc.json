@@ -1,0 +1,62 @@
+{
+  "folder": "75I4Rt20QEGj9xIu",
+  "name": "Osservatorio Akar",
+  "_id": "dT3uKHoYbSbGeooc",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Osservatorio Akar",
+      "type": "text",
+      "_id": "aEJyFfqYILlZQOuj",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Antiche meraviglie archeologiche, gli Osservatori costituiscono uno dei misteri più grandi per gli studiosi degli Askari. Si compongono di grandi camere dal soffitto semicircolare, coperte di simboli arcani, incluse in saloni immensi pieni di macchinari per l’osservazione astronomica. Qualcuno sostiene che gli Askari arrivarono dalle stelle e che durante tutta la loro permanenza su Aumyr abbiano cercato disperatamente un modo per tornarvi.</p><p>Gli Osservatori consentono ad una creatura con Intelligenza sopra la media di osservare un punto preciso della volta celeste o di un altro Piano di esistenza. La Conoscenza richiesta per utilizzare gli Osservatori è chiamata Contemplazione. Solitamente si tratta di un’immagine tridimensionale generata al centro del salone, ma visibile solamente alla persona che ne ha fatto richiesta, e ai Custodi dell’Osservatorio. Si narra che nessun luogo possa essere celato alla visione degli Osservatori. E’ previsto il pagamento di una quota per il loro utilizzo alla Confraternita che ne garantisce la gestione e l’uso per chi ne fa richiesta (tuttavia i Custodi di un Osservatorio si riservano pieni poteri riguardo ogni aspetto della gestione degli Osservatori).</p><p>Sono stati finora scoperti tre Osservatori:</p><ul><li>Osservatorio Nembus</li><li>Osservatorio Gaulur</li><li>Osservatorio Akar</li></ul><h2></h2>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!dT3uKHoYbSbGeooc.aEJyFfqYILlZQOuj"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!dT3uKHoYbSbGeooc",
+  "categories": []
+}

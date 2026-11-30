@@ -1,0 +1,22 @@
+{
+  "name": "Aumyr - Backgrounds",
+  "sorting": "a",
+  "folder": null,
+  "type": "Item",
+  "_id": "0QMzw1FmP6jzykb6",
+  "description": "",
+  "sort": 100000,
+  "color": "#b88006",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556741924,
+    "modifiedTime": 1719556741924,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!folders!0QMzw1FmP6jzykb6"
+}

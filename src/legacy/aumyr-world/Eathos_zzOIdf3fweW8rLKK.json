@@ -1,0 +1,64 @@
+{
+  "folder": "n2wWj28tnyQiLBj7",
+  "name": "Eathos",
+  "_id": "zzOIdf3fweW8rLKK",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Eathos",
+      "type": "map",
+      "_id": "nJNpXfcDM2cipY3x",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Si tratta della città più a sud dell’intero continente. Posta sulla foce di un grande fiume senza nome, Eathos rappresenta per molti versi una sfida. Al limite della civiltà, eppure così vicina ad essa, l’avamposto è un luogo di ritiro per molti ex potenti, siano essi criminali o paladini, che cercano un po’ di tranquillità prima di lasciare il mondo. Luoghi famosi includono la Torre Eterna, una grande struttura in pietra che funge da torre di osservazione verso lo sconosciuto orizzonte oceanico, e la Giara Magica, un emporio di oggetti meravigliosi ed esotici.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!zzOIdf3fweW8rLKK.nJNpXfcDM2cipY3x"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!zzOIdf3fweW8rLKK",
+  "categories": []
+}

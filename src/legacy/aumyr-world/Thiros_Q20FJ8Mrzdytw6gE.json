@@ -1,0 +1,64 @@
+{
+  "folder": "ghkUgTghBozC6YCA",
+  "name": "Thiros",
+  "_id": "Q20FJ8Mrzdytw6gE",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Thiros",
+      "type": "map",
+      "_id": "jx8Yqt9TaYhUuuLe",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La città è uno dei grandi cantieri navali e centri di smistamento per le pratiche marine. Qui si possono trovare cantieri, capitanerie e tutte le strutture governative “secondarie” rispetto al Comando di Damodar.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Q20FJ8Mrzdytw6gE.jx8Yqt9TaYhUuuLe"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Q20FJ8Mrzdytw6gE",
+  "categories": []
+}

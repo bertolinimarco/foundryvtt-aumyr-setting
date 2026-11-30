@@ -1,0 +1,63 @@
+{
+  "folder": "57zQjNzyDOs4pKkP",
+  "name": "Inkari",
+  "_id": "gvl4jC7C8oPZXvGD",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Inkari",
+      "type": "text",
+      "_id": "x3j0Zj91vZANCApA",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-inkari.webp\" /><p>L'isola di Inkari costituisce il luogo dove i Nativi approdarono dopo essere fuggiti dal continente nell’Era della Rinascita. La flora e la fauna del luogo si è evoluta in modo leggermente diverso rispetto a quella del continente. Molti considerano Inkari un vero e proprio continente indipendente. Una delle numerose particolarità della regione è la presenza di due capitali.</p><p></p><h2>Governo</h2><p>La duplice natura del territorio di Inkari ne rende anche duplice il tipo di governo. A Khoralis vige il Culto del Grande Padre, una sorta di monarchia elettiva formata da un anziano maschio che ha dato prova di saggezza e di conoscenza nel corso della sua vita. Meentum invece è governata da un Matriarcato, un’élite di donne forti che detengono il potere in turbine di lotte politiche ed intrighi.</p><p></p><h2>Guerra</h2><p>La regione non possiede un vero e proprio esercito organizzato. Nel corso dei secoli di isolamento dal continente, ben poche minacce hanno cercato di corrompere l’isola, tranne le frequenti lotte interne fra le tribù. In caso di attacco comunque, è tradizione costituire un Gran Consiglio formato dal Reggente di Khoralis e dalle Matriarche di Meentum, organo con poteri massimi decisionali bellici e religiosi.</p><p></p><h2>Popolazione</h2><p>I primi esploratori della Società di Dorne che approdarono sull’isola di Inkari decisi a scoprirne la storia e la cultura, riportano strutture sociali derivanti da un culto religioso di stampo tribale. Pare che la società divida la popolazione in gruppi o “Caste” diverse in base al sesso, alle conoscenze magiche innate o meno, e altre caratteristiche psico-attitudinali. Non è chiaro se queste Caste siano fisse (un guerriero non potrà mai diventare uno stregone) oppure mobili (nel caso per esempio di adozioni di infanti abbandonati in un nuovo nucleo famigliare). Molto dipende dalle tradizioni e dalle decisioni del Reggente (a Khoralis) o delle Matriarche (a Meentum).</p><p></p><h2>Religione</h2><p>a religione riveste un ruolo importante e complesso all’interno della società dei Nativi, influenzando profondamente la vita quotidiana e il pensiero. Anche se si tratta di una teologia diversificata e di stampo spiritista, si possono distinguere due culti principali: quello del Grande Padre e quello della Grande Madre. Tutto il sistema è di tipo dualistico: il primo rappresenta concetti di esteriorità, forza, fisico, materialità, abilità; mentre la seconda rappresenta interiorità, saggezza, mente, spiritualità, magia. I testi sacri su cui si basa l’impianto religioso sono conosciuti come Tradizione e Conoscenza, un’archivio di pergamene, libri e reliquie conservato presso le biblioteche di Meentum.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.4w55mlKiDJSIDs0t]{Khoralis}</p><p>@UUID[JournalEntry.rHzkhpko7Ln0zNqf]{Meentum}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.W4nURlLr8fkIdAYv]{Geldast}</p><p>@UUID[JournalEntry.5PEF02DeAbvL2Y8l]{Hang-Dar}</p><p>@UUID[JournalEntry.McI3a4twHd0O4mfB]{Heldar}</p><p>@UUID[JournalEntry.oTex2fcSqsw6tMIa]{Jundarai}</p><p>@UUID[JournalEntry.5i51YpspwQutBjQz]{Nimirdaz}</p><p>@UUID[JournalEntry.GkasALxME9P4z6R0]{Radaris}</p><p></p><h2>Foreste</h2><p>@UUID[JournalEntry.nDsjJxYjVPJKKHzW]{Bosco della Prova}</p><p>@UUID[JournalEntry.9yJOm7OJBdO3Bw7o]{Giungle del Cacciatore}</p><p>@UUID[JournalEntry.iz1H5SRjDEBLYxnv]{Giungle di Mardok}</p><p></p><h2>Paludi</h2><p>@UUID[JournalEntry.z8O27kxOLLa22mgK]{Acquitrino di Moor}</p><p>@UUID[JournalEntry.Q8GGXHC3eA6xQYOT]{Palude Nera}</p><p></p><h2>Pianure</h2><p>@UUID[JournalEntry.TxenrB8BTboU1NNm]{Bocca di Pietra}</p><p></p><h2>Fortezze</h2><p>@UUID[JournalEntry.IUzTnajGLFFtMvFY]{Ghar-Melon}</p><p></p><h2>Templi</h2><p>@UUID[JournalEntry.QFxbHFTEql8rMIR7]{Sale dei Ricordi}</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!gvl4jC7C8oPZXvGD.x3j0Zj91vZANCApA"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!gvl4jC7C8oPZXvGD",
+  "categories": []
+}

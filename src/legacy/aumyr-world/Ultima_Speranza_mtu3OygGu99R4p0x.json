@@ -1,0 +1,64 @@
+{
+  "folder": "r6tTSajRvp1eRUeS",
+  "name": "Ultima Speranza",
+  "_id": "mtu3OygGu99R4p0x",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Ultima Speranza",
+      "type": "map",
+      "_id": "5CNFvFrYqkGDuBDu",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>E’ il nome dato al luogo più desolato di Aumyr e posto all’estremo sud del mondo, tra le sabbie infuocate e rosse delle Distese del Vuoto. Si pensa che le numerose ossa sul terreno possano testimoniare l’esistenza di un vecchio cimitero di creature sepolto dal vento secolare. I popoli di Thanaros sanno che una volta raggiunta questa zona estrema, è quasi impossibile sopravvivere.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!mtu3OygGu99R4p0x.5CNFvFrYqkGDuBDu"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.mtu3OygGu99R4p0x",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!mtu3OygGu99R4p0x",
+  "categories": []
+}

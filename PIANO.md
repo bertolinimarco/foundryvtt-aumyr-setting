@@ -1,0 +1,175 @@
+# Piano di lavoro: Aumyr per Foundry VTT 14
+
+## Decisioni prese
+
+| Tema | Decisione |
+|---|---|
+| ID del modulo | Resta `foundryvtt-aumyr-it`. È lo standard Foundry: l'ID è tecnico e non si rinomina, perché chi ha installato il modulo continua a ricevere gli aggiornamenti e i link nei mondi esistenti restano validi. Il titolo diventa **"Aumyr"**. |
+| Fonte dei testi | Il repo del sito `aumyr-rpg-setting` (VuePress), che contiene IT, EN e FR. **Il modulo si genera da lì.** Niente più copia-incolla nell'editor di Foundry. |
+| Supporto v13 | No. Minimo `14`. L'attuale `1.0.0a` resta disponibile per chi è su v13. |
+| Lingua | Si sceglie da un **pannello di controllo del modulo**, separato dalla lingua di Foundry: per esempio interfaccia in inglese e contenuti in italiano. |
+| Formato | **Si scrive in Markdown e Foundry riceve HTML**, con uno stile grafico dedicato. Dettagli nella sezione 3. |
+
+## Stato (30/11/2026, branch `v2`, niente committato)
+
+**Fasi 0–2 fatte**
+- Node 24 (`.nvmrc`), `@foundryvtt/foundryvtt-cli`, `.gitignore`.
+- I LevelDB sono fuori da git: si generano con `npm run build`.
+- `src/legacy/`: compendi v1 estratti in JSON, con i path delle immagini corretti.
+- Generatore `tools/build/` con la configurazione in `content/structure.yml`:
+  - il Markdown del sito diventa **21 diari con 225 pagine** e **categorie** (Capitali, Città…), per lingua: `aumyr-lore-it/en/fr`;
+  - i link del sito diventano `@UUID` con ancora;
+  - le 52 immagini sono convertite in webp.
+- ID stabili in `content/ids.json`:
+  - ogni luogo, che nella v1 era un diario a sé, ora è una pagina e **mantiene il suo ID v1**;
+  - `npm run compare` mostra 220 voci v1 su 223 ritrovate con lo stesso ID (212 con testo uguale per almeno il 90%) e 3 reindirizzate (Osservatori, `content/legacy.yml`).
+
+**Verificato in Foundry 14.371** (mondo `test-aumyr`, dnd5e 6.1.2, utente Claude)
+- 6 compendi caricati nella cartella "Aumyr", 0 documenti non validi.
+- Ogni lingua ha 21 diari, 225 pagine e 94 categorie.
+- 0 link rotti e 0 immagini mancanti.
+- I link con ancora funzionano: "0 EC" apre la Cronologia proprio a quella voce.
+- Nessun errore in console.
+
+**Correzioni fatte nel repo del sito** (non committate)
+- `Silversone` corretto in `Silverstone` (IT/EN/FR).
+- `Il Circlo` corretto in `Il Circolo`.
+- 6 titoli usavano uno spazio non separabile dopo `#`: sul sito non venivano mostrati come titoli.
+
+**Ancora aperto**
+- Fase 4: titoli non allineati tra le lingue (EN `aumar`, `thanaros`; FR `geography/README`, `jhert`, `thanaros`, `society`). Ora quei file usano l'italiano come ripiego.
+- 19 link verso la cronologia hanno ancore sbagliate già sul sito (`#_397-ce` invece di `#_397-ec`).
+- `Qadris` (sito) contro `Quadris` (v1): quale grafia è giusta?
+
+## 1. Situazione attuale
+
+**Il modulo**
+
+| Compendio | Contenuto | Formato |
+|---|---|---|
+| `aumyr-world` | 223 voci di diario in 117 cartelle | core 12.328, dnd5e 3.2.1 |
+| `aumyr-maps` | 5 scene ("Mondo" ha 178 note che puntano ai diari) | core 12.331 |
+| `aumyr-items` | 32 oggetti (10 background, specie Nativo, oggetti magici) | dnd5e 3.2.1 |
+| `aumyr-npcs` | 4 PNG con 61 oggetti incorporati | dnd5e 3.2.1 |
+
+**Problemi del modulo**
+
+- Tutti i compendi sono legati a dnd5e, anche quelli di lore.
+- 180 pagine sono di tipo `map`, che esiste solo in dnd5e.
+- 17 immagini puntano a `modules/aumyr-it/` invece che a `modules/foundryvtt-aumyr-it/`.
+- I dati sono ancora in formato v12, mentre v14 ha introdotto i *Levels* nelle scene.
+- Il link di download punta a `master.zip`, ma il branch è `main`.
+- I compendi sono database LevelDB binari committati nel repo.
+- Node locale è v16, mentre servono Node 20 o più.
+
+**Il sito** (`aumyr-rpg-setting/docs`)
+
+- Circa 1,5 MB di Markdown: `geography/` (17 regioni), `society`, `dieties`, `multiverse`, `chronology` e `almanac/` (figure, personaggi, oggetti, background, avventure, creature).
+- Ci sono tre lingue: IT nella radice, poi `en/` e `fr/`. La struttura dei titoli è quasi identica tra le lingue: su 27 file, solo 3 hanno conteggi diversi (`jhert` FR, `adventures` IT/EN, `geography/README` FR).
+- **I diari del modulo sono già una divisione meccanica dei titoli del sito**:
+  - il titolo `#` della regione diventa una cartella;
+  - i `##` (Capitali, Città, Foreste…) diventano sottocartelle;
+  - ogni `###` (Veloras, Feldris…) diventa una voce di diario.
+
+  Il testo di Veloras nel compendio è identico a `geography/merosh.md`.
+- Sintassi usata: `::: details` (300 volte), `::: warning` (24), un po' di HTML inline, link interni a `../chronology/#…`, immagini da `/images/…` (142 MB in PNG e JPG).
+- Il modulo oggi copre solo geografia, divinità e luoghi. **Società, cronologia e almanacco non ci sono ancora**, e si aggiungono quasi gratis.
+
+## 2. Architettura proposta
+
+```
+aumyr-rpg-setting/docs/**.md   ← fonte di verità (sito + modulo), IT/EN/FR
+        │
+        ▼  npm run build  (in foundryvtt-aumyr-setting)
+  tools/build/
+    parse.mjs     Markdown → albero (file → ## → ###), allineato tra lingue
+    ids.mjs       ID stabili: ids.json (mappa chiave → _id, generata una volta
+                  dai compendi attuali per non rompere i link esistenti)
+    render.mjs    Markdown → HTML Foundry: ::: details/warning → blocchi stilizzati,
+                  link interni → @UUID, immagini → path del modulo
+    assets.mjs    PNG/JPG del sito → webp ottimizzati (sharp), solo quelli usati
+    pack.mjs      JSON → LevelDB con @foundryvtt/foundryvtt-cli
+        │
+        ▼
+  packs/aumyr-lore-it  aumyr-lore-en  aumyr-lore-fr      (JournalEntry, agnostici)
+  packs/aumyr-maps-it  aumyr-maps-en  aumyr-maps-fr      (Scene, stessi ID, note → lore della lingua)
+  packs/aumyr-dnd5e-items  aumyr-dnd5e-npcs              (system: dnd5e, solo nei mondi 5e)
+  packs/aumyr-adventure-it/en/fr                         (Adventure: import in un clic)
+```
+
+**Cosa resta nel repo del modulo**
+
+- `src/scenes/*.json`: posizioni delle note e configurazione delle scene, che non stanno nel sito.
+- `src/dnd5e/`: statistiche di oggetti e PNG, cioè le meccaniche, che non stanno nel sito.
+- `assets/` curati a mano, solo dove servono versioni dedicate a Foundry (per esempio le mappe in alta risoluzione per le scene).
+- `scripts/`, `styles/`, `lang/`: il codice del modulo.
+
+**Allineamento tra lingue e ID stabili**
+
+- Ogni voce ha una chiave strutturale, per esempio `geography/merosh#capitali/veloras`.
+- Se un titolo tradotto non si allinea, si aggiunge un'ancora esplicita nel Markdown del sito: `### Veloras {#veloras}`. VuePress la supporta, quindi il sito non cambia.
+- `npm run check` segnala:
+  - voci mancanti in una lingua (il build usa l'italiano come ripiego e lo marca);
+  - titoli non allineati;
+  - link rotti;
+  - immagini mancanti.
+
+**Indipendenza da dnd5e**
+
+- Si toglie `relationships.systems`.
+- `system: "dnd5e"` resta solo sui compendi di oggetti e PNG.
+- Diari, scene e Adventure (lore) funzionano con qualsiasi sistema, compresi i tuoi `fantastic-depths` e `dcc`.
+- Statistiche per altri sistemi solo se qualcuno le chiede. Ogni sistema è un compendio da mantenere.
+
+## 3. Markdown o HTML? Entrambi, e la grafica si può personalizzare
+
+Foundry mostra sempre HTML. La domanda vera è in che formato *scrivi*, e la risposta è Markdown, perché ce l'hai già.
+
+La grafica si personalizza esattamente come fanno dnd5e e i moduli ufficiali (PHB, Monster Manual):
+
+- **Foglio diario dedicato.** Il modulo registra `AumyrJournalSheet`, una sottoclasse di `JournalEntrySheet` (ApplicationV2). Ogni diario generato riceve `flags.core.sheetClass` e si apre con quel foglio. Funziona con qualsiasi sistema.
+- **CSS del modulo** (`styles/aumyr.css`), limitato al foglio dedicato:
+  - il font del sito (Asul, già nel repo del sito);
+  - sfondo pergamena e capilettera;
+  - banner della regione in testata;
+  - titoli e colori del brand.
+- **Blocchi Markdown trasformati in componenti:**
+  - `::: details` diventa un riquadro richiudibile (o un blocco "segreto" visibile solo al GM, se ti serve);
+  - `::: warning` diventa una nota in evidenza;
+  - le date della cronologia diventano una linea del tempo.
+- **Link `@UUID`** generati in automatico tra luoghi, figure ed eventi. Nel sito restano link normali.
+
+Il sito resta identico. È il build del modulo a decidere come appare ogni costrutto in Foundry.
+
+## 4. Pannello di controllo del modulo
+
+Si apre da *Impostazioni → Aumyr → Pannello* (`game.settings.registerMenu` + ApplicationV2).
+
+- **Lingua dei contenuti:** IT, EN o FR, indipendente dalla lingua dell'interfaccia. Il default è la lingua del client se disponibile, altrimenti EN.
+- **Visibilità:** mostra nella sidebar solo i compendi della lingua scelta, raggruppati nella cartella "Aumyr". Si ottiene con un hook sul rendering della directory dei compendi, perché per un GM `pack.visible` è sempre vero.
+- **Importa nel mondo:** importa l'Adventure della lingua scelta, oppure solo una parte (lore, mappe, PNG).
+- **Cambia lingua dei contenuti già importati:** gli ID sono gli stessi in tutte le lingue, quindi si può riscrivere testo e nomi dei diari importati prendendoli dalla nuova lingua. Note sulle mappe e link restano validi.
+- **Stato:** versione, lingue disponibili e voci non tradotte per lingua.
+
+## 5. Fasi di lavoro
+
+| # | Fase | Output |
+|---|---|---|
+| 0 | **Prerequisiti**: Node 24, `@foundryvtt/foundryvtt-cli`, `.gitignore`, LevelDB e `.DS_Store` fuori dal repo | repo pulito |
+| 1 | **Fotografia dell'esistente**: unpack dei compendi attuali in `src/legacy/`, `ids.json` (nome e percorso → `_id`), scene e dnd5e in `src/` | niente si perde, ID preservati |
+| 2 | **Generatore**: parse, render, ids, assets, pack. Confronto automatico tra il lore IT generato e i 223 diari attuali (testo e cartelle) | `aumyr-lore-it` equivalente all'attuale |
+| 3 | **Migrazione v14 e dnd5e 6.1**: symlink in `Data/modules`, mondo `test-aumyr`, migrazione permanente di scene (Levels) e oggetti e PNG (Activities), re-estrazione, verifica di note, link e immagini | compatibilità `14` / `14.371`, dnd5e `6.1.2` |
+| 4 | **Multilingua**: EN e FR dal sito, allineamento, report traduzioni, scene per lingua (mappa con etichette IT o EN) | 3 lingue |
+| 5 | **Codice del modulo**: pannello, visibilità, import, cambio lingua, foglio diario e CSS | esperienza completa |
+| 6 | **Indipendenza da dnd5e**: manifest e test in `fantastic-depths` | attivabile ovunque |
+| 7 | **Release**: GitHub Action su tag (checkout dei due repo, build, zip, release), pubblicazione sull'API pacchetti Foundry, versione `2.0.0` | release con un tag |
+| 8 | **Contenuti nuovi**: società, cronologia, figure, almanacco. Adventure per lingua, README e cover | modulo completo |
+
+Ogni fase lascia il modulo funzionante. Le fasi 5, 6 e 7 si possono fare in parallelo una volta chiusa la 3.
+
+## 6. Ancora da chiarire, senza urgenza
+
+- **Repo del sito su GitHub:** è pubblico? Se è privato, la Action del modulo avrà bisogno di un token per leggerlo.
+- **Ancore `{#id}` nel sito:** posso aggiungerle io nei file del sito dove i titoli non si allineano tra lingue? Va fatto un commit anche in quel repo.
+- **`::: details`:** nel modulo deve essere un blocco richiudibile per tutti, o un contenuto visibile solo al GM?
+- **Mappe con testo:** il sito ha `aumyr-world-map.jpg` (IT) e `-eng.jpg`. Esiste anche una versione FR, o per il francese si usa quella senza etichette?

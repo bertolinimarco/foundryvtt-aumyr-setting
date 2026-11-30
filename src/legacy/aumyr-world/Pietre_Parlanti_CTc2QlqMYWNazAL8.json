@@ -1,0 +1,64 @@
+{
+  "folder": "vbu0L3anycya16Rj",
+  "name": "Pietre Parlanti",
+  "_id": "CTc2QlqMYWNazAL8",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Pietre Parlanti",
+      "type": "map",
+      "_id": "Yo9FfpPeRGoSzHJo",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Questo complesso di pietre megalitiche potrebbe essere un tempio antico o una qualche costruzione risalente alle epoche pre-colonizzazione. Maghi e studiosi hanno cercato per anni di comprendere il significato delle pietre, senza risultato. Il nome del luogo è derivato dal fatto che alcune persone sembrano avvertire delle voci provenire dalle pietre, voci che a volte sembrano sussurri e altre sembrano discorsi densi di significato.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!CTc2QlqMYWNazAL8.Yo9FfpPeRGoSzHJo"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "JournalEntry.CTc2QlqMYWNazAL8",
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!CTc2QlqMYWNazAL8",
+  "categories": []
+}

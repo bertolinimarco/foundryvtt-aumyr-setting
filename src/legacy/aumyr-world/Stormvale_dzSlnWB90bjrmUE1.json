@@ -1,0 +1,64 @@
+{
+  "folder": "DfTkUgOpxoPWVQqB",
+  "name": "Stormvale",
+  "_id": "dzSlnWB90bjrmUE1",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Stormvale",
+      "type": "map",
+      "_id": "rTS362CtUCOwiDwF",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La città più a sud della regione è anche punto di ingresso per chi entra in Kartaren percorrendo la Strada Lunga da Aumar. Stormvale è una specie di Kartar in miniatura: la forza militare di stanza in questa città è solitamente formata da soldati esperti e disposti a guadagnare qualche moneta extra agendo come membri delle Spade Crociate. Degno di nota è il Grande Tempio di Hardon nella parte meridionale della città.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!dzSlnWB90bjrmUE1.rTS362CtUCOwiDwF"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!dzSlnWB90bjrmUE1",
+  "categories": []
+}

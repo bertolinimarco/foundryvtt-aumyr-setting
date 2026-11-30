@@ -1,0 +1,62 @@
+{
+  "folder": "WnoNQfldjEoXbE4v",
+  "name": "Laangor",
+  "_id": "Ga5R6voCJzL9dP9X",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Laangor",
+      "type": "text",
+      "_id": "B6aOVIgcCQScLtm2",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/foundryvtt-aumyr-it/assets/banners/banner-laangor.webp\" /><p>Laangor è un termine dei Nativi la cui traduzione è simile al termine comune “Pietra Rossa”. La regione è famosa per le sue cave dalle quali si estraggono delle pietre e cristalli dalle venature rosse. Queste pietre sono simili a quelle delle Montagne di Smeraldo e per questi motivi si pensa che in epoca antica entrambe le montagne debbano essere state parte di un unica gigantesca catena montuosa dalle pietre multicolori. La regione è conosciuta anche per i suoi talentuosi bardi e la sua lunga storia fatta di monarchie dinastiche ormai cadute, cavalieri e grandi maghi, esperte cortigiane e buon vino.</p><p></p><h2>Governo</h2><p>Il governo è formato da un’Assemblea di nobili convocata mensilmente. L’Assemblea è eletta sia dai nobili delle antiche Casate (famiglie dinastiche cadute) sia dal popolo, il quale a sua volta elegge un proprio rappresentante. I nobili eletti, incluso il rappresentante del popolo, discutono e legiferano sia sulle questioni di maggiore importanza, come strategie militari, controllo del territorio, sia su quelle di importanza minore, per esempio l’amministrazione delle giustizia sotto forma di tribunali cittadini. E’ una delle regioni con un sistema di governo perfezionato politicamente in anni di conflitto, e una delle regioni con il più basso tasso di crimini di tutto il continente (se si esclude Raven's Cove).</p><p></p><h2>Guerra</h2><p>Laangor possiede un esercito i cui Generali sono discendenti a loro volta di ex-soldati delle antiche Casate. Esperti nella guerra come nella politica, spesso “nobile” e “soldato” vengono utilizzate come sinonimi. Anche se la guerra non ha un ruolo centrale nella vita politico-culturale della Regione, nessuno si azzarda a sottovalutare il Laangor in quanto a potenza bellica nel caso di un conflitto.</p><p></p><h2>Popolazione</h2><p>Dopo aver stabilito una forma avanzata di governo a stampo politico, la popolazione si è dedicata all’artigianato: non stupisce quindi che da Laangor provengano alcuni tra i Maestri dei Costruttori più dotati. I ragazzi vengono spesso iniziati ad una delle arti artigianali dal padre (fabbro, vetraio, vasaio…) mentre le fanciulle vengono cresciute tendenzialmente dalle madri, imparando l’arte del governo della casa, la tessitura, la cucina e l’allevamento degli animali.</p><p></p><h2>Religione</h2><p>Laangor adora i Cinque e le divinità dei Nativi e solo raramente vengono eretti templi dedicati ad altri culti. Molti abitanti sono convinti che i Cinque abbiano civilizzato la popolazione dei Nativi, portando cultura e ragione in un mondo selvaggio e arretrato.</p><p></p><h2>Capitali</h2><p>@UUID[JournalEntry.DycpSnHOgQdAsLqN]{Highpine}</p><p></p><h2>Città</h2><p>@UUID[JournalEntry.QVczaWb6OXSjPiEU]{Ariadne}</p><p>@UUID[JournalEntry.c6eVKqqIthpASF7P]{Hundres}</p><p>@UUID[JournalEntry.HdxOpM39pVjpBtjT]{Raven's Cove}</p><p>@UUID[JournalEntry.1eKNv3KAl1iqAUvN]{Thoras}</p><p>@UUID[JournalEntry.sAoxQGpJjfQFz161]{Trailstone}</p><p></p><h2>Dungeon</h2><p>@UUID[JournalEntry.wo0vmxsTJqDqEZfG]{Cava delle Pietre Rosse}</p><p></p><h2>Foreste</h2><p>@UUID[JournalEntry.I1ytwPYpwTaUrGkN]{Campoverde}</p><p>@UUID[JournalEntry.Nm8dTqateHttSNO2]{Foresta di Beloras}</p><p></p><h2>Fortezze</h2><p>@UUID[JournalEntry.EMmNT2rZ5eOGNbh6]{Castello Darkwind}</p><p></p><h2>Le Casate</h2><p>Le Casate di Laangor sono potenti famiglie dinastiche che nei secoli si sono alleate o scontrate per dividersi il controllo di tutta la regione. Le loro vicissitudini sono state oggetto di molti eventi nella storia di Laangor, e qualche traccia del loro fulgido passato vive ancora oggi sotto forma di proprietà, castelli e oggetti, ma anche di eredi e di personaggi di nobile lignaggio.</p><ul><li>Casato Arakis</li><li>Casato Darkwind</li><li>Casato Highpine</li><li>Casato Marthen</li><li>Casato Orthen</li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!Ga5R6voCJzL9dP9X.B6aOVIgcCQScLtm2"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!Ga5R6voCJzL9dP9X",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "ghkUgTghBozC6YCA",
+  "name": "Yaras",
+  "_id": "IxfhFvEBS4QgwG1A",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Yaras",
+      "type": "map",
+      "_id": "E4EBOWOSky01WouC",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Chiamata anche La Porta del Cielo data la sua posizione di passaggio obbligato per raggiungere l’isola di Skyreel via terra, è una città che per anni ha tentato di raggiungere l’indipendenza dalle Repubbliche. Al momento la città risente di un clima sociale sovversivo e non è consigliabile soggiornarvi se non per brevi periodi.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!IxfhFvEBS4QgwG1A.E4EBOWOSky01WouC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!IxfhFvEBS4QgwG1A",
+  "categories": []
+}

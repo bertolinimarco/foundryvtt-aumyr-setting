@@ -1,0 +1,62 @@
+{
+  "folder": "x9wlt5rkpE1vmOZm",
+  "name": "Fratellanza Rossa",
+  "_id": "x6B70a1YVg617e19",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Fratellanza Rossa",
+      "type": "text",
+      "_id": "2QAflMdUHxM6YUKx",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Gli avventurieri della Fratellanza Rossa sono votati alla distruzione dei non-morti. Hanno sede nel paese-fortezza di Shieldbane, da cui lanciano frequenti attacchi contro gruppi di nonmorti provenienti dalle vicine rovine di Gherzul o da altri dungeon.</p><p></p><h4>Struttura</h4><p>La Fratellanza Rossa è finanziata, oltre che dalla Confraternita, dal Culto di Melian. I suoi membri sono chiamati “Fratelli” e possiedono una struttura gerarchica paramilitare, basata sull’anzianità di servizio. Per arruolarsi si può fare domanda direttamente all’ordine, anche se molti vengono arruolati dopo essere stati notati per via di qualche missione particolarmente eroica. Possiedono varie sedi, solitamente vicine a luoghi “infausti” quali dungeon, rovine o fortezze abbandonate.</p><p></p><h4>Reputazione</h4><p>I Fratelli, molto rispettati, sono visti come sacerdoti e guerrieri. Spesso affiancano i Figli di Hardon e i sacerdoti di Melian nelle crociate contro il male nelle sue varie forme. Ogni Fratello sa di avere a disposizione un sicuro alloggio in ogni luogo occupato dalla Fratellanza. La loro missione è quella di proteggere il mondo dei viventi dall’attacco del mondo dei non-viventi. Sono per la maggior parte seguaci di Melian, ma non è escluso che l’adoratore di un’altra divinità possa entrare nella Fratellanza e scalarne i ranghi. Alcuni di loro sono anche membri della Società di Dorne, come consulenti o come esploratori attivi. La grande conoscenza dei non morti frutto di secoli di guerre e studio, li rende anche esperti di esorcismi, possessioni e manifestazioni spirituali in dungeon, castelli, fortezze in rovina o sale sotterranee dimenticate. C’è chi pensa che il controllo della Fratellanza Rossa sia in mano ad un gruppo di veggenti in grado di osservare il mondo da entrambe le parti del Velo, una sorta di dimensione “filtro” che separa il regno dei vivi da quello dei morti.</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!x6B70a1YVg617e19.2QAflMdUHxM6YUKx"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556764789,
+    "modifiedTime": 1719556764789,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!x6B70a1YVg617e19",
+  "categories": []
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "DfTkUgOpxoPWVQqB",
+  "name": "Kantias",
+  "_id": "RMAqtHfkOwa95V3X",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Kantias",
+      "type": "map",
+      "_id": "aeBqKGGiBCEtPqCB",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La città è strutturata in modo da fungere da capitale in caso di attacco proveniente da nord. Il suo porto è grande abbastanza da contenere le galee da guerra provenienti da Laentas e in grado di dare supporto via mare in caso di guerra. In tempo di pace è una cittadella portuale dove si possono trovare varie attività commerciali e una scuola di bardi, famosa per essere frequentata dai figli di ricchi avventurieri.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!RMAqtHfkOwa95V3X.aeBqKGGiBCEtPqCB"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!RMAqtHfkOwa95V3X",
+  "categories": []
+}

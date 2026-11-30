@@ -1,0 +1,64 @@
+{
+  "folder": "z06H7ZsjrOdpo7x5",
+  "name": "Montagne Nebbiose",
+  "_id": "HO5SzhuIAKN4qRC1",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Montagne Nebbiose",
+      "type": "map",
+      "_id": "kV7orZgeYfHpoVmo",
+      "system": {
+        "code": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Il grande complesso montano che si innalza al centro della regione è formato dai picchi più alti del continente ed è risaputo essere dimora di coboldi, goblin, orchi, giganti dei ghiacci e draghi rossi. La catena montuosa è un luogo aspro e scosceso, attraversato da numerosi sentieri che si snodano tra le grotte e i passi montani. Ad altitudini maggiori, una fitta nebbia rende quasi impossibile trovare il sentiero verso valle, rendendo spaventosamente frequenti incidenti come frane, cadute o attacchi da parte delle creature che ne abitano gli anfratti. Sin dalla valle, si possono notare numerosi complessi vulcanici, soprattutto nella parte centrale delle montagne: l’intera zona è spesso soggetta a terremoti e cambiamenti geologici ed è il luogo ideale per il proliferare di mostri e altri pericoli mortali.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1,
+        "ljiIY9Ecdw03yIbP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "12.328",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!HO5SzhuIAKN4qRC1.kV7orZgeYfHpoVmo"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ljiIY9Ecdw03yIbP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.328",
+    "systemId": "dnd5e",
+    "systemVersion": "3.2.1",
+    "createdTime": 1719556762750,
+    "modifiedTime": 1719556762750,
+    "lastModifiedBy": "ljiIY9Ecdw03yIbP"
+  },
+  "_key": "!journal!HO5SzhuIAKN4qRC1",
+  "categories": []
+}
