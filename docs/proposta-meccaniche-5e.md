@@ -98,24 +98,116 @@ Correzioni ai dati attuali emerse dall'analisi:
 
 Ogni background 2024 dà: aumento di caratteristiche su 3 caratteristiche (+2/+1 o +1/+1/+1, a
 scelta del giocatore), un **talento d'origine**, 2 abilità, 1 strumento, equipaggiamento (pacchetto
-o 50 mo). Nell'SRD 5.2 i talenti d'origine sono solo quattro: **Alert, Magic Initiate (Chierico,
-Druido o Mago), Savage Attacker, Skilled**.
+o 50 mo).
+
+Ogni background usa un **talento d'origine originale di Aumyr** che rende in regole il privilegio
+della sua organizzazione. I talenti SRD (Alert, Magic Initiate, Savage Attacker, Skilled) restano
+disponibili: il giocatore può sempre scegliere uno di quelli al posto del talento di Aumyr, come
+previsto dalle regole 2024 per i background personalizzati.
 
 | Background | Caratteristiche | Talento d'origine | Abilità | Strumento |
 |---|---|---|---|---|
-| Adepto della Confraternita | Int, Sag, Car | Magic Initiate (Mago) | Arcano, Indagare | Forniture da calligrafo |
-| Adepto della Fede Primordiale | Cos, Int, Sag | Magic Initiate (Druido) | Natura, Medicina | Borsa da erborista |
-| Cacciatore dell'Occulto | For, Cos, Sag | Savage Attacker | Religione, Indagare | Forniture da alchimista |
-| Esploratore di Dorne | Des, Cos, Sag | Skilled | Sopravvivenza, Storia | Strumenti da cartografo |
-| Figlio di Hardon | For, Cos, Int | Savage Attacker | Atletica, Intimidire | Un set da gioco |
-| Guardiano della Frontiera | Des, Cos, Sag | Alert | Sopravvivenza, Percezione | Arnesi da conciatore |
-| Luce di Melian | Cos, Sag, Car | Magic Initiate (Chierico) | Medicina, Intuizione | Borsa da erborista |
-| Maestro Costruttore | For, Cos, Int | Skilled | Indagare, Storia | Arnesi da muratore |
-| Mietitore | Des, Sag, Car | Magic Initiate (Chierico) | Inganno, Religione | Trucchi per il camuffamento |
-| Saggio di Gnosis | Int, Sag, Car | Skilled | Arcano, Intuizione | Forniture da calligrafo |
+| Adepto della Confraternita | Int, Sag, Car | Archivi della Confraternita | Arcano, Indagare | Forniture da calligrafo |
+| Adepto della Fede Primordiale | Cos, Int, Sag | Voce del Circolo | Natura, Medicina | Borsa da erborista |
+| Cacciatore dell'Occulto | For, Cos, Sag | Marchio del Cacciatore | Religione, Indagare | Forniture da alchimista |
+| Esploratore di Dorne | Des, Cos, Sag | Passo dell'Esploratore | Sopravvivenza, Storia | Strumenti da cartografo |
+| Figlio di Hardon | For, Cos, Int | Disciplina di Hardon | Atletica, Intimidire | Un set da gioco |
+| Guardiano della Frontiera | Des, Cos, Sag | Occhi del Lupo | Sopravvivenza, Percezione | Arnesi da conciatore |
+| Luce di Melian | Cos, Sag, Car | Dono della Vita | Medicina, Intuizione | Borsa da erborista |
+| Maestro Costruttore | For, Cos, Int | Occhio del Costruttore | Indagare, Storia | Arnesi da muratore |
+| Mietitore | Des, Sag, Car | Volere di Vel-Shar | Inganno, Religione | Trucchi per il camuffamento |
+| Saggio di Gnosis | Int, Sag, Car | La Conoscenza | Arcano, Intuizione | Forniture da calligrafo |
 
-Il privilegio narrativo di ogni organizzazione (Rete della Confraternita, Ospitalità del Circolo…)
-non esiste più come regola nel 2024: resta nel testo del sito.
+## Talenti d'origine di Aumyr
+
+Talenti d'origine (categoria *Origine*, nessun prerequisito, non ripetibili), con potenza in linea
+con quelli SRD 2024. "BC" = bonus di competenza. "Riposo lungo" = gli usi si recuperano con un
+riposo lungo.
+
+### Archivi della Confraternita
+*Gli Adepti hanno accesso alle biblioteche e alla rete della più antica organizzazione del mondo.*
+- **Studio metodico.** Quando fai una prova di Intelligenza (Arcano, Storia o Indagare), puoi
+  aggiungere 1d4 al risultato. Usi pari al BC per riposo lungo.
+- **Rete della Confraternita.** Nelle sedi della Confraternita trovi alloggio modesto gratuito e
+  accesso alle biblioteche (narrativo).
+- *Foundry*: Activity utilità con tiro 1d4, usi `@prof`, ricarica riposo lungo.
+
+### Voce del Circolo
+*Gli adepti della Fede Primordiale ascoltano la Natura e ne sono ascoltati.*
+- Conosci il trucchetto **Druidcraft** (SRD).
+- Puoi lanciare **Speak with Animals** (SRD) una volta senza spendere slot, poi recuperi questo uso
+  con un riposo lungo; puoi lanciarlo anche con i tuoi slot. Saggezza è la caratteristica per
+  questi incantesimi.
+- *Foundry*: concessione dei due incantesimi dal compendio SRD 2024, il secondo con 1 uso al riposo lungo.
+
+### Marchio del Cacciatore
+*I Cacciatori dell'Occulto hanno giurato di distruggere ciò che non dovrebbe oltrepassare il velo.*
+- **Marchio.** Azione bonus: segni un non morto o un immondo che vedi entro 9 m per 1 minuto. La
+  prima volta in ogni tuo turno che lo colpisci con un attacco, infliggi 1d4 danni radiosi extra.
+  Usi pari al BC per riposo lungo.
+- **Conoscenza del velo.** Hai vantaggio alle prove di Intelligenza (Religione) per ricordare
+  informazioni su non morti, immondi e culti.
+- *Foundry*: Activity con effetto "Marchiato" sul bersaglio (danno extra applicato a mano o con il
+  danno dell'attività), usi `@prof`.
+
+### Passo dell'Esploratore
+*Gli Esploratori di Dorne attraversano rovine e terre estreme come altri attraversano una piazza.*
+- Ottieni una **velocità di scalata** pari alla tua velocità a piedi.
+- Hai vantaggio alle prove di Saggezza (Sopravvivenza) per orientarti e non perderti.
+- *Foundry*: effetto che imposta la velocità di scalata uguale a quella a piedi.
+
+### Disciplina di Hardon
+*La disciplina dei Figli di Hardon li tiene saldi dove altri fuggirebbero.*
+- Hai vantaggio ai tiri salvezza per evitare o terminare la condizione **spaventato**.
+- **Tenere la linea.** Reazione: quando un alleato entro 9 m che può vederti o sentirti fallisce un
+  tiro salvezza contro spaventato, può ripeterlo e deve usare il nuovo risultato. Usi pari al BC
+  per riposo lungo.
+- *Foundry*: Activity reazione con usi `@prof`; il vantaggio contro spaventato è una nota.
+
+### Occhi del Lupo
+*I Guardiani della Frontiera vegliano sugli avamposti, anche di notte.*
+- Ottieni **scurovisione** entro 18 m; se l'hai già, la sua portata aumenta di 9 m.
+- Hai vantaggio alle prove di Saggezza (Sopravvivenza) per seguire tracce.
+- *Foundry*: effetto sulla scurovisione.
+
+### Dono della Vita
+*Pochi nascono con il Dono della Vita: curano con il tocco e avvertono il male.*
+- **Tocco di Melian.** Azione: tocchi una creatura, che recupera 1d6 + BC punti ferita; in
+  alternativa, termini su di lei la condizione **avvelenato**. Usi pari al BC per riposo lungo.
+- **Senso del velo.** Azione: fino alla fine del tuo prossimo turno sai se entro 9 m ci sono non
+  morti, e dove. Una volta per riposo lungo.
+- *Foundry*: Activity di cura con formula `1d6 + @prof` e usi `@prof`; Activity utilità 1/riposo lungo.
+
+### Occhio del Costruttore
+*I Maestri Costruttori sanno come si regge una struttura, e come cade.*
+- Hai vantaggio alle prove di Intelligenza (Indagare) per trovare porte segrete, passaggi nascosti
+  e trappole in muri, pavimenti e costruzioni.
+- I tuoi attacchi con armi infliggono **danni doppi a oggetti e strutture**.
+- *Foundry*: note sul talento (non automatizzabile).
+
+### Volere di Vel-Shar
+*I Mietitori si nascondono tra corti ed eserciti, e raccolgono ciò che la morte lascia.*
+- **Doppia vita.** Hai una seconda identità credibile, con conoscenze e documenti; hai vantaggio
+  alle prove di Carisma (Inganno) per nascondere la tua fede o la tua vera identità.
+- **Raccolto.** Quando una creatura che vedi entro 9 m scende a 0 punti ferita, puoi usare la
+  reazione per ottenere punti ferita temporanei pari a 1d8 + BC. Una volta per riposo breve o lungo.
+- *Foundry*: Activity reazione che concede PF temporanei `1d8 + @prof`, 1 uso.
+
+### La Conoscenza
+*I Saggi di Gnosis padroneggiano la Conoscenza, fonte di poteri paragonabili a quelli dei grandi
+incantatori.*
+- Impari un trucchetto a tua scelta dalle liste del Chierico, del Druido o del Mago (Intelligenza,
+  Saggezza o Carisma, a scelta, è la caratteristica per gli incantesimi di questo talento).
+- Puoi lanciare **Identify** (SRD) una volta senza spendere slot, poi recuperi questo uso con un
+  riposo lungo; puoi lanciarlo anche con i tuoi slot.
+- *Foundry*: avanzamento a scelta del trucchetto + concessione di Identify con 1 uso al riposo lungo.
+
+### Testi e traduzioni
+
+I talenti non sono nel sito: nomi e testi IT/EN/FR stanno in `content/rules/<lingua>.yml` (id →
+nome e testo), che il build usa come per gli altri testi. Le traduzioni EN e FR le preparo io e le
+rivedi tu. Se un giorno i talenti finiranno anche nel sito (per esempio sotto ogni background),
+il build può prenderli da lì come fa con le descrizioni.
 
 ## Specie: Nativo (regole 2024)
 
