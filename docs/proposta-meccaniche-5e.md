@@ -201,13 +201,9 @@ incantatori.*
 - Puoi lanciare **Identify** (SRD) una volta senza spendere slot, poi recuperi questo uso con un
   riposo lungo; puoi lanciarlo anche con i tuoi slot.
 - **Lingua degli Antichi.** Sai leggere, scrivere e parlare l'**Askari**, il linguaggio degli
-  Antichi. Le iscrizioni Askari si rivelano solo a chi conosce la lingua: vedi e puoi leggere testi
-  e scritte Askari (su rovine, Portali, Osservatori, manufatti) che a chi non la conosce appaiono
-  come semplici decorazioni o restano del tutto invisibili.
+  Antichi, e quindi vedi e leggi le iscrizioni Askari nascoste agli altri (vedi "Lingua Askari").
 - *Foundry*: avanzamento a scelta del trucchetto + concessione di Identify con 1 uso al riposo lungo;
-  lingua "Askari" aggiunta come lingua personalizzata (effetto sulle lingue del personaggio). La
-  rivelazione delle scritte è narrativa: il DM decide cosa mostrare a chi conosce l'Askari (per
-  esempio con note o pagine dei diari visibili solo a quei giocatori).
+  lingua "Askari" aggiunta come lingua personalizzata (effetto sulle lingue del personaggio).
 
 ### Testi e traduzioni
 
@@ -223,7 +219,21 @@ Nel 2024 i bonus alle caratteristiche vengono dal background: il Nativo **perde*
 
 - tipo Umanoide, taglia Media, velocità 9 m;
 - **Tradizione**: competenza in Storia (custodi di pergamene, profezie e istituzioni);
+- **Lingua degli Antichi**: conosci l'**Askari** (vedi "Lingua Askari");
 - **Il Marchio**: tratto narrativo, senza meccaniche.
+
+## Lingua Askari
+
+Lingua rara degli Antichi, con una proprietà speciale: **le iscrizioni Askari si rivelano solo a
+chi la conosce**. Chi conosce l'Askari vede e può leggere testi e scritte Askari (su rovine,
+Portali, Osservatori, manufatti) che agli altri appaiono come semplici decorazioni o restano del
+tutto invisibili.
+
+La conoscono: i **Nativi** (tratto di specie) e i **Saggi di Gnosis** (talento La Conoscenza).
+
+*Foundry*: lingua personalizzata "Askari" aggiunta da un effetto del tratto o del talento. La
+rivelazione delle scritte è narrativa: il DM mostra le iscrizioni solo a chi conosce la lingua,
+per esempio con pagine dei diari visibili solo a quei giocatori.
 
 ## Domande
 
