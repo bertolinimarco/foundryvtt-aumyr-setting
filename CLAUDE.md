@@ -25,6 +25,7 @@ I contenuti **non si scrivono in Foundry**: i diari si generano dal Markdown del
 - `content/legacy.yml`: rinomine e reindirizzamenti rispetto alla v1.
 - `content/scenes.yml`: nomi e immagini di sfondo delle scene per lingua.
 - `content/system.yml`: compendi dnd5e per lingua. Statistiche da `src/dnd5e`, **nome e descrizione dal sito** (almanacco: items, backgrounds, creatures, characters; un documento si abbina al titolo italiano con lo stesso nome). Nomi delle cartelle per lingua.
+- Carte pescate da un mazzo Aumyr (`scripts/cards.js`, hook `passCards`): in chat immagine e nome per tutti, testo ed effetti sussurrati al GM.
 - `content/cards.yml`: mazzi di carte (documenti Cards, qualsiasi sistema) generati dal sito, per ora **Le Figure** (`almanac/figures.md`): ogni `### NN - Nome` è una carta, l'immagine subito prima del titolo è la faccia.
 - `src/scenes`, `src/dnd5e/{items,npcs}`: dati esportati da Foundry (si modificano in Foundry + `npm run pull`).
 - `tools/build/`: generatore (`parse` → `render` → `ids` → `scenes` → `dist`).

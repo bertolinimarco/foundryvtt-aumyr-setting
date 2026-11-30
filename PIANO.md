@@ -135,6 +135,9 @@
 - Correzioni: immagini dell'almanacco assegnate alla sezione giusta (stavano prima del titolo); ordine degli oggetti EN; testo EN dei background (dalla pagina Society EN); Figura 32 in IT e FR puntava all'immagine 12; immagini del sito in sottocartelle (`assets/site/figures/…`); etichette "5e" al posto di "D&D 5e".
 - Lezione: il build va fatto con l'app Foundry chiusa. Un rebuild a server acceso ha corrotto i compendi, che Foundry ha "riparato" svuotandoli; si rigenerano da zero.
 - Verificato in Foundry: 15 compendi, 0 non validi; import di mazzo, oggetti e 39 PNG senza errori; mondo dell'utente ripristinato identico.
+- **Pesca dal mazzo**: in chat immagine grande e nome per tutti, descrizione ed effetti sussurrati al GM (come consiglia il sito). Verificato in Foundry.
+- **Vecchio pacchetto 1.1.1**: testo "Aumyr ora si chiama semplicemente Aumyr" invece di "sostituito da".
+- **Meccaniche 5e applicate** (SRD 5.2 + talenti d'origine di Aumyr), testi EN/FR in `content/rules/`; 228 schede verificate.
 - Adventure per lingua: non la faccio. Il pannello offre già l'import in un clic, mantenendo ID e note, ed è più flessibile (scelta della lingua e di cosa importare).
 - Da segnalare: nella cronologia FR i titoli usano "CE" mentre il testo usa "EC".
 

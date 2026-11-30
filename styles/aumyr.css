@@ -182,3 +182,22 @@
   margin: 0 0 0.3em;
   font-weight: 700;
 }
+
+/* Cards drawn from Aumyr decks, in chat */
+.aumyr-card-chat img {
+  display: block;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 0.4em;
+}
+.aumyr-card-chat h3 {
+  margin: 0;
+  border: none;
+}
+.aumyr-card-chat .aumyr-card-deck {
+  margin: 0;
+  font-size: 0.85em;
+  opacity: 0.7;
+}
+.aumyr-card-chat details summary { cursor: pointer; font-weight: 700; }

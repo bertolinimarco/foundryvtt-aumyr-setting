@@ -3,10 +3,12 @@ import { AumyrPanel } from "./panel.js";
 import { AumyrJournalSheet } from "./sheet.js";
 import { AumyrWelcome } from "./welcome.js";
 import { importContent, switchLanguage } from "./importer.js";
+import { registerCardAnnouncements } from "./cards.js";
 
 Hooks.once("init", () => {
   registerSettings();
   registerLanguages();
+  registerCardAnnouncements();
   game.settings.registerMenu(MODULE_ID, "panel", {
     name: "AUMYR.Panel.Title",
     label: "AUMYR.Panel.Open",
