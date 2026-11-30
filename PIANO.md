@@ -61,6 +61,22 @@
 - Non ancora fatto: oggetti e PNG (`src/dnd5e`) esistono solo in italiano. Tradurli richiede un sistema dedicato: un file per lingua, con nome e descrizione per ID. Rimandato alla fase 8, insieme ai contenuti dell'almanacco.
 - I LevelDB in `packs/` vanno rigenerati con `npm run build` a mondo Foundry chiuso.
 
+**Fase 5 fatta**
+- `scripts/`: `settings.js`, `panel.js` (ApplicationV2), `importer.js`, `sheet.js`, `main.js`. Template in `templates/panel.hbs`, stile in `styles/aumyr.css`.
+- **Pannello Aumyr**: si apre da *Impostazioni → Pannello Aumyr* oppure dal pulsante in fondo alla barra dei compendi.
+  - Lingua dei contenuti, indipendente dall'interfaccia. Il default è la lingua del GM al primo avvio.
+  - Opzione "mostra solo questa lingua", che nasconde i compendi delle altre lingue.
+  - Import di diari, mappe, oggetti e PNG nella cartella "Aumyr" mantenendo gli ID.
+  - Tabella dei contenuti già presenti nel mondo, con il pulsante "Converti in…". Il cambio lingua è un re-import che sostituisce i documenti, conserva i permessi e lascia valide le note.
+- **Foglio diario `AumyrJournalSheet`**, assegnato in automatico ai diari generati:
+  - Asul solo per i titoli nel testo delle pagine, mai per l'interfaccia di Foundry;
+  - colore del brand e banner di regione flottante a destra;
+  - stile per i blocchi `::: warning` e `::: details`.
+- Categoria **Panoramica / Overview / Aperçu** in testa: Foundry metteva in fondo le pagine senza categoria.
+- API: `game.modules.get("foundryvtt-aumyr-it").api` espone `openPanel()`, `importContent(kinds, lang)` e `switchLanguage(lang)`.
+- Verificato in Foundry: import IT (57 documenti, 178 note su 178), conversione in EN (nomi, categorie, cartelle e mappa EN, nessun duplicato), visibilità per lingua e stile. Poi ho eliminato dal mondo quello che avevo importato.
+- Non ancora visto in Foundry: la categoria Panoramica, aggiunta dopo l'ultimo riavvio (il JSON generato è corretto).
+
 ## 1. Situazione attuale
 
 **Il modulo**

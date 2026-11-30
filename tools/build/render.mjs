@@ -99,6 +99,7 @@ export function createRenderer(hooks) {
   md.renderer.rules.image = (tokens, idx, options, env, self) => {
     const t = tokens[idx];
     t.attrSet("src", hooks.image(t.attrGet("src")));
+    if ( /^banner$/i.test(t.content) ) t.attrJoin("class", "aumyr-banner");
     return defaultImage(tokens, idx, options, env, self);
   };
 

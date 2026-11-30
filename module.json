@@ -187,5 +187,8 @@
         "aumyr-npcs"
       ]
     }
+  ],
+  "styles": [
+    "styles/aumyr.css"
   ]
 }

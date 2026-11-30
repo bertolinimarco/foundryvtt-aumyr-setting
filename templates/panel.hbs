@@ -1,0 +1,61 @@
+<section class="aumyr-panel-body">
+  <header class="aumyr-panel-header">
+    <img src="modules/{{module.id}}/assets/logo-aumyr.svg" alt="Aumyr">
+    <p>{{localize "AUMYR.Panel.Intro"}} <a href="https://www.aumyr.world" target="_blank" rel="noopener">aumyr.world</a></p>
+  </header>
+
+  <fieldset>
+    <legend>{{localize "AUMYR.Panel.Language.Legend"}}</legend>
+    <div class="form-group">
+      <label for="aumyr-content-language">{{localize "AUMYR.Panel.Language.Label"}}</label>
+      <div class="form-fields">
+        <select id="aumyr-content-language" name="contentLanguage">
+          {{#each languages}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+        </select>
+      </div>
+      <p class="hint">{{localize "AUMYR.Panel.Language.Hint"}}</p>
+    </div>
+    <div class="form-group">
+      <label for="aumyr-hide">{{localize "AUMYR.Panel.Hide.Label"}}</label>
+      <div class="form-fields">
+        <input type="checkbox" id="aumyr-hide" name="hideOtherLanguages" {{#if hideOtherLanguages}}checked{{/if}}>
+      </div>
+      <p class="hint">{{localize "AUMYR.Panel.Hide.Hint"}}</p>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>{{localize "AUMYR.Panel.Import.Legend"}} ({{languageLabel}})</legend>
+    <p class="hint">{{localize "AUMYR.Panel.Import.Hint"}}</p>
+    {{#each kinds}}
+    <div class="form-group">
+      <label for="aumyr-kind-{{id}}">{{label}}{{#if available}} <span class="aumyr-count">{{count}}</span>{{/if}}</label>
+      <div class="form-fields">
+        <input type="checkbox" id="aumyr-kind-{{id}}" name="kind.{{id}}" {{#if checked}}checked{{/if}} {{#unless available}}disabled{{/unless}}>
+      </div>
+      {{#unless available}}<p class="hint">{{localize "AUMYR.Panel.Kinds.Unavailable"}}</p>{{/unless}}
+    </div>
+    {{/each}}
+    <button type="button" data-action="import"><i class="fa-solid fa-file-import"></i> {{localize "AUMYR.Panel.Import.Button"}}</button>
+  </fieldset>
+
+  {{#if imported.length}}
+  <fieldset>
+    <legend>{{localize "AUMYR.Panel.Imported.Legend"}}</legend>
+    <table class="aumyr-imported">
+      <thead><tr><th></th><th>{{localize "AUMYR.Panel.Kinds.Lore"}}</th><th>{{localize "AUMYR.Panel.Kinds.Maps"}}</th></tr></thead>
+      <tbody>
+        {{#each imported}}
+        <tr class="{{#if current}}current{{/if}}"><td>{{label}}</td><td>{{lore}}</td><td>{{maps}}</td></tr>
+        {{/each}}
+      </tbody>
+    </table>
+    {{#if needsSwitch}}
+    <p class="hint">{{localize "AUMYR.Panel.Switch.Hint"}}</p>
+    <button type="button" data-action="switch"><i class="fa-solid fa-language"></i> {{localize "AUMYR.Panel.Switch.Button"}} {{languageLabel}}</button>
+    {{/if}}
+  </fieldset>
+  {{/if}}
+
+  <footer class="aumyr-panel-footer">v{{module.version}}</footer>
+</section>

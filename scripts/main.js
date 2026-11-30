@@ -1,13 +1,48 @@
-// Minimal bootstrap. Ensures i18n dictionaries are loaded and exposes a helper.
+import { MODULE_ID, registerSettings, initDefaultLanguage, contentLanguage, packLanguage } from "./settings.js";
+import { AumyrPanel } from "./panel.js";
+import { AumyrJournalSheet } from "./sheet.js";
+import { importContent, switchLanguage } from "./importer.js";
+
 Hooks.once("init", () => {
-  console.log("Aumyr | init");
+  registerSettings();
+  game.settings.registerMenu(MODULE_ID, "panel", {
+    name: "AUMYR.Panel.Title",
+    label: "AUMYR.Panel.Open",
+    hint: "AUMYR.Panel.Hint",
+    icon: "fa-solid fa-book-atlas",
+    type: AumyrPanel,
+    restricted: true
+  });
+  foundry.applications.apps.DocumentSheetConfig.registerSheet(JournalEntry, MODULE_ID, AumyrJournalSheet, {
+    label: "AUMYR.Sheet.Label",
+    makeDefault: false
+  });
+  game.modules.get(MODULE_ID).api = {
+    openPanel: () => new AumyrPanel().render({ force: true }),
+    importContent,
+    switchLanguage
+  };
 });
 
-/**
- * Localize helper: game.i18n.localize with safe fallback.
- * @param {string} key
- * @returns {string}
- */
-export function t(key) {
-  return game.i18n.localize(key) ?? key;
-}
+Hooks.once("ready", initDefaultLanguage);
+
+/** Compendium sidebar: hide the compendiums of the other content languages, add the panel button */
+Hooks.on("renderCompendiumDirectory", (app, html) => {
+  const hide = game.settings.get(MODULE_ID, "hideOtherLanguages");
+  const lang = contentLanguage();
+  for ( const el of html.querySelectorAll("[data-pack]") ) {
+    const pack = game.packs.get(el.dataset.pack);
+    if ( pack?.metadata.packageName !== MODULE_ID ) continue;
+    const packLang = packLanguage(pack);
+    // A class, not style.display: the sidebar search filter rewrites inline display after render
+    el.classList.toggle("aumyr-hidden-pack", hide && !!packLang && (packLang !== lang));
+  }
+  if ( game.user.isGM && !html.querySelector(".aumyr-open-panel") ) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "aumyr-open-panel";
+    button.innerHTML = `<i class="fa-solid fa-book-atlas"></i> ${game.i18n.localize("AUMYR.Panel.Title")}`;
+    button.addEventListener("click", () => new AumyrPanel().render({ force: true }));
+    (html.querySelector(".directory-footer") ?? html.querySelector(".directory-header") ?? html).append(button);
+  }
+});

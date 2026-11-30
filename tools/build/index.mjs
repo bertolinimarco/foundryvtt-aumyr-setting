@@ -186,13 +186,18 @@ for ( const lang of languages ) {
       _id: plan.categoryIds[i], name: nodeAt(tree, [i]).text, sort: (n + 1) * 1000, flags: {},
       _key: `!journal.categories!${e}.${plan.categoryIds[i]}`
     }));
+    // Foundry lists uncategorized pages last: when a journal has categories, the overview page and
+    // the other pages without a category go into a first "Overview" category
+    const overviewId = categories.length ? ids.other(`${plan.key}@_overview`) : null;
+    if ( overviewId ) categories.unshift({ _id: overviewId, name: i18n["AUMYR.Category.Overview"] ?? "Overview",
+      sort: 0, flags: {}, _key: `!journal.categories!${e}.${overviewId}` });
     const pages = plan.pages.map((refPage, p) => ({
       _id: plan.pageIds[p],
       name: nodeAt(sources[p].tree, sources[p].page.main).text,
       type: "text",
       title: { show: true, level: 1 },
       text: { content: renderer.render(pageMarkdown(sources[p].tree, sources[p].page)), format: 1 },
-      category: refPage.category === null ? null : plan.categoryIds[refPage.category],
+      category: refPage.category === null ? overviewId : plan.categoryIds[refPage.category],
       sort: (p + 1) * 1000,
       ownership: { default: -1 },
       flags: sources[p].fallback ? { [C.MODULE_ID]: { fallback: C.REFERENCE.lang } } : {},
@@ -202,7 +207,7 @@ for ( const lang of languages ) {
     docs.push({
       _id: e, name: tree.text, folder: folderIds[plan.cfg.folder] ?? null, sort: plan.sort,
       categories, pages, ownership: { default: 0 },
-      flags: { [C.MODULE_ID]: { source: plan.cfg.source, lang: lang.lang } },
+      flags: { core: { sheetClass: `${C.MODULE_ID}.AumyrJournalSheet` }, [C.MODULE_ID]: { source: plan.cfg.source, lang: lang.lang } },
       ...stats, _key: `!journal!${e}`
     });
   }

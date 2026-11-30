@@ -1,0 +1,71 @@
+import { MODULE_ID } from "./settings.js";
+
+/**
+ * What can be imported. Language-specific kinds have one compendium per language
+ * (aumyr-<kind>-<lang>), the others a single one (aumyr-<kind>) bound to a game system.
+ */
+export const KINDS = {
+  lore: { perLanguage: true, label: "AUMYR.Panel.Kinds.Lore" },
+  maps: { perLanguage: true, label: "AUMYR.Panel.Kinds.Maps" },
+  items: { perLanguage: false, label: "AUMYR.Panel.Kinds.Items" },
+  npcs: { perLanguage: false, label: "AUMYR.Panel.Kinds.NPCs" }
+};
+
+/** @returns {CompendiumCollection|undefined} the compendium of a kind (undefined if not usable here) */
+export function packFor(kind, lang) {
+  const name = KINDS[kind].perLanguage ? `aumyr-${kind}-${lang}` : `aumyr-${kind}`;
+  return game.packs.get(`${MODULE_ID}.${name}`);
+}
+
+/** The "Aumyr" root folder of the world for a document type (created on first import) */
+async function rootFolder(type) {
+  const existing = game.folders.find(f => (f.type === type) && f.getFlag(MODULE_ID, "root"));
+  if ( existing ) return existing;
+  return Folder.implementation.create({ name: "Aumyr", type, flags: { [MODULE_ID]: { root: true } } });
+}
+
+/**
+ * Import compendiums into the world keeping their ids, so map notes and links between
+ * journals keep working. Documents that already exist are replaced (ownership is preserved):
+ * this is also how the language of imported contents is switched.
+ * @param {string[]} kinds
+ * @param {string} lang
+ */
+export async function importContent(kinds, lang) {
+  let count = 0;
+  for ( const kind of kinds ) {
+    const pack = packFor(kind, lang);
+    if ( !pack ) continue;
+    const folder = await rootFolder(pack.documentName);
+    const created = await pack.importAll({ folderId: folder.id, keepId: true, keepEmbeddedIds: true });
+    count += created.length;
+    // Folders that already existed keep their old name: align them with this language
+    const renames = pack.folders.filter(f => game.folders.get(f.id) && (game.folders.get(f.id).name !== f.name))
+      .map(f => ({ _id: f.id, name: f.name }));
+    if ( renames.length ) await Folder.implementation.updateDocuments(renames);
+  }
+  return count;
+}
+
+/** World documents imported from this module, grouped by language: { it: { lore: 21, maps: 5 }, … } */
+export function importedContent() {
+  const out = {};
+  const add = (doc, kind) => {
+    const lang = doc.getFlag(MODULE_ID, "lang");
+    if ( !lang ) return;
+    out[lang] ??= { lore: 0, maps: 0 };
+    out[lang][kind]++;
+  };
+  for ( const j of game.journal ) add(j, "lore");
+  for ( const s of game.scenes ) add(s, "maps");
+  return out;
+}
+
+/** Re-import in `lang` every language-specific kind that is already in the world */
+export async function switchLanguage(lang) {
+  const kinds = new Set();
+  for ( const counts of Object.values(importedContent()) ) {
+    for ( const [kind, n] of Object.entries(counts) ) if ( n ) kinds.add(kind);
+  }
+  return importContent([...kinds], lang);
+}

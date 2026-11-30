@@ -1,0 +1,143 @@
+/* Aumyr – journal sheet and control panel. Fonts: Asul (SIL Open Font License). */
+
+@font-face {
+  font-family: "Asul";
+  src: url("../assets/fonts/Asul-Regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Asul";
+  src: url("../assets/fonts/Asul-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+.aumyr-journal,
+.aumyr-panel {
+  --aumyr-brand: #775200;
+  --aumyr-brand-soft: rgb(119 82 0 / 10%);
+  --aumyr-font: "Asul", var(--font-h1, serif);
+}
+.theme-dark .aumyr-journal,
+.aumyr-journal.theme-dark,
+.theme-dark .aumyr-panel,
+.aumyr-panel.theme-dark {
+  --aumyr-brand: #d39a22;
+  --aumyr-brand-soft: rgb(211 154 34 / 12%);
+}
+
+/* Journal ------------------------------------------------------------------------------- */
+
+/* Asul only for the content of the pages, never for Foundry's interface */
+.aumyr-journal .journal-entry-page :is(h1, h2, h3, h4, h5) {
+  font-family: var(--aumyr-font);
+}
+.aumyr-journal .journal-entry-page :is(h1, h2, h3, h4) {
+  color: var(--aumyr-brand);
+  border: none;
+}
+.aumyr-journal .journal-entry-page h1 {
+  font-size: 2.2em;
+  margin-bottom: 0.4em;
+}
+.aumyr-journal .journal-entry-page h2 {
+  font-size: 1.5em;
+  margin-top: 1.2em;
+  padding-bottom: 0.15em;
+  border-bottom: 1px solid var(--aumyr-brand);
+}
+.aumyr-journal .journal-entry-page h3 { font-size: 1.25em; margin-top: 1em; }
+.aumyr-journal .journal-entry-page h4 { font-size: 1.1em; margin-top: 0.8em; }
+
+.aumyr-journal .journal-entry-page p,
+.aumyr-journal .journal-entry-page li {
+  line-height: 1.55;
+}
+.aumyr-journal .journal-entry-page li strong:first-child {
+  color: var(--aumyr-brand);
+}
+
+.aumyr-journal .journal-entry-page img {
+  border: none;
+  border-radius: 6px;
+  max-width: 100%;
+  height: auto;
+}
+/* Region banners are vertical flags: float them beside the introduction */
+.aumyr-journal .journal-entry-page img.aumyr-banner {
+  float: right;
+  width: 150px;
+  margin: 0 0 1em 1.5em;
+  border-radius: 0;
+  filter: drop-shadow(0 4px 8px rgb(0 0 0 / 40%));
+}
+.aumyr-journal .journal-entry-page h2 { overflow: hidden; } /* border stops beside the banner */
+
+.aumyr-journal .aumyr-callout {
+  margin: 1em 0;
+  padding: 0.6em 1em;
+  border-left: 4px solid var(--aumyr-brand);
+  border-radius: 0 6px 6px 0;
+  background: var(--aumyr-brand-soft);
+}
+.aumyr-journal .aumyr-callout-title {
+  font-weight: 700;
+  margin: 0 0 0.3em;
+}
+.aumyr-journal .aumyr-callout-danger,
+.aumyr-journal .aumyr-callout-warning { border-left-color: #b4572a; }
+
+.aumyr-journal details.aumyr-details {
+  margin: 0.8em 0;
+  padding: 0.4em 0.8em;
+  border: 1px solid var(--aumyr-brand-soft);
+  border-radius: 6px;
+  background: var(--aumyr-brand-soft);
+}
+.aumyr-journal details.aumyr-details > summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--aumyr-brand);
+}
+
+/* Control panel ------------------------------------------------------------------------- */
+
+.aumyr-panel .aumyr-panel-header {
+  display: flex;
+  gap: 0.8em;
+  align-items: center;
+  margin-bottom: 0.5em;
+}
+.aumyr-panel .aumyr-panel-header img {
+  width: 56px;
+  height: 56px;
+  border: none;
+  flex: none;
+  padding: 5px;
+  border-radius: 50%;
+  background: #f3ead8;
+}
+.aumyr-panel .aumyr-panel-header p { margin: 0; }
+.aumyr-panel legend { color: var(--aumyr-brand); }
+.aumyr-panel .aumyr-count {
+  font-size: 0.85em;
+  opacity: 0.7;
+}
+.aumyr-panel .aumyr-count::before { content: "· "; }
+.aumyr-panel table.aumyr-imported { margin: 0.3em 0 0.6em; }
+.aumyr-panel table.aumyr-imported tr.current td:first-child { font-weight: 700; color: var(--aumyr-brand); }
+.aumyr-panel .aumyr-panel-footer {
+  text-align: right;
+  font-size: 0.8em;
+  opacity: 0.6;
+}
+
+/* Compendium sidebar */
+.directory-item.aumyr-hidden-pack {
+  display: none !important;
+}
+.aumyr-open-panel {
+  margin: 4px 0;
+  width: 100%;
+}
