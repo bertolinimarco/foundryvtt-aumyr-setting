@@ -212,7 +212,7 @@ Si apre da *Impostazioni → Aumyr → Pannello* (`game.settings.registerMenu` +
 | 4 | **Multilingua**: EN e FR dal sito, allineamento, report traduzioni, scene per lingua (mappa con etichette IT o EN) | 3 lingue |
 | 5 | **Codice del modulo**: pannello, visibilità, import, cambio lingua, foglio diario e CSS | esperienza completa |
 | 6 | **Indipendenza da dnd5e**: manifest e test in `fantastic-depths` | attivabile ovunque |
-| 7 | **Release**: GitHub Action su tag (checkout dei due repo, build, zip, release), pubblicazione sull'API pacchetti Foundry, versione `2.0.0` | release con un tag |
+| 7 | **Release**: GitHub Action su tag (checkout dei due repo, build, zip, release), pubblicazione sull'API pacchetti Foundry, versione `2.0.0`. Errore se `content/ids.json` non è committato, `npm run pull` per singolo compendio, voci dei compendi nel `module.json` generate dalle lingue, commit del sito annotato nelle note di release, ultima 1.x di avviso su `foundryvtt-aumyr-it`. **`CLAUDE.md`** con i flussi di lavoro: testi dal sito, mappe, oggetti e PNG da Foundry, nuova lingua, release, regole su ID e rinomine | release con un tag, flussi documentati |
 | 8 | **Contenuti nuovi**: società, cronologia, figure, almanacco. Adventure per lingua, README e cover | modulo completo |
 
 Ogni fase lascia il modulo funzionante. Le fasi 5, 6 e 7 si possono fare in parallelo una volta chiusa la 3.
