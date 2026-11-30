@@ -26,7 +26,7 @@ sources:
 
 # Documents described somewhere else (Italian document name → Italian heading in a file)
 describedBy:
-  Marchio: { section: "society/README.md", heading: "Il Marchio" }
+  Il Marchio: { section: "society/README.md", heading: "Il Marchio" }
   Nativo: { link: "society/README.md", heading: "Nativi", names: { it: Nativo, en: Native, fr: Natif } }
 
 # Folder names per language (folder id → names)
@@ -40,6 +40,12 @@ folders:
   PjEPAItUtRXQSEqC: { it: Creature, en: Creatures, fr: Créatures }
   peQR2zSAYggr5lUa: { it: Esterni, en: Outsiders, fr: Extérieurs }
   5m4LZFiMlly25LrZ: { it: Mostri, en: Monsters, fr: Monstres }
+  fwBaXbElxVjd2sec: { it: Talenti d'origine, en: Origin Feats, fr: Dons d'origine }
+
+# Items embedded in actors that are copies of compendium items (embedded id: item id):
+# they get the same translated name and description.
+embedded:
+  altusVestiConosc: 9kxwiM7Gz8Xf0q8p   # Vesti della Conoscenza, in Altus' inventory
 
 # Descriptive sheets created automatically for every section of these files that has no sheet
 # yet (no statistics, no activities: mechanics are added later in Foundry and then kept).

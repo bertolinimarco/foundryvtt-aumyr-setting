@@ -1,18 +1,28 @@
 {
-  "folder": "ZIFMLpvb7AvB4bi2",
-  "name": "Dogma",
-  "type": "equipment",
   "_id": "taLCvqwb3x3DBIQF",
+  "name": "Dogma",
   "img": "icons/equipment/shield/Scutum-steel-worn.webp",
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "sort": 0,
+  "type": "equipment",
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/items.md"
+    }
+  },
   "system": {
     "description": {
-      "value": "<p>Scudo Torre. Uno scudo all’apparenza logoro ma intagliato con grande maestria. </p><p>La parte interna è dotata di un meccanismo a catena che consente di fissarlo all’armatura o al guanto d’arme in modo agevole. </p><p>La parte esterna invece è formata da un intaglio a forma di testa di drago, nonché da una serie di cerchi avvolti attorno ad esso scritti in una lingua sconosciuta. Genera campo di antimagia che protegge una persona in più oltre al portatore. Rende chi lo brandisce immune dal soffio dei draghi e da condizionamenti mentali, sonno e paura.</p><h3></h3>",
+      "value": "<p>Scudo Torre. Uno scudo all’apparenza logoro ma intagliato con grande maestria. La parte interna è dotata di un meccanismo a catena che consente di fissarlo all’armatura o al guanto d’arme in modo agevole. La parte esterna invece è formata da un intaglio a forma di testa di drago, nonché da una serie di cerchi avvolti attorno ad esso scritti in una lingua sconosciuta. Genera campo di antimagia che protegge una persona in più oltre al portatore. Rende chi lo brandisce immune dal soffio dei draghi e da condizionamenti mentali, sonno e paura.</p>",
       "chat": ""
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
+      "custom": "",
+      "rules": "2024",
+      "revision": 1,
+      "book": "Aumyr",
+      "page": "",
+      "license": ""
     },
     "identified": true,
     "unidentified": {
@@ -28,7 +38,7 @@
       "value": 0,
       "denomination": "gp"
     },
-    "attunement": "",
+    "attunement": "required",
     "attuned": false,
     "equipped": false,
     "cover": null,
@@ -38,7 +48,7 @@
       "recovery": []
     },
     "armor": {
-      "value": null,
+      "value": 2,
       "dex": null
     },
     "hp": {
@@ -63,29 +73,176 @@
     "strength": null,
     "proficient": null,
     "identifier": "dogma",
-    "activities": {},
-    "rarities": [],
+    "activities": {
+      "Ql5Hmwg4fb4pTAOK": {
+        "_id": "Ql5Hmwg4fb4pTAOK",
+        "type": "cast",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplAntimagicF",
+          "challenge": {
+            "override": false
+          },
+          "spellbook": false,
+          "properties": []
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "rarities": [
+      "legendary"
+    ],
     "crew": {
       "value": []
     }
   },
-  "effects": [],
-  "sort": 0,
+  "effects": [
+    {
+      "_id": "WuGYdcjx7qaLo4tY",
+      "name": "Dogma",
+      "transfer": true,
+      "disabled": false,
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.ci.value",
+            "value": "charmed",
+            "type": "add",
+            "phase": "initial",
+            "priority": null,
+            "_id": "3s7AE2oKSORmPewf",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.ci.value",
+            "value": "frightened",
+            "type": "add",
+            "phase": "initial",
+            "priority": null,
+            "_id": "4ZfE3FVwwg2gnGMl",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796051178355,
+        "modifiedTime": 1796051178355,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!taLCvqwb3x3DBIQF.WuGYdcjx7qaLo4tY"
+    }
+  ],
   "ownership": {
     "default": 0,
-    "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
   "_stats": {
-    "compendiumSource": null,
-    "duplicateSource": null,
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796045009577,
-    "modifiedTime": 1796045009577,
+    "createdTime": 1796051178355,
+    "modifiedTime": 1796051208044,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
     "exportSource": null
   },
   "_key": "!items!taLCvqwb3x3DBIQF"

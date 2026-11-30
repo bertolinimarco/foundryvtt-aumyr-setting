@@ -1,0 +1,131 @@
+# Texts that are not on the website, English (key = document id in src/dnd5e). See it.yml.
+
+documents:
+  # Items --------------------------------------------------------------------------------------
+  CFe3Xcg56tUh39Py:   # Askarian Staff
+    rules: |
+      Indestructible. **Light**: closed, one tip sheds bright light in a 20-foot radius and dim light for an additional 20 feet until you put it out. **Extending Staff**: open, it extends up to 10 feet and works as a pole.
+    activities: { I0QsoTyeTNEe8msz: Light, CPrVW90fZHmIVkTn: Extending Staff }
+  aWuhFnijG5tvJBZl:   # Chalice of Melian
+    rules: |
+      **Holy Water**: as an action the Chalice fills with holy water (one flask), at will. It sheds bright light in a 30-foot radius and dim light for an additional 30 feet. *Raise Dead* can be used once per week (recharge the use manually) and only on a body that has been dead for no longer than one day. For a devotee of Melian it is a holy symbol. If desecrated with a sacrilegious ritual, its powers are reversed: the DM decides.
+    activities: { sAkabgs3js0YCinl: Holy Water }
+  taLCvqwb3x3DBIQF:   # Dogma
+    rules: |
+      You can't be put to sleep by magic. You take no damage from a dragon's Breath Weapon. The *Antimagic Field* is centered on you but protects only you and one creature of your choice within 5 feet.
+    effects: { WuGYdcjx7qaLo4tY: Dogma }
+  PUaiHLkCtvecPKkK:   # Mirror Fragments
+    rules: |
+      Touching a reflective surface with a fragment turns it into a portal to the Inverse Plane (*Plane Shift*, to that plane only); the fragment is consumed. Whoever returns from the Inverse Plane makes a DC 15 Wisdom saving throw: on a failure, they suffer a short-term madness.
+    activities: { dtvAEwIpb5dAbWxA: Return from the Inverse Plane }
+  BlCWE9C2PKxSENyS:   # Gloves of Creation
+    rules: |
+      *Mending* at will; *Stone Shape* and *Fabricate* once each per dawn.
+  NI0l6TPjPRlv2PBF:   # Blade of the Deep Night
+    rules: |
+      On a critical hit against a mortal creature (not a Construct, Undead, Fiend, or Celestial), the creature dies instantly.
+  pFDGrIb3jgvEE7GR:   # Death Lantern
+    rules: |
+      **Cursed.** Lit (an action, once per dawn), for 10 minutes it sheds green light in a 30-foot radius: in the light you see invisible and ethereal creatures (*See Invisibility*), illusions are revealed, secret doors become visible and objects are identified (*Identify*). **Each time it is lit, a creature within 30 feet chosen by the DM dies.** Used as a focus for necromancy spells, their DC increases by 1.
+  SWGZmdmHfZAI0wzy:   # Eternal Light
+    rules: |
+      No ammunition needed: the bow shoots arrows of light that vanish after the hit. Against Undead and Fiends it deals an extra 2d6 Radiant damage. In darkness it sheds dim red light in a 10-foot radius.
+    activities: { dkzYOSdqVE0af8Xz: Against Undead and Fiends }
+  vFQdqXxhyPDXj6ps:   # Savas Mantle
+    rules: |
+      Advantage on Dexterity (Stealth) checks in natural environments. You understand and speak all languages (as *Tongues*, permanent).
+  LFKBOB4bFDms7ts7:   # Flamebiter
+    rules: |
+      As a Bonus Action you ignite or extinguish the flame. While lit, it deals an extra 2d6 Fire damage on each hit (**Flame** activity) and sheds bright light in a 40-foot radius and dim light for an additional 40 feet. Weapons forged or repaired with the maul become magical: the DM decides.
+    activities: { X4NHQb7uJl1ix3Kj: Flame }
+  3ppYH4WQf4OoIFSV:   # Obsidian Skull
+    rules: |
+      Indestructible. One question per day about the future, from anyone and in any language (*Divination* without components): the answer is cryptic but always true.
+  9kxwiM7Gz8Xf0q8p:   # Vests of Knowledge
+    rules: |
+      Only a spellcaster can attune to them. The +2 bonus to AC applies only while you wear no armor. You can ignore the Material components without a cost of your spells.
+    effects: { f0o3Rb56bK71IqFl: Vests of Knowledge }
+  zGwiK0tndVPfIqnP:   # Native
+    effects: { nUk7ZkAhoH8NoRHr: Language of the Ancients }
+
+  # Origin feats -------------------------------------------------------------------------------
+  FFadb62u9aElYwpn:
+    name: Archives of the Council
+    description: |
+      *Adepts have access to the libraries and the network of the oldest organization in the world.*
+
+      **Methodical Study.** When you make an Intelligence (Arcana, History, or Investigation) check, you can add 1d4 to the result. You can do this a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+
+      **Council Network.** In the Council's seats you find free modest lodging and access to the libraries.
+    activities: { D95qkyCiyh5wFmFK: Methodical Study }
+  FMD97DOFHgdHBvjo:
+    name: Voice of the Circle
+    description: |
+      *Adepts of the Primordial Faith listen to Nature, and Nature listens to them.*
+
+      You know the *Druidcraft* cantrip. You can also cast *Speak with Animals* once without expending a spell slot, and you regain the ability to do so when you finish a Long Rest; you can also cast it using your spell slots. Wisdom is your spellcasting ability for these spells.
+  DTIpIBs6Ut7LDnRK:
+    name: Occult Hunter's Mark
+    description: |
+      *Occult Hunters have sworn to destroy whatever should not cross the veil.*
+
+      **Mark.** As a Bonus Action, you mark an Undead or a Fiend you can see within 30 feet for 1 minute. The first time on each of your turns that you hit it with an attack, you deal an extra 1d4 Radiant damage. You can do this a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+
+      **Lore of the Veil.** You have Advantage on Intelligence (Religion) checks to recall information about Undead, Fiends, and cults.
+    activities: { ppzEepBBmec3DuFp: Mark, 42mF6AwBK2aJP5cq: Mark Damage }
+  nW5w5k8vDpSWeVdH:
+    name: Explorer's Stride
+    description: |
+      *The Explorers of Dorne cross ruins and extreme lands as others cross a square.*
+
+      You gain a Climb Speed equal to your Speed. You have Advantage on Wisdom (Survival) checks to find your way and avoid getting lost.
+    effects: { A5PHfvXyz8dSA5WA: Explorer's Stride }
+  M2wFU7aH4lThFzCJ:
+    name: Discipline of Hardon
+    description: |
+      *The discipline of the Sons of Hardon keeps them steady where others would flee.*
+
+      You have Advantage on saving throws you make to avoid or end the Frightened condition.
+
+      **Hold the Line.** When an ally within 30 feet who can see or hear you fails a saving throw against the Frightened condition, you can take a Reaction to let them reroll it; they must use the new roll. You can do this a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+    activities: { ZbmdqtCidcBnyFXJ: Hold the Line }
+  dU0W1a5xmzF6Uf7L:
+    name: Eyes of the Wolf
+    description: |
+      *The Guardians of the Frontier watch over the outposts, even at night.*
+
+      You gain Darkvision with a range of 60 feet; if you already have Darkvision, its range increases by 30 feet. You have Advantage on Wisdom (Survival) checks to follow tracks.
+    effects: { SUSQHQJXSoKb14TI: Eyes of the Wolf }
+  zx9eyEZys9tUoZbq:
+    name: Gift of Life
+    description: |
+      *Few are born with the Gift of Life: they heal with a touch and sense evil.*
+
+      **Melian's Touch.** As an action, you touch a creature, which regains Hit Points equal to 1d6 plus your Proficiency Bonus; alternatively, you end the Poisoned condition on it. You can do this a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+
+      **Sense of the Veil.** As an action, until the end of your next turn you know whether there are Undead within 30 feet of you and where they are. You regain this use when you finish a Long Rest.
+    activities: { kv2KIZnGPNpP3udu: Melian's Touch, 1HoO6M2B9ZihkxeT: Sense of the Veil }
+  Cad25mMhwKVmCbfx:
+    name: Builder's Eye
+    description: |
+      *Master Builders know how a structure stands, and how it falls.*
+
+      You have Advantage on Intelligence (Investigation) checks to find secret doors, hidden passages, and traps in walls, floors, and buildings. Your weapon attacks deal double damage to objects and structures.
+  G9NU1es5oO5REW1e:
+    name: Will of Vel-Shar
+    description: |
+      *Reapers hide among courts and armies, and harvest what death leaves behind.*
+
+      **Double Life.** You have a believable second identity, with acquaintances and papers. You have Advantage on Charisma (Deception) checks to hide your faith or your true identity.
+
+      **Harvest.** When a creature you can see within 30 feet drops to 0 Hit Points, you can take a Reaction to gain Temporary Hit Points equal to 1d8 plus your Proficiency Bonus. You regain this use when you finish a Short or Long Rest.
+    activities: { dPeulwqsG7SkgWqM: Harvest }
+  updppyPc5kIWfSJC:
+    name: The Knowledge
+    description: |
+      *The Sages of Gnosis master the Knowledge, a source of powers comparable to those of great spellcasters.*
+
+      You learn one cantrip of your choice from the Cleric, Druid, or Wizard spell list. You can also cast *Identify* once without expending a spell slot, and you regain the ability to do so when you finish a Long Rest; you can also cast it using your spell slots. Intelligence, Wisdom, or Charisma (choose when you gain this feat) is your spellcasting ability for these spells.
+
+      **Language of the Ancients.** You can read, write, and speak Askari, the language of the Ancients. Askari inscriptions reveal themselves only to those who know the language: you see and can read Askari texts and writings that appear to others as mere decorations or remain invisible.
+    effects: { Nngc9Uye3MHc4qIf: Language of the Ancients }

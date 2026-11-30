@@ -1,0 +1,217 @@
+{
+  "_id": "zx9eyEZys9tUoZbq",
+  "name": "Dono della Vita",
+  "img": "icons/magic/life/heart-glowing-red.webp",
+  "type": "feat",
+  "folder": "fwBaXbElxVjd2sec",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": "origin"
+    },
+    "description": {
+      "value": "<p><em>Pochi nascono con il Dono della Vita: curano con il tocco e avvertono il male.</em></p><p><strong>Tocco di Melian.</strong> Con un'azione tocchi una creatura, che recupera punti ferita pari a 1d6 + il tuo bonus di competenza; in alternativa, termini su di lei la condizione Avvelenato. Puoi farlo un numero di volte pari al tuo bonus di competenza e recuperi gli usi spesi con un riposo lungo.</p><p><strong>Senso del velo.</strong> Con un'azione, fino alla fine del tuo prossimo turno sai se entro 9 metri da te ci sono non morti e dove si trovano. Recuperi questo uso con un riposo lungo.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "requirements": "",
+    "activities": {
+      "kv2KIZnGPNpP3udu": {
+        "_id": "kv2KIZnGPNpP3udu",
+        "type": "heal",
+        "name": "Tocco di Melian",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "range": {
+          "units": "touch",
+          "override": false
+        },
+        "healing": {
+          "number": 1,
+          "denomination": 6,
+          "bonus": "@prof",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false
+          },
+          "modifiers": [],
+          "scaling": {
+            "number": 1
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "1HoO6M2B9ZihkxeT": {
+        "_id": "1HoO6M2B9ZihkxeT",
+        "type": "utility",
+        "name": "Senso del velo",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "dono-della-vita",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796051244590,
+    "modifiedTime": 1796051244592,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!zx9eyEZys9tUoZbq"
+}

@@ -1,0 +1,144 @@
+{
+  "_id": "G9NU1es5oO5REW1e",
+  "name": "Volere di Vel-Shar",
+  "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+  "type": "feat",
+  "folder": "fwBaXbElxVjd2sec",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": "origin"
+    },
+    "description": {
+      "value": "<p><em>I Mietitori si nascondono tra corti ed eserciti, e raccolgono ciò che la morte lascia.</em></p><p><strong>Doppia vita.</strong> Hai una seconda identità credibile, con conoscenze e documenti. Hai vantaggio alle prove di Carisma (Inganno) per nascondere la tua fede o la tua vera identità.</p><p><strong>Raccolto.</strong> Quando una creatura che puoi vedere entro 9 metri scende a 0 punti ferita, puoi usare la tua reazione per ottenere punti ferita temporanei pari a 1d8 + il tuo bonus di competenza. Recuperi questo uso con un riposo breve o lungo.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "requirements": "",
+    "activities": {
+      "dPeulwqsG7SkgWqM": {
+        "_id": "dPeulwqsG7SkgWqM",
+        "type": "heal",
+        "name": "Raccolto",
+        "activation": {
+          "type": "reaction",
+          "override": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "sr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "healing": {
+          "number": 1,
+          "denomination": 8,
+          "bonus": "@prof",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": false
+          },
+          "modifiers": [],
+          "scaling": {
+            "number": 1
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "volere-di-vel-shar",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796051244591,
+    "modifiedTime": 1796051244592,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!G9NU1es5oO5REW1e"
+}

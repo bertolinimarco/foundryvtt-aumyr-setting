@@ -5,18 +5,113 @@
   "_id": "pLwJaU2yN5PriFrb",
   "img": "icons/environment/wilderness/statue-hound-horned.webp",
   "system": {
-    "description": {
-      "value": "<p>In ogni luogo di frontiera alcuni eroi proteggono gli avamposti della civiltà dalle incursioni delle creature delle terre selvagge. Costoro spesso fanno parte di un’organizzazione conosciuta come Guardia del Lupo. I Guardiani della Frontiera sono guide esperte e avventurieri tenaci.</p><p>Molti Guardiani sono avventurieri o protettori di un piccolo villaggio. Le loro abilità sono molto richieste nei luoghi di frontiera e in tutti quelli dove lo sguardo della Confraternita non riesce ad arrivare. Alcuni di essi sono membri della Guardia del Lupo. </p><p>Fare carriera all’interno dell’organizzazione è una strada in salita ma ricca di opportunità: grandi tesori, combattimenti in villaggi all’estremo del mondo, abbattimento di grandi bestie e creature mostruose.</p><h3></h3>",
-      "chat": ""
+    "advancement": {
+      "pK2OIS6HqiV8A0Ui": {
+        "_id": "pK2OIS6HqiV8A0Ui",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "int",
+            "cha"
+          ],
+          "recommendation": null
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "hdKIq7swSxWAcXVt": {
+        "_id": "hdKIq7swSxWAcXVt",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:sur",
+            "skills:prc",
+            "tool:art:leatherworker"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "ZNsDAqene8ENk5kB": {
+        "_id": "ZNsDAqene8ENk5kB",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.dU0W1a5xmzF6Uf7L",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "dTJQugxcIX72VQf2": {
+        "_id": "dTJQugxcIX72VQf2",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      }
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
       "revision": 1
     },
-    "startingEquipment": [],
+    "description": {
+      "value": "",
+      "chat": ""
+    },
     "identifier": "guardiano-della-frontiera",
-    "advancement": {}
+    "startingEquipment": []
   },
   "effects": [],
   "sort": 0,
@@ -25,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -33,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009562,
-    "modifiedTime": 1796045009562,
+    "modifiedTime": 1796051296494,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

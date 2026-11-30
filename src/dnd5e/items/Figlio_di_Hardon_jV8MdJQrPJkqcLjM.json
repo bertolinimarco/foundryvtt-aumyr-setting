@@ -5,18 +5,113 @@
   "_id": "jV8MdJQrPJkqcLjM",
   "img": "icons/environment/people/cavalry-heavy.webp",
   "system": {
-    "description": {
-      "value": "<p>Chiunque può diventare un Figlio di Hardon. Questi guerrieri fieri e spavaldi sono tra i combattenti più temuti di Aumyr. Molti di loro divengono Strateghi al servizio di corti e governi. Altri intraprendono la carriera di avventuriero, per trovare dietro l’angolo sfide sempre nuove e avvincenti.</p><p>Divenire un membro dei Figli di Hardon viene considerato un onore per molti guerrieri. La loro disciplina permette di essere sempre pronti all’azione e tenaci in parecchie situazioni dove altri sarebbero pronti a fuggire.Nel corso della storia molti appartenenti a questa organizzazione ne hanno sfruttato il sapere tattico e strategico, radunando eserciti per cercare di conquistarsi un ruolo all’interno della gerarchia militare della Confraternita. </p><p>Oggi i Figli di Hardon hanno spostato gran parte delle loro attività collettive a favore della comunità o di sé stessi. Si ricordano tanti eroi appartenenti ai Figli, così come molti Generali morti in battaglia nel corso dei secoli.</p><h3></h3>",
-      "chat": ""
+    "advancement": {
+      "WXhwziqSYE7Kx0lF": {
+        "_id": "WXhwziqSYE7Kx0lF",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "dex",
+            "wis",
+            "cha"
+          ],
+          "recommendation": null
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "Gq9bCQWZiq6vblPW": {
+        "_id": "Gq9bCQWZiq6vblPW",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:ath",
+            "skills:itm",
+            "tool:game:dice"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "dWC7U1hGm9zjA7aZ": {
+        "_id": "dWC7U1hGm9zjA7aZ",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.M2wFU7aH4lThFzCJ",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "e0xYCsMyGBieeiTr": {
+        "_id": "e0xYCsMyGBieeiTr",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      }
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
       "revision": 1
     },
-    "startingEquipment": [],
+    "description": {
+      "value": "",
+      "chat": ""
+    },
     "identifier": "figlio-di-hardon",
-    "advancement": {}
+    "startingEquipment": []
   },
   "effects": [],
   "sort": 0,
@@ -25,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -33,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009544,
-    "modifiedTime": 1796045009544,
+    "modifiedTime": 1796051296494,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

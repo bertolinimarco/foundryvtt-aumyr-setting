@@ -241,7 +241,10 @@ for ( const lang of languages ) {
   report[lang.lang] = { pages: coverage.pages, translated, fallback: coverage.fallback };
 
   // Game-system compendiums of this language
+  const rulesFile = path.join(C.ROOT, "content/rules", `${lang.lang}.yml`);
+  const rules = YAML.parse(await fs.readFile(rulesFile, "utf8").catch(() => "")) ?? {};
   const systems = await buildSystemPacks({
+    rules: rules.documents ?? {}, i18n,
     config: systemConfig, sources: systemSources, lang, read: readSource, renderer: rendererFor,
     lookup: (file, heading) => linkIndex.get(`${file.toLowerCase()}#${slugify(heading)}`) ?? null,
     stubId: key => ids.other(key),

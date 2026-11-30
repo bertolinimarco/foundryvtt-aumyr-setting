@@ -169,3 +169,16 @@
   margin: 4px 0;
   width: 100%;
 }
+
+/* "Rules" box in item and actor sheets (dnd5e) */
+.aumyr-callout-rules {
+  margin: 0.8em 0 0.2em;
+  padding: 0.5em 0.9em;
+  border-left: 4px solid #775200;
+  border-radius: 0 6px 6px 0;
+  background: rgb(119 82 0 / 10%);
+}
+.aumyr-callout-rules .aumyr-callout-title {
+  margin: 0 0 0.3em;
+  font-weight: 700;
+}

@@ -1,0 +1,131 @@
+# Textes absents du site, en français (clé = id du document dans src/dnd5e). Voir it.yml.
+
+documents:
+  # Objets -------------------------------------------------------------------------------------
+  CFe3Xcg56tUh39Py:   # Bâton d'Askari
+    rules: |
+      Indestructible. **Lumière** : fermé, une extrémité diffuse une lumière vive dans un rayon de 6 mètres et une lumière faible sur 6 mètres de plus, jusqu'à ce que vous l'éteigniez. **Bâton extensible** : ouvert, il s'allonge jusqu'à 3 mètres et s'utilise comme une perche.
+    activities: { I0QsoTyeTNEe8msz: Lumière, CPrVW90fZHmIVkTn: Bâton extensible }
+  aWuhFnijG5tvJBZl:   # Calice de Melian
+    rules: |
+      **Eau bénite** : par une action, le Calice se remplit d'eau bénite (une fiole), à volonté. Il diffuse une lumière vive dans un rayon de 9 mètres et une lumière faible sur 9 mètres de plus. *Raise Dead* peut être utilisé une fois par semaine (rechargez l'utilisation à la main) et seulement sur un corps mort depuis un jour au plus. Pour un fidèle de Melian, c'est un symbole sacré. S'il est profané par un rituel sacrilège, ses pouvoirs s'inversent : le MD décide.
+    activities: { sAkabgs3js0YCinl: Eau bénite }
+  taLCvqwb3x3DBIQF:   # Dogme
+    rules: |
+      Vous ne pouvez pas être endormi par la magie. Vous ne subissez aucun dégât du Souffle d'un dragon. Le champ d'*Antimagic Field* est centré sur vous mais ne protège que vous et une créature de votre choix à 1,5 mètre ou moins.
+    effects: { WuGYdcjx7qaLo4tY: Dogme }
+  PUaiHLkCtvecPKkK:   # Éclats de miroir
+    rules: |
+      Toucher une surface réfléchissante avec un éclat la transforme en portail vers le Plan Inverse (*Plane Shift*, vers ce plan seulement) ; l'éclat est consommé. Quiconque revient du Plan Inverse fait un jet de sauvegarde de Sagesse DD 15 : en cas d'échec, il subit une folie à court terme.
+    activities: { dtvAEwIpb5dAbWxA: Retour du Plan Inverse }
+  BlCWE9C2PKxSENyS:   # Gants de création
+    rules: |
+      *Mending* à volonté ; *Stone Shape* et *Fabricate* une fois chacun par aube.
+  NI0l6TPjPRlv2PBF:   # Lame de la nuit profonde
+    rules: |
+      Sur un coup critique contre une créature mortelle (ni Artificiel, ni Mort-vivant, ni Fiélon, ni Céleste), la créature meurt instantanément.
+  pFDGrIb3jgvEE7GR:   # Lanterne de la mort
+    rules: |
+      **Maudite.** Allumée (une action, une fois par aube), pendant 10 minutes elle diffuse une lumière verte dans un rayon de 9 mètres : dans la lumière vous voyez les créatures invisibles et éthérées (*See Invisibility*), les illusions sont révélées, les portes secrètes deviennent visibles et les objets sont identifiés (*Identify*). **Chaque fois qu'elle est allumée, une créature à 9 mètres ou moins choisie par le MD meurt.** Utilisée comme focaliseur pour les sorts de nécromancie, leur DD augmente de 1.
+  SWGZmdmHfZAI0wzy:   # Lumière éternelle
+    rules: |
+      Pas besoin de munitions : l'arc tire des flèches de lumière qui disparaissent après le coup. Contre les morts-vivants et les fiélons, il inflige 2d6 dégâts radiants supplémentaires. Dans l'obscurité, il diffuse une faible lumière rouge dans un rayon de 3 mètres.
+    activities: { dkzYOSdqVE0af8Xz: Contre morts-vivants et fiélons }
+  vFQdqXxhyPDXj6ps:   # Manteau de Savas
+    rules: |
+      Avantage aux tests de Dextérité (Discrétion) en milieu naturel. Vous comprenez et parlez toutes les langues (comme *Tongues*, permanent).
+  LFKBOB4bFDms7ts7:   # Flamebite
+    rules: |
+      Par une action bonus, vous allumez ou éteignez la flamme. Allumée, elle inflige 2d6 dégâts de feu supplémentaires à chaque coup (activité **Flamme**) et diffuse une lumière vive dans un rayon de 12 mètres et une lumière faible sur 12 mètres de plus. Les armes forgées ou réparées avec le maillet deviennent magiques : le MD décide.
+    activities: { X4NHQb7uJl1ix3Kj: Flamme }
+  3ppYH4WQf4OoIFSV:   # Crâne d'obsidienne
+    rules: |
+      Indestructible. Une question par jour sur l'avenir, de n'importe qui et dans n'importe quelle langue (*Divination* sans composantes) : la réponse est sibylline mais toujours vraie.
+  9kxwiM7Gz8Xf0q8p:   # Vêtements de la connaissance
+    rules: |
+      Seul un lanceur de sorts peut s'y harmoniser. Le bonus de +2 à la CA ne s'applique que si vous ne portez pas d'armure. Vous pouvez ignorer les composantes matérielles sans coût de vos sorts.
+    effects: { f0o3Rb56bK71IqFl: Vêtements de la connaissance }
+  zGwiK0tndVPfIqnP:   # Natif
+    effects: { nUk7ZkAhoH8NoRHr: Langue des Anciens }
+
+  # Dons d'origine -----------------------------------------------------------------------------
+  FFadb62u9aElYwpn:
+    name: Archives de la Confrérie
+    description: |
+      *Les Adeptes ont accès aux bibliothèques et au réseau de la plus ancienne organisation du monde.*
+
+      **Étude méthodique.** Quand vous faites un test d'Intelligence (Arcanes, Histoire ou Investigation), vous pouvez ajouter 1d4 au résultat. Vous pouvez le faire un nombre de fois égal à votre bonus de maîtrise et vous récupérez les utilisations dépensées après un repos long.
+
+      **Réseau de la Confrérie.** Dans les sièges de la Confrérie, vous trouvez un logement modeste gratuit et l'accès aux bibliothèques.
+    activities: { D95qkyCiyh5wFmFK: Étude méthodique }
+  FMD97DOFHgdHBvjo:
+    name: Voix du Cercle
+    description: |
+      *Les adeptes de la Foi primordiale écoutent la Nature, et la Nature les écoute.*
+
+      Vous connaissez le sort mineur *Druidcraft*. Vous pouvez aussi lancer *Speak with Animals* une fois sans dépenser d'emplacement de sort, et vous en récupérez la possibilité après un repos long ; vous pouvez aussi le lancer avec vos emplacements. La Sagesse est votre caractéristique d'incantation pour ces sorts.
+  DTIpIBs6Ut7LDnRK:
+    name: Marque du Chasseur de l'occulte
+    description: |
+      *Les Chasseurs de l'occulte ont juré de détruire ce qui ne devrait pas franchir le voile.*
+
+      **Marque.** Par une action bonus, vous marquez un mort-vivant ou un fiélon que vous voyez à 9 mètres ou moins pendant 1 minute. La première fois à chacun de vos tours que vous le touchez avec une attaque, vous infligez 1d4 dégâts radiants supplémentaires. Vous pouvez le faire un nombre de fois égal à votre bonus de maîtrise et vous récupérez les utilisations dépensées après un repos long.
+
+      **Savoir du voile.** Vous avez l'avantage aux tests d'Intelligence (Religion) pour vous souvenir d'informations sur les morts-vivants, les fiélons et les cultes.
+    activities: { ppzEepBBmec3DuFp: Marque, 42mF6AwBK2aJP5cq: Dégâts de la marque }
+  nW5w5k8vDpSWeVdH:
+    name: Pas de l'Explorateur
+    description: |
+      *Les Explorateurs de Dorne traversent ruines et terres extrêmes comme d'autres traversent une place.*
+
+      Vous obtenez une vitesse d'escalade égale à votre vitesse. Vous avez l'avantage aux tests de Sagesse (Survie) pour vous orienter et ne pas vous perdre.
+    effects: { A5PHfvXyz8dSA5WA: Pas de l'Explorateur }
+  M2wFU7aH4lThFzCJ:
+    name: Discipline de Hardon
+    description: |
+      *La discipline des Fils de Hardon les garde fermes là où d'autres fuiraient.*
+
+      Vous avez l'avantage aux jets de sauvegarde pour éviter ou mettre fin à l'état Effrayé.
+
+      **Tenir la ligne.** Quand un allié à 9 mètres ou moins qui peut vous voir ou vous entendre rate un jet de sauvegarde contre l'état Effrayé, vous pouvez utiliser votre réaction pour lui permettre de le relancer ; il doit utiliser le nouveau résultat. Vous pouvez le faire un nombre de fois égal à votre bonus de maîtrise et vous récupérez les utilisations dépensées après un repos long.
+    activities: { ZbmdqtCidcBnyFXJ: Tenir la ligne }
+  dU0W1a5xmzF6Uf7L:
+    name: Yeux du Loup
+    description: |
+      *Les Gardiens de la Frontière veillent sur les avant-postes, même la nuit.*
+
+      Vous obtenez la vision dans le noir à 18 mètres ; si vous l'avez déjà, sa portée augmente de 9 mètres. Vous avez l'avantage aux tests de Sagesse (Survie) pour suivre des traces.
+    effects: { SUSQHQJXSoKb14TI: Yeux du Loup }
+  zx9eyEZys9tUoZbq:
+    name: Don de Vie
+    description: |
+      *Peu naissent avec le Don de Vie : ils soignent d'un toucher et perçoivent le mal.*
+
+      **Toucher de Melian.** Par une action, vous touchez une créature, qui récupère des points de vie égaux à 1d6 + votre bonus de maîtrise ; vous pouvez aussi mettre fin à l'état Empoisonné sur elle. Vous pouvez le faire un nombre de fois égal à votre bonus de maîtrise et vous récupérez les utilisations dépensées après un repos long.
+
+      **Sens du voile.** Par une action, jusqu'à la fin de votre prochain tour vous savez s'il y a des morts-vivants à 9 mètres ou moins de vous, et où ils se trouvent. Vous récupérez cette utilisation après un repos long.
+    activities: { kv2KIZnGPNpP3udu: Toucher de Melian, 1HoO6M2B9ZihkxeT: Sens du voile }
+  Cad25mMhwKVmCbfx:
+    name: Œil du Bâtisseur
+    description: |
+      *Les Maîtres bâtisseurs savent comment une structure tient debout, et comment elle tombe.*
+
+      Vous avez l'avantage aux tests d'Intelligence (Investigation) pour trouver portes secrètes, passages cachés et pièges dans les murs, les sols et les constructions. Vos attaques avec une arme infligent des dégâts doublés aux objets et aux structures.
+  G9NU1es5oO5REW1e:
+    name: Volonté de Vel-Shar
+    description: |
+      *Les Faucheurs se cachent parmi les cours et les armées, et récoltent ce que la mort laisse derrière elle.*
+
+      **Double vie.** Vous avez une seconde identité crédible, avec des connaissances et des papiers. Vous avez l'avantage aux tests de Charisme (Tromperie) pour cacher votre foi ou votre véritable identité.
+
+      **Récolte.** Quand une créature que vous voyez à 9 mètres ou moins tombe à 0 point de vie, vous pouvez utiliser votre réaction pour obtenir des points de vie temporaires égaux à 1d8 + votre bonus de maîtrise. Vous récupérez cette utilisation après un repos court ou long.
+    activities: { dPeulwqsG7SkgWqM: Récolte }
+  updppyPc5kIWfSJC:
+    name: La Connaissance
+    description: |
+      *Les Sages de Gnosis maîtrisent la Connaissance, source de pouvoirs comparables à ceux des grands lanceurs de sorts.*
+
+      Vous apprenez un sort mineur de votre choix dans la liste de sorts du clerc, du druide ou du magicien. Vous pouvez aussi lancer *Identify* une fois sans dépenser d'emplacement de sort, et vous en récupérez la possibilité après un repos long ; vous pouvez aussi le lancer avec vos emplacements. L'Intelligence, la Sagesse ou le Charisme (à choisir quand vous obtenez ce don) est votre caractéristique d'incantation pour ces sorts.
+
+      **Langue des Anciens.** Vous savez lire, écrire et parler l'askari, la langue des Anciens. Les inscriptions askari ne se révèlent qu'à ceux qui connaissent la langue : vous voyez et pouvez lire des textes et écrits askari qui apparaissent aux autres comme de simples décorations ou restent invisibles.
+    effects: { Nngc9Uye3MHc4qIf: Langue des Anciens }

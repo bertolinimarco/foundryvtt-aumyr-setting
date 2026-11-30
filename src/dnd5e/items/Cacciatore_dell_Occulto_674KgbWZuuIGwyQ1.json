@@ -4,18 +4,113 @@
   "_id": "674KgbWZuuIGwyQ1",
   "img": "icons/environment/settlement/city-night.webp",
   "system": {
-    "description": {
-      "value": "<p>Si tratta di un insieme di avventurieri che ha dedicato la propria vita allo studio dei non morti. Coloro che scelgono la via del Cacciatore dell’Occulto sono spesso chierici, paladini o guerrieri. Svolgono la parte di investigatori e giustizieri, studiando per tutta la vita abitudini e caratteristiche di sette segrete, culti innominabili, orde di zombie, scheletri e altre creature maledette. Molti di loro appartengono alla Fratellanza Rossa, per via dei numerosi obiettivi in comune con questa organizzazione.</p><p>Il tipico Cacciatore dell’Occulto è un avventuriero che ha giurato di scovare e distruggere tutto ciò che non dovrebbe oltrepassare il velo della vita. Durante il Disastro delle Isole dei Morti del 110 EC, migliaia di persone rimasero orfane della propria famiglia o dei propri cari, trucidati da orde di creature infernali. Molti di loro entrarono nell’organizzazione che poi diventò la Fratellanza Rossa, e altri giurarono di distruggere ogni non-morto fino alla fine della loro vita. </p><p>Non è raro vedere anche molti Paladini unire al loro Voto di Vendetta la carriera di Cacciatore e avventuriero itinerante. La maggior parte dei Cacciatori dell’Occulto serve nella Fratellanza Rossa, sempre felice di avere tra i propri ranghi guerrieri specializzati e conoscitori della non-morte. Quelli che si uniscono ai Fratelli bramano di potersi avventurare, un giorno, nella famosa rovina di Gherzul, la Grande Necropoli: un dungeon immenso pieno di creature maledette. </p><p>Alcuni preferiscono offrirsi come mercenari, tentando di guadagnarsi da vivere tra i villaggi e città o cercando vendetta per via di qualche amico, fratello o compagno scomparso. Altri cercano fortuna come esploratori solitari, saccheggiatori di tombe, chierici rinnegati ed eremiti. In tante taverne è possibile sentire racconti di numerosi avventurieri periti tra catacombe dimenticate, circondati nel buio da creature innominabili, ma sono anche molte le storie di eroi leggendari, veri e propri protettori e baluardi di speranza nell’oscurità della non-morte.</p>",
-      "chat": ""
+    "advancement": {
+      "FyPNRTP0uOZ4sACU": {
+        "_id": "FyPNRTP0uOZ4sACU",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "dex",
+            "int",
+            "cha"
+          ],
+          "recommendation": null
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "4jp4AIfOXOm7NIxb": {
+        "_id": "4jp4AIfOXOm7NIxb",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:rel",
+            "skills:inv",
+            "tool:art:alchemist"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "JPg6fR05kOUG3Rvs": {
+        "_id": "JPg6fR05kOUG3Rvs",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.DTIpIBs6Ut7LDnRK",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "JOtKiHmYz5DyXCyQ": {
+        "_id": "JOtKiHmYz5DyXCyQ",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      }
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
       "revision": 1
     },
-    "startingEquipment": [],
-    "identifier": "cacciatore-dellocculto",
-    "advancement": {}
+    "description": {
+      "value": "",
+      "chat": ""
+    },
+    "identifier": "cacciatore-dell-occulto",
+    "startingEquipment": []
   },
   "effects": [],
   "folder": "0QMzw1FmP6jzykb6",
@@ -25,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -33,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009448,
-    "modifiedTime": 1796045009448,
+    "modifiedTime": 1796051296493,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

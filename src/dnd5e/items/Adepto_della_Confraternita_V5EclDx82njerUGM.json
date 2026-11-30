@@ -4,42 +4,113 @@
   "_id": "V5EclDx82njerUGM",
   "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
   "system": {
-    "description": {
-      "value": "<p>Un incantatore ha solitamente molte opzioni per avanzare nel campo delle arti arcane. Può svolgere una vita indipendente o unirsi a qualche avventuriero. Altri decidono di unirsi alla Confraternita, per usufruire di alcuni vantaggi. </p><p>Un Adepto della Confraternita é un personaggio spesso calcolatore e intraprendente. Scalare i ranghi della più antica organizzazione mondiale é un’impresa che pochi riescono a portare a compimento definitivo. Molti di essi decidono di ritagliarsi ruoli minori o di comodità, approfittando della copertura finanziaria e sociale offerta dalla Confraternita.</p><p>Una volta scelti dalla Confraternita, vengono assegnati a una regione e divisi in base alle competenze acquisite nel corso di un periodo di addestramento al Palazzo di Fivestar. Tutti gli Adepti, siano essi volontari o frutto di una selezione preventiva, godono di determinati privilegi dati dal loro rango all’interno della Confraternita. </p><p>Tramite la loro influenza all’interno dell’organizzazione, possono accedere a biblioteche o collezioni private, conoscono l’ubicazione di dungeon segreti o tesori protetti, possono reperire informazioni riguardanti persone, luoghi o interi villaggi e altro ancora. Anche se vengono definiti Adepti della Confraternita, non sempre il loro destino è quello di passare la vita a lavorare per conto della Confraternita stessa. </p><p>Molti di essi scelgono la via dell’avventuriero, per varie ragioni: che vogliano vagare per il mondo alla ricerca di tesori e reliquie perdute, o che semplicemente desiderino approfittare di alcuni loro contatti all’interno dell’organizzazione, la strada di ogni Adepto è misteriosa e ricca di opportunità.</p>",
-      "chat": ""
-    },
-    "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
-    },
-    "startingEquipment": [],
-    "identifier": "adepto-della-confraternita",
     "advancement": {
-      "IByoVE5IahcR52TN": {
-        "_id": "IByoVE5IahcR52TN",
-        "type": "ItemChoice",
+      "wUBj6gJ9egZa6PVa": {
+        "_id": "wUBj6gJ9egZa6PVa",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
         "configuration": {
-          "choices": {},
-          "allowDrops": true,
-          "type": null,
-          "pool": [],
-          "spell": null,
-          "restriction": {
-            "list": [],
-            "school": []
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
           },
-          "sorting": "a"
+          "locked": [
+            "str",
+            "dex",
+            "con"
+          ],
+          "recommendation": null
         },
-        "value": {
-          "added": {},
-          "replaced": {}
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "2dW18k08bJlZlTxF": {
+        "_id": "2dW18k08bJlZlTxF",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:arc",
+            "skills:inv",
+            "tool:art:calligrapher"
+          ],
+          "choices": []
         },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "siShTNR5trx9qCFE": {
+        "_id": "siShTNR5trx9qCFE",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.FFadb62u9aElYwpn",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "fojCeCyf514o5oyK": {
+        "_id": "fojCeCyf514o5oyK",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
         "name": "",
         "flags": {},
         "hint": ""
       }
-    }
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "description": {
+      "value": "",
+      "chat": ""
+    },
+    "identifier": "adepto-della-confraternita",
+    "startingEquipment": []
   },
   "effects": [],
   "folder": "0QMzw1FmP6jzykb6",
@@ -49,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -57,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009527,
-    "modifiedTime": 1796045009527,
+    "modifiedTime": 1796051296494,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

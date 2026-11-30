@@ -1,0 +1,197 @@
+{
+  "_id": "updppyPc5kIWfSJC",
+  "name": "La Conoscenza",
+  "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+  "type": "feat",
+  "folder": "fwBaXbElxVjd2sec",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": "origin"
+    },
+    "description": {
+      "value": "<p><em>I Saggi di Gnosis padroneggiano la Conoscenza, fonte di poteri paragonabili a quelli dei grandi incantatori.</em></p><p>Impari un trucchetto a tua scelta dalle liste del Chierico, del Druido o del Mago. Puoi anche lanciare <em>Identify</em> una volta senza spendere uno slot incantesimo e recuperi questo uso con un riposo lungo; puoi lanciarlo anche usando i tuoi slot. Intelligenza, Saggezza o Carisma (a tua scelta quando ottieni questo talento) è la caratteristica da incantatore per questi incantesimi.</p><p><strong>Lingua degli Antichi.</strong> Sai leggere, scrivere e parlare l'Askari, il linguaggio degli Antichi. Le iscrizioni Askari si rivelano solo a chi conosce la lingua: vedi e puoi leggere testi e scritte Askari che agli altri appaiono come semplici decorazioni o restano invisibili.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "requirements": "",
+    "activities": {
+      "u3bSmZ4BLdx11Oyi": {
+        "_id": "u3bSmZ4BLdx11Oyi",
+        "type": "cast",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplIdentify00",
+          "challenge": {
+            "override": false
+          },
+          "spellbook": true,
+          "properties": []
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "la-conoscenza",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": []
+  },
+  "effects": [
+    {
+      "_id": "Nngc9Uye3MHc4qIf",
+      "name": "Lingua degli Antichi",
+      "transfer": true,
+      "disabled": false,
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.languages.value",
+            "value": "askari",
+            "type": "add",
+            "phase": "initial",
+            "priority": null,
+            "_id": "O0zRvOoGROj7gP4m",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796051244591,
+        "modifiedTime": 1796051338191,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!updppyPc5kIWfSJC.Nngc9Uye3MHc4qIf"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796051244591,
+    "modifiedTime": 1796051244592,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!updppyPc5kIWfSJC"
+}

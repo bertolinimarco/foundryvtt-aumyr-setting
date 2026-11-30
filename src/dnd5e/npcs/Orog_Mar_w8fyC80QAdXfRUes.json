@@ -1,20 +1,22 @@
 {
+  "_id": "w8fyC80QAdXfRUes",
   "name": "Orog-Mar",
   "type": "npc",
-  "img": "systems/dnd5e/tokens/humanoid/Orc.webp",
+  "img": "systems/dnd5e/tokens/thumbs/humanoid/Gladiator.webp",
   "system": {
+    "identifier": "gladiator",
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
     "abilities": {
       "str": {
-        "value": 16,
-        "proficient": 0,
+        "value": 18,
+        "proficient": 1,
         "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
         "check": {
           "roll": {
             "min": null,
@@ -23,6 +25,13 @@
           }
         },
         "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "attack": {
           "roll": {
             "min": null,
             "max": null,
@@ -31,16 +40,9 @@
         }
       },
       "dex": {
-        "value": 12,
-        "proficient": 0,
+        "value": 15,
+        "proficient": 1,
         "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
         "check": {
           "roll": {
             "min": null,
@@ -49,6 +51,13 @@
           }
         },
         "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "attack": {
           "roll": {
             "min": null,
             "max": null,
@@ -58,15 +67,8 @@
       },
       "con": {
         "value": 16,
-        "proficient": 0,
+        "proficient": 1,
         "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
         "check": {
           "roll": {
             "min": null,
@@ -75,6 +77,13 @@
           }
         },
         "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "attack": {
           "roll": {
             "min": null,
             "max": null,
@@ -83,16 +92,9 @@
         }
       },
       "int": {
-        "value": 7,
+        "value": 10,
         "proficient": 0,
         "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
         "check": {
           "roll": {
             "min": null,
@@ -101,6 +103,13 @@
           }
         },
         "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "attack": {
           "roll": {
             "min": null,
             "max": null,
@@ -109,16 +118,9 @@
         }
       },
       "wis": {
-        "value": 11,
-        "proficient": 0,
+        "value": 12,
+        "proficient": 1,
         "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
         "check": {
           "roll": {
             "min": null,
@@ -127,6 +129,13 @@
           }
         },
         "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "attack": {
           "roll": {
             "min": null,
             "max": null,
@@ -135,16 +144,9 @@
         }
       },
       "cha": {
-        "value": 10,
+        "value": 15,
         "proficient": 0,
         "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
         "check": {
           "roll": {
             "min": null,
@@ -158,377 +160,240 @@
             "max": null,
             "mode": 0
           }
+        },
+        "attack": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
         }
       }
     },
-    "attributes": {
-      "ac": {
-        "flat": null,
-        "calcs": [
-          "unarmored",
-          "armored"
-        ],
-        "formulas": [],
-        "override": null
-      },
-      "hp": {
-        "value": 15,
-        "max": 15,
-        "temp": 0,
-        "tempmax": 0,
-        "formula": "2d8 + 6"
-      },
-      "init": {
-        "ability": "",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0,
-          "bonus": "0"
-        }
-      },
-      "movement": {
-        "units": "ft",
-        "hover": false,
-        "speeds": {
-          "walk": "30",
-          "burrow": "0",
-          "climb": "0",
-          "fly": "0",
-          "swim": "0"
-        },
-        "ignoredDifficultTerrain": []
-      },
-      "attunement": {
-        "max": 3
-      },
-      "senses": {
-        "units": "ft",
-        "special": "",
-        "ranges": {
-          "darkvision": 60,
-          "blindsight": 0,
-          "tremorsense": 0,
-          "truesight": 0
-        }
-      },
-      "spellcasting": "",
-      "exhaustion": 0,
-      "concentration": {
-        "ability": "",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "limit": 1
-      },
-      "hd": {
-        "spent": 0
-      },
-      "death": {
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "success": 0,
-        "failure": 0
-      },
+    "bonuses": {
       "spell": {
-        "level": 0
-      },
-      "loyalty": {},
-      "price": {
-        "value": null,
-        "denomination": "gp"
+        "dc": ""
       }
-    },
-    "details": {
-      "biography": {
-        "value": "<p>Il gigantesco orco Orog-Mar fu leader di un numeroso clan di orchi, goblin e altre creature delle montagne di Nordavind. Sconfitto da Beonur, i suoi discendenti giurarono vendetta contro tutta la popolazione della regione e delle aree circostanti, prefiggendosi l'obiettivo di ristabilire il Nordavind come pura zona selvaggia. La Società di Dorne tiene sotto controllo il numero degli orchi del clan di Orog-Mar e dei suoi luogotenenti, diretti discendenti del gigantesco orco. La presenza di numerosi indizi tra i villaggi e gli avventurieri hanno convinto la Società che Orog-Mar fu in realtà anche un potente mago, poteri senza i quali non poté riuscire a unire in un solo esercito diverse creature tra cui giganti, draghi bianchi e razze del sottosuolo delle montagne.</p>",
-        "public": ""
-      },
-      "alignment": "Chaotic Evil",
-      "race": null,
-      "type": {
-        "value": "humanoid",
-        "subtype": "Orc",
-        "swarm": "",
-        "custom": ""
-      },
-      "cr": 0.5,
-      "habitat": {
-        "custom": "Underdark",
-        "value": []
-      },
-      "ideal": "",
-      "bond": "",
-      "flaw": "",
-      "treasure": {
-        "value": []
-      }
-    },
-    "traits": {
-      "size": "med",
-      "di": {
-        "value": [],
-        "bypasses": [],
-        "custom": ""
-      },
-      "dr": {
-        "value": [],
-        "bypasses": [],
-        "custom": ""
-      },
-      "dv": {
-        "value": [],
-        "bypasses": [],
-        "custom": ""
-      },
-      "ci": {
-        "value": [],
-        "custom": ""
-      },
-      "languages": {
-        "value": [
-          "common",
-          "orc"
-        ],
-        "custom": "",
-        "communication": {}
-      },
-      "dm": {
-        "amount": {},
-        "bypasses": []
-      },
-      "important": false
-    },
-    "currency": {
-      "pp": 0,
-      "gp": 0,
-      "ep": 0,
-      "sp": 0,
-      "cp": 0
     },
     "skills": {
       "acr": {
-        "value": 0,
         "ability": "dex",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "ani": {
-        "value": 0,
         "ability": "wis",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "arc": {
-        "value": 0,
         "ability": "int",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "ath": {
-        "value": 0,
         "ability": "str",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 2,
+        "bonuses": {
+          "passive": ""
         }
       },
       "dec": {
-        "value": 0,
         "ability": "cha",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "his": {
-        "value": 0,
         "ability": "int",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "ins": {
-        "value": 0,
         "ability": "wis",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "itm": {
-        "value": 1,
         "ability": "cha",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "inv": {
-        "value": 0,
         "ability": "int",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "med": {
-        "value": 0,
         "ability": "wis",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "nat": {
-        "value": 0,
         "ability": "int",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "prc": {
-        "value": 0,
         "ability": "wis",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "prf": {
-        "value": 0,
         "ability": "cha",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 1,
+        "bonuses": {
+          "passive": ""
         }
       },
       "per": {
-        "value": 0,
         "ability": "cha",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "rel": {
-        "value": 0,
         "ability": "int",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "slt": {
-        "value": 0,
         "ability": "dex",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "ste": {
-        "value": 0,
         "ability": "dex",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       },
       "sur": {
-        "value": 0,
         "ability": "wis",
-        "bonuses": {
-          "passive": ""
-        },
         "roll": {
           "min": null,
           "max": null,
           "mode": 0
+        },
+        "value": 0,
+        "bonuses": {
+          "passive": ""
         }
       }
     },
+    "tools": {},
     "spells": {
       "spell1": {
         "value": 0,
@@ -569,15 +434,114 @@
       "pact": {
         "value": 0,
         "override": null
-      },
-      "spell0": {
-        "value": 0,
-        "override": null
       }
     },
-    "bonuses": {
+    "attributes": {
+      "init": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0,
+          "bonus": "@prof"
+        }
+      },
+      "movement": {
+        "units": null,
+        "hover": false,
+        "ignoredDifficultTerrain": [],
+        "speeds": {
+          "walk": "30"
+        }
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "units": null,
+        "special": "",
+        "ranges": {
+          "darkvision": null,
+          "blindsight": null,
+          "tremorsense": null,
+          "truesight": null
+        }
+      },
+      "spellcasting": "str",
+      "exhaustion": 0,
+      "concentration": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "limit": 1
+      },
+      "ac": {
+        "flat": 16,
+        "calcs": [
+          "unarmored",
+          "armored"
+        ],
+        "formulas": [],
+        "override": null
+      },
+      "hd": {
+        "spent": 0
+      },
+      "hp": {
+        "value": 112,
+        "max": 112,
+        "temp": null,
+        "tempmax": null,
+        "formula": "15d8 + 45"
+      },
+      "death": {
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "success": 0,
+        "failure": 0
+      },
       "spell": {
-        "dc": ""
+        "level": 0
+      },
+      "loyalty": {},
+      "price": {
+        "value": null,
+        "denomination": "gp"
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p>Il gigantesco orco Orog-Mar fu leader di un numeroso clan di orchi, goblin e altre creature delle montagne di Nordavind. Sconfitto da Beonur, i suoi discendenti giurarono vendetta contro tutta la popolazione della regione e delle aree circostanti, prefiggendosi l'obiettivo di ristabilire il Nordavind come pura zona selvaggia. La Società di Dorne tiene sotto controllo il numero degli orchi del clan di Orog-Mar e dei suoi luogotenenti, diretti discendenti del gigantesco orco. La presenza di numerosi indizi tra i villaggi e gli avventurieri hanno convinto la Società che Orog-Mar fu in realtà anche un potente mago, poteri senza i quali non poté riuscire a unire in un solo esercito diverse creature tra cui giganti, draghi bianchi e razze del sottosuolo delle montagne.</p>",
+        "public": ""
+      },
+      "alignment": "Neutral",
+      "ideal": "",
+      "bond": "",
+      "flaw": "",
+      "race": null,
+      "type": {
+        "value": "humanoid"
+      },
+      "cr": 5,
+      "habitat": {
+        "value": [
+          {
+            "type": "any"
+          }
+        ],
+        "custom": ""
+      },
+      "treasure": {
+        "value": [
+          "armaments",
+          "individual"
+        ]
       }
     },
     "resources": {
@@ -595,386 +559,865 @@
         "inside": false
       }
     },
-    "tools": {},
     "source": {
-      "custom": "",
-      "book": "SRD 5.1",
-      "page": "",
-      "license": "CC-BY-4.0",
       "revision": 1,
-      "rules": "2014"
+      "rules": "2024",
+      "book": "Aumyr",
+      "page": "",
+      "custom": "",
+      "license": "CC-BY-4.0"
     },
-    "identifier": "orog-mar",
+    "traits": {
+      "size": "lg",
+      "di": {
+        "bypasses": [],
+        "value": [],
+        "custom": ""
+      },
+      "dr": {
+        "bypasses": [],
+        "value": [],
+        "custom": ""
+      },
+      "dv": {
+        "bypasses": [],
+        "value": [],
+        "custom": ""
+      },
+      "dm": {
+        "amount": {},
+        "bypasses": []
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [
+          "common"
+        ],
+        "custom": "",
+        "communication": {}
+      },
+      "important": false
+    },
     "rolls": {}
   },
   "prototypeToken": {
-    "name": "Orc",
+    "name": "Orog-Mar",
     "displayName": 20,
     "actorLink": false,
-    "width": 1,
-    "height": 1,
-    "lockRotation": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "systems/dnd5e/tokens/humanoid/Gladiator.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 3,
+      "scaleY": 3,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
     "rotation": 0,
+    "alpha": 1,
     "disposition": -1,
-    "displayBars": 40,
+    "displayBars": 20,
     "bar1": {
       "attribute": "attributes.hp"
     },
     "bar2": {
       "attribute": null
     },
-    "flags": {},
-    "randomImg": false,
-    "alpha": 1,
     "light": {
-      "alpha": 1,
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
       "angle": 360,
       "bright": 0,
+      "color": null,
       "coloration": 1,
       "dim": 0,
+      "attenuation": 0.5,
       "luminosity": 0.5,
       "saturation": 0,
       "contrast": 0,
       "shadows": 0,
       "animation": {
+        "type": null,
         "speed": 5,
         "intensity": 5,
-        "type": null,
         "reverse": false
       },
       "darkness": {
         "min": 0,
         "max": 1
-      },
-      "color": null,
-      "attenuation": 0.5,
-      "negative": false,
-      "priority": 0
-    },
-    "texture": {
-      "src": "systems/dnd5e/tokens/humanoid/Orc.webp",
-      "tint": "#ffffff",
-      "scaleX": 1,
-      "scaleY": 1,
-      "anchorX": 0.5,
-      "anchorY": 0.5,
-      "fit": "contain",
-      "alphaThreshold": 0.75
+      }
     },
     "sight": {
-      "angle": 360,
       "enabled": false,
-      "range": 60,
-      "brightness": 0,
+      "range": 0,
+      "angle": 360,
       "visionMode": "basic",
       "color": null,
       "attenuation": 0.1,
+      "brightness": 0,
       "saturation": 0,
       "contrast": 0
     },
     "detectionModes": {},
-    "appendNumber": false,
-    "prependAdjective": false,
     "occludable": {
       "radius": 0
     },
     "ring": {
-      "enabled": false,
+      "enabled": true,
       "colors": {
         "ring": null,
         "background": null
       },
       "effects": 1,
       "subject": {
-        "scale": 1,
+        "scale": 2,
         "texture": null
       }
     },
-    "depth": 1,
+    "flags": {},
+    "randomImg": false,
     "turnMarker": {
       "mode": 1,
       "animation": null,
       "src": null,
       "disposition": false
     },
-    "movementAction": null
+    "movementAction": null,
+    "depth": 1
   },
   "items": [
     {
-      "_id": "MY9hQkOnh2onjZEh",
-      "name": "Hide Armor",
-      "type": "equipment",
-      "img": "icons/equipment/chest/breastplate-scale-leather.webp",
+      "name": "Shield",
       "system": {
         "description": {
-          "value": "<p>This crude armor consists of thick furs and pelts. It is commonly worn by barbarian tribes, evil humanoids, and other folk who lack access to the tools and materials needed to create better armor.</p>",
+          "value": "<p>You gain the Armor Class benefit of a Shield only if you have training with it.</p>",
           "chat": ""
-        },
-        "source": {
-          "custom": "",
-          "book": "SRD 5.1",
-          "page": "",
-          "license": "CC-BY-4.0",
-          "revision": 1,
-          "rules": "2014"
-        },
-        "quantity": 1,
-        "weight": {
-          "value": 12,
-          "units": "lb"
         },
         "price": {
           "value": 10,
           "denomination": "gp"
         },
-        "attunement": "",
-        "equipped": true,
+        "source": {
+          "custom": "",
+          "rules": "2024",
+          "revision": 1,
+          "book": "",
+          "license": "CC-BY-4.0"
+        },
         "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "quantity": 1,
+        "weight": {
+          "value": 6,
+          "units": "lb"
+        },
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
         "cover": null,
         "uses": {
           "max": "",
-          "recovery": [],
-          "spent": 0
+          "spent": 0,
+          "recovery": []
+        },
+        "armor": {
+          "value": 2,
+          "dex": null
+        },
+        "hp": {
+          "value": null,
+          "max": null,
+          "dt": null,
+          "conditions": ""
+        },
+        "type": {
+          "value": "shield",
+          "baseItem": "shield"
+        },
+        "properties": [
+          "gear"
+        ],
+        "speed": {
+          "value": null,
+          "conditions": "",
+          "units": "ft"
+        },
+        "strength": null,
+        "proficient": null,
+        "activities": {},
+        "identifier": "shield",
+        "crew": {
+          "value": []
+        },
+        "rarities": []
+      },
+      "type": "equipment",
+      "folder": "Iyyec8ij0PAfdLBd",
+      "img": "icons/equipment/shield/round-wooden-boss-steel-brown.webp",
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.dnd5e.equipment24.Item.phbarmShield0000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "createdTime": 1796051121372,
+        "modifiedTime": 1796051121372
+      },
+      "_id": "eRJSN5Dx2heS3x6S",
+      "sort": 0,
+      "_key": "!actors.items!w8fyC80QAdXfRUes.eRJSN5Dx2heS3x6S"
+    },
+    {
+      "name": "Studded Leather Armor",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
+        },
+        "price": {
+          "value": 45,
+          "denomination": "gp"
+        },
+        "source": {
+          "custom": "",
+          "rules": "2024",
+          "revision": 1,
+          "book": "",
+          "license": "CC-BY-4.0"
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "quantity": 1,
+        "weight": {
+          "value": 13,
+          "units": "lb"
+        },
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "cover": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
         },
         "armor": {
           "value": 12,
           "dex": null
         },
         "hp": {
-          "value": 0,
-          "max": 0,
+          "value": null,
+          "max": null,
           "dt": null,
           "conditions": ""
         },
-        "speed": {
-          "value": null,
-          "conditions": "",
-          "units": "m"
-        },
-        "strength": null,
-        "proficient": 1,
-        "unidentified": {
-          "description": ""
-        },
         "type": {
           "value": "light",
-          "baseItem": "hide"
+          "baseItem": "studded"
         },
-        "container": null,
         "properties": [
           "gear"
         ],
-        "attuned": false,
+        "speed": {
+          "value": null,
+          "conditions": "",
+          "units": "ft"
+        },
+        "strength": null,
+        "proficient": null,
         "activities": {},
-        "identifier": "hide-armor",
-        "rarities": [],
+        "identifier": "studded-leather-armor",
         "crew": {
           "value": []
-        }
+        },
+        "rarities": []
       },
+      "type": "equipment",
+      "folder": "G3X11BbtmEqLmEnK",
+      "img": "icons/equipment/chest/breastplate-rivited-red.webp",
       "effects": [],
-      "folder": null,
-      "sort": 0,
       "ownership": {
         "default": 0
       },
-      "flags": {
-        "core": {}
-      },
+      "flags": {},
       "_stats": {
-        "compendiumSource": "Compendium.dnd5e.items.n1V07puo0RQxPGuF",
+        "compendiumSource": "Compendium.dnd5e.equipment24.Item.phbarmStuddedLea",
         "duplicateSource": null,
+        "exportSource": null,
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796045010371,
-        "modifiedTime": 1796045010371,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
-        "exportSource": null
+        "createdTime": 1796051121372,
+        "modifiedTime": 1796051121372
       },
-      "_key": "!actors.items!w8fyC80QAdXfRUes.MY9hQkOnh2onjZEh"
+      "_id": "cvN4WB1RPKCP6I7V",
+      "sort": 0,
+      "_key": "!actors.items!w8fyC80QAdXfRUes.cvN4WB1RPKCP6I7V"
     },
     {
-      "_id": "Go8ESMzuWcYaFcqE",
-      "name": "Aggressive",
+      "_id": "mmMultiattack000",
+      "name": "Multiattack",
       "type": "feat",
-      "img": "icons/creatures/abilities/mouth-teeth-tongue-purple.webp",
       "system": {
-        "description": {
-          "value": "<p>As a bonus action, the orc can move up to its speed toward a hostile creature that it can see.</p>",
-          "chat": ""
-        },
-        "source": {
-          "custom": "",
-          "book": "SRD 5.1",
-          "page": "",
-          "license": "CC-BY-4.0",
-          "revision": 1,
-          "rules": "2014"
-        },
-        "cover": null,
-        "uses": {
-          "max": "",
-          "recovery": [],
-          "spent": 0
-        },
         "type": {
-          "value": "",
+          "value": "monster",
           "subtype": ""
         },
-        "requirements": "",
-        "crewed": false,
-        "properties": [],
-        "prerequisites": {
-          "level": null,
-          "items": [],
-          "repeatable": false
-        },
         "activities": {
-          "dnd5eactivity000": {
-            "_id": "dnd5eactivity000",
+          "Ms63W7e3Mv2Margn": {
             "type": "utility",
+            "name": "Expend Use",
+            "_id": "Ms63W7e3Mv2Margn",
+            "sort": 0,
             "activation": {
-              "type": "bonus",
-              "value": 1,
-              "condition": "",
-              "override": false
+              "type": "action",
+              "value": null,
+              "override": false,
+              "condition": ""
             },
             "consumption": {
-              "targets": [],
               "scaling": {
-                "allowed": false,
-                "max": ""
+                "allowed": false
               },
-              "spellSlot": true
+              "spellSlot": true,
+              "targets": []
             },
             "description": {
               "chatFlavor": "",
               "value": ""
             },
             "duration": {
-              "concentration": false,
-              "value": "",
               "units": "inst",
-              "special": "",
-              "expiry": null,
-              "override": false
+              "concentration": false,
+              "override": false,
+              "expiry": null
             },
             "effects": [],
             "range": {
+              "override": false,
               "units": "self",
-              "special": "",
-              "override": false
+              "special": ""
             },
             "target": {
               "template": {
-                "count": "",
                 "contiguous": false,
+                "units": "ft",
                 "type": "",
-                "size": "",
-                "width": "",
-                "height": "",
-                "units": "m",
                 "stationary": false
               },
               "affects": {
-                "count": "",
-                "type": "",
                 "choice": false,
-                "special": ""
+                "type": ""
               },
-              "prompt": true,
-              "override": false
+              "override": false,
+              "prompt": false
             },
             "uses": {
               "spent": 0,
-              "max": "",
-              "recovery": []
+              "recovery": [],
+              "max": ""
             },
             "roll": {
-              "formula": "",
-              "name": "",
               "prompt": false,
-              "visible": false
+              "visible": false,
+              "name": "",
+              "formula": ""
             },
-            "img": null,
-            "sort": 0,
-            "behaviors": [],
+            "img": "systems/dnd5e/icons/svg/monster.svg",
             "flags": {},
             "visibility": {
               "level": {},
               "requireAttunement": false,
               "requireIdentification": false,
               "requireMagic": false
-            }
+            },
+            "behaviors": []
           }
         },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "description": {
+          "value": "<p>The [[lookup @name lowercase]]{monster} makes three attacks with its [[/item .orogGreataxe0000]] or [[/item .orogJavelin00000]]. It can replace one attack with a use of [[/item .mmShieldBash0000]].</p>",
+          "chat": ""
+        },
+        "identifier": "multiattack",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "book": "",
+          "license": "CC-BY-4.0"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "",
         "advancement": {},
-        "identifier": "aggressive",
-        "enchant": {}
+        "crewed": false
       },
+      "folder": "4T18pEvubPMQLzvD",
+      "img": "icons/skills/melee/strike-weapons-orange.webp",
       "effects": [],
-      "folder": null,
-      "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {
-        "core": {}
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          }
+        }
       },
       "_stats": {
-        "compendiumSource": "Compendium.dnd5e.monsterfeatures.7NML6SkyvOsZ17iq",
+        "compendiumSource": "Compendium.dnd-monster-manual.features.Item.mmMultiattack000",
         "duplicateSource": null,
+        "exportSource": null,
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796045010371,
-        "modifiedTime": 1796045010371,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
-        "exportSource": null
+        "createdTime": 1796051121372,
+        "modifiedTime": 1796051121372
       },
-      "_key": "!actors.items!w8fyC80QAdXfRUes.Go8ESMzuWcYaFcqE"
+      "ownership": {
+        "default": 0
+      },
+      "sort": 0,
+      "_key": "!actors.items!w8fyC80QAdXfRUes.mmMultiattack000"
     },
     {
-      "_id": "bGmBlXrvTBQgPMBJ",
-      "name": "Greataxe",
-      "type": "weapon",
-      "img": "icons/weapons/axes/axe-double.webp",
+      "_id": "mmShieldBash0000",
+      "name": "Shield Bash",
+      "type": "feat",
       "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {
+          "eIErvLccVVCXiCSl": {
+            "type": "save",
+            "_id": "eIErvLccVVCXiCSl",
+            "sort": 0,
+            "activation": {
+              "type": "action",
+              "value": null,
+              "override": false,
+              "condition": ""
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {
+              "chatFlavor": "",
+              "value": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false,
+              "expiry": null
+            },
+            "effects": [
+              {
+                "_id": "tlJPRZtTipMsmBRa",
+                "onSave": false,
+                "level": {},
+                "uuid": null
+              }
+            ],
+            "range": {
+              "override": false,
+              "units": "ft",
+              "special": "",
+              "value": "5"
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "type": "",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false,
+                "type": "creature",
+                "count": "1",
+                "special": ""
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "damage": {
+              "parts": [
+                {
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "number": 2,
+                  "denomination": 4,
+                  "bonus": "@mod",
+                  "types": [
+                    "bludgeoning"
+                  ],
+                  "scaling": {
+                    "number": 1
+                  },
+                  "modifiers": []
+                }
+              ],
+              "onSave": "none"
+            },
+            "save": {
+              "ability": [
+                "str"
+              ],
+              "dc": {
+                "calculation": "str",
+                "formula": "8 + @mod + @prof"
+              },
+              "visible": true
+            },
+            "name": "Save",
+            "img": "",
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "behaviors": []
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
         "description": {
-          "value": "<section class=\"secret\"><p><em>Melee Weapon Attack:</em><strong>+5 to hit,</strong>, <strong>5 ft.,</strong> one target. Hit: <strong>9 (1d12 + 3) <em>slashing damage</em></strong>.</p><p></p></section><p>The Orc attacks with its Greataxe.</p>",
+          "value": "<p class=\"feature\"><em>Strength Saving Throw:</em> DC [[lookup @save.dc.value activity=eIErvLccVVCXiCSl]], one [[lookup @target.affects.type activity=eIErvLccVVCXiCSl]] within [[lookup @range.value activity=eIErvLccVVCXiCSl]] [[lookup @range.units activity=eIErvLccVVCXiCSl]]. that the [[lookup @name lowercase]]{monster} can see.</p><p><em>Failure:</em> [[/damage average]] damage. If the target is a Medium or smaller creature, it has the &amp;Reference[Prone apply=false] condition.</p>",
           "chat": ""
         },
+        "identifier": "shield-bash",
         "source": {
-          "custom": "",
-          "book": "SRD 5.1",
-          "page": "",
-          "license": "CC-BY-4.0",
           "revision": 1,
-          "rules": "2014"
+          "rules": "2024",
+          "book": "",
+          "license": "CC-BY-4.0"
         },
-        "quantity": 1,
-        "weight": {
-          "value": 7,
-          "units": "lb"
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "",
+        "advancement": {},
+        "crewed": false
+      },
+      "folder": "4T18pEvubPMQLzvD",
+      "img": "icons/equipment/shield/buckler-iron-cross-gray.webp",
+      "effects": [
+        {
+          "name": "Prone",
+          "img": "systems/dnd5e/icons/svg/statuses/prone.svg",
+          "origin": "Item.mmShieldBash0000",
+          "_id": "tlJPRZtTipMsmBRa",
+          "type": "base",
+          "system": {
+            "changes": [],
+            "origin": {
+              "actor": null,
+              "behavior": null,
+              "effect": null,
+              "item": null,
+              "message": null
+            },
+            "conditions": "{}",
+            "magical": false,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "<p>If the target is a Medium or smaller creature, it has the &amp;Reference[Prone apply=false] condition.</p>",
+          "tint": "#ffffff",
+          "transfer": false,
+          "statuses": [
+            "prone"
+          ],
+          "sort": 0,
+          "flags": {
+            "core": {
+              "overlay": false
+            }
+          },
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.371",
+            "systemId": "dnd5e",
+            "systemVersion": "6.1.2",
+            "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+            "createdTime": 1796051121372,
+            "modifiedTime": 1796051121372
+          },
+          "showIcon": 2,
+          "start": null,
+          "folder": null,
+          "_key": "!actors.items.effects!w8fyC80QAdXfRUes.mmShieldBash0000.tlJPRZtTipMsmBRa"
+        }
+      ],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.dnd-monster-manual.features.Item.mmShieldBash0000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "createdTime": 1796051121372,
+        "modifiedTime": 1796051121372
+      },
+      "ownership": {
+        "default": 0
+      },
+      "sort": 300000,
+      "_key": "!actors.items!w8fyC80QAdXfRUes.mmShieldBash0000"
+    },
+    {
+      "_id": "mmParry000000000",
+      "name": "Parry",
+      "type": "feat",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {
+          "aLG3BRZL7P6OEjwd": {
+            "type": "utility",
+            "name": "Use",
+            "_id": "aLG3BRZL7P6OEjwd",
+            "sort": 0,
+            "activation": {
+              "type": "reaction",
+              "value": null,
+              "override": false,
+              "condition": "hit by a melee attack roll while holding a weapon"
+            },
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {
+              "chatFlavor": "",
+              "value": ""
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": false,
+              "expiry": null
+            },
+            "effects": [],
+            "range": {
+              "override": false,
+              "units": "self",
+              "special": ""
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "units": "ft",
+                "type": "",
+                "stationary": false
+              },
+              "affects": {
+                "choice": false,
+                "count": "",
+                "type": ""
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false,
+              "name": "Bonus AC",
+              "formula": "3"
+            },
+            "img": "",
+            "flags": {},
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "behaviors": []
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "description": {
+          "value": "<p><em>Trigger:</em> The [[lookup @name lowercase]]{monster} is [[lookup @activation.condition activity=aLG3BRZL7P6OEjwd]]. <em>Response:</em> The [[lookup @name lowercase]]{monster} adds [[lookup @roll.formula activity=aLG3BRZL7P6OEjwd]] to its AC against that attack, possibly causing it to miss.</p>",
+          "chat": ""
+        },
+        "identifier": "parry",
+        "source": {
+          "revision": 1,
+          "rules": "2024",
+          "book": "",
+          "license": "CC-BY-4.0"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false,
+          "items": []
+        },
+        "properties": [],
+        "requirements": "",
+        "advancement": {},
+        "crewed": false
+      },
+      "folder": "4T18pEvubPMQLzvD",
+      "img": "icons/skills/melee/swords-parry-block-blue.webp",
+      "effects": [],
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.dnd-monster-manual.features.Item.mmParry000000000",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "createdTime": 1796051121372,
+        "modifiedTime": 1796051121372
+      },
+      "ownership": {
+        "default": 0
+      },
+      "sort": 2,
+      "_key": "!actors.items!w8fyC80QAdXfRUes.mmParry000000000"
+    },
+    {
+      "name": "Greataxe",
+      "system": {
+        "description": {
+          "value": "",
+          "chat": ""
         },
         "price": {
           "value": 30,
           "denomination": "gp"
         },
-        "attunement": "",
-        "equipped": true,
+        "source": {
+          "custom": "",
+          "rules": "2024",
+          "license": "CC-BY-4.0",
+          "book": "",
+          "revision": 1
+        },
         "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "quantity": 1,
+        "weight": {
+          "value": 7,
+          "units": "lb"
+        },
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
         "cover": null,
         "range": {
           "value": null,
           "long": null,
-          "units": "ft"
+          "units": "ft",
+          "reach": null
         },
         "uses": {
           "max": "",
-          "recovery": [],
-          "spent": 0
+          "spent": 0,
+          "recovery": []
         },
         "damage": {
           "versatile": {
@@ -983,7 +1426,7 @@
             "bonus": "",
             "types": [],
             "custom": {
-              "enabled": false,
+              "enabled": true,
               "formula": ""
             },
             "scaling": {
@@ -996,49 +1439,39 @@
           "base": {
             "number": 1,
             "denomination": 12,
-            "bonus": "",
             "types": [
               "slashing"
             ],
             "custom": {
-              "enabled": false,
-              "formula": ""
+              "enabled": false
             },
             "scaling": {
-              "mode": "",
-              "number": null,
-              "formula": ""
+              "number": 1
             },
+            "bonus": "",
             "modifiers": []
           }
         },
         "armor": {
-          "value": 10
+          "value": null
         },
         "hp": {
-          "value": 0,
-          "max": 0,
+          "value": null,
+          "max": null,
           "dt": null,
           "conditions": ""
-        },
-        "properties": [
-          "hvy",
-          "two",
-          "gear"
-        ],
-        "proficient": 1,
-        "unidentified": {
-          "description": ""
         },
         "type": {
           "value": "martialM",
           "baseItem": "greataxe"
         },
-        "container": null,
-        "attuned": false,
+        "properties": [
+          "hvy",
+          "two"
+        ],
+        "proficient": 1,
         "activities": {
-          "dnd5eactivity000": {
-            "_id": "dnd5eactivity000",
+          "ylhYxAHaTmE2223j": {
             "type": "attack",
             "activation": {
               "type": "action",
@@ -1063,8 +1496,8 @@
               "value": "",
               "units": "inst",
               "special": "",
-              "expiry": null,
-              "override": false
+              "override": false,
+              "expiry": null
             },
             "effects": [],
             "range": {
@@ -1090,16 +1523,11 @@
                 "choice": false,
                 "special": ""
               },
-              "prompt": true,
+              "prompt": false,
               "override": false
             },
-            "uses": {
-              "spent": 0,
-              "max": "",
-              "recovery": []
-            },
             "attack": {
-              "ability": "str",
+              "ability": "",
               "bonus": "",
               "critical": {
                 "threshold": null
@@ -1117,8 +1545,15 @@
               "includeBase": true,
               "parts": []
             },
-            "img": null,
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
             "sort": 0,
+            "_id": "ylhYxAHaTmE2223j",
+            "name": "",
+            "img": "",
             "behaviors": [],
             "flags": {},
             "visibility": {
@@ -1129,75 +1564,86 @@
             }
           }
         },
+        "ammunition": {},
+        "mastery": "cleave",
         "identifier": "greataxe",
         "rarities": [],
         "crew": {
           "value": []
-        },
-        "ammunition": {}
+        }
       },
+      "_id": "orogGreataxe0000",
+      "type": "weapon",
+      "folder": "fd3qxAXCv2FhExPp",
+      "img": "icons/weapons/axes/axe-double-black.webp",
       "effects": [],
-      "folder": null,
       "sort": 0,
       "ownership": {
         "default": 0
       },
       "flags": {
-        "core": {}
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          }
+        }
       },
       "_stats": {
-        "compendiumSource": "Compendium.dnd5e.items.1Lxk6kmoRhG8qQ0u",
         "duplicateSource": null,
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796045010371,
-        "modifiedTime": 1796045010371,
+        "createdTime": 1796051121372,
+        "modifiedTime": 1796051121372,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
-        "exportSource": null
+        "exportSource": null,
+        "compendiumSource": null
       },
-      "_key": "!actors.items!w8fyC80QAdXfRUes.bGmBlXrvTBQgPMBJ"
+      "_key": "!actors.items!w8fyC80QAdXfRUes.orogGreataxe0000"
     },
     {
-      "_id": "SrRZ2hBUcaXZiRab",
       "name": "Javelin",
-      "type": "weapon",
-      "img": "icons/weapons/ammunition/arrows-bodkin-yellow-red.webp",
       "system": {
         "description": {
-          "value": "<section class=\"secret\"><p>Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: <strong>6 (1d6 + 3) <em>piercing damage</em></strong>.</p><p></p></section><p>The Orc attacks with its Javelin.</p>",
+          "value": "<p>[[/attack extended]]. [[/damage extended]].</p>",
           "chat": ""
+        },
+        "price": {
+          "value": 5,
+          "denomination": "sp"
         },
         "source": {
           "custom": "",
-          "book": "SRD 5.1",
-          "page": "",
+          "rules": "2024",
           "license": "CC-BY-4.0",
-          "revision": 1,
-          "rules": "2014"
+          "book": "",
+          "revision": 1
         },
-        "quantity": 1,
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "quantity": 5,
         "weight": {
           "value": 2,
           "units": "lb"
         },
-        "price": {
-          "value": 5,
-          "denomination": "gp"
-        },
         "attunement": "",
+        "attuned": false,
         "equipped": true,
-        "identified": true,
         "cover": null,
         "range": {
           "value": 30,
           "long": 120,
-          "units": "ft"
+          "units": "ft",
+          "reach": null
         },
         "uses": {
           "max": "",
-          "recovery": [],
-          "spent": 0
+          "spent": 0,
+          "recovery": []
         },
         "damage": {
           "versatile": {
@@ -1206,7 +1652,7 @@
             "bonus": "",
             "types": [],
             "custom": {
-              "enabled": false,
+              "enabled": true,
               "formula": ""
             },
             "scaling": {
@@ -1219,49 +1665,38 @@
           "base": {
             "number": 1,
             "denomination": 6,
-            "bonus": "",
             "types": [
               "piercing"
             ],
             "custom": {
-              "enabled": false,
-              "formula": ""
+              "enabled": false
             },
             "scaling": {
-              "mode": "",
-              "number": null,
-              "formula": ""
+              "number": 1
             },
+            "bonus": "",
             "modifiers": []
           }
         },
         "armor": {
-          "value": 10
+          "value": null
         },
         "hp": {
-          "value": 0,
-          "max": 0,
+          "value": null,
+          "max": null,
           "dt": null,
           "conditions": ""
-        },
-        "properties": [
-          "thr",
-          "ver",
-          "gear"
-        ],
-        "proficient": 1,
-        "unidentified": {
-          "description": ""
         },
         "type": {
           "value": "simpleM",
           "baseItem": "javelin"
         },
-        "container": null,
-        "attuned": false,
+        "properties": [
+          "thr"
+        ],
+        "proficient": 1,
         "activities": {
-          "dnd5eactivity000": {
-            "_id": "dnd5eactivity000",
+          "r1hUkUrLD8kqx8X0": {
             "type": "attack",
             "activation": {
               "type": "action",
@@ -1286,8 +1721,8 @@
               "value": "",
               "units": "inst",
               "special": "",
-              "expiry": null,
-              "override": false
+              "override": false,
+              "expiry": null
             },
             "effects": [],
             "range": {
@@ -1313,23 +1748,18 @@
                 "choice": false,
                 "special": ""
               },
-              "prompt": true,
+              "prompt": false,
               "override": false
             },
-            "uses": {
-              "spent": 0,
-              "max": "",
-              "recovery": []
-            },
             "attack": {
-              "ability": "str",
+              "ability": "",
               "bonus": "",
               "critical": {
                 "threshold": null
               },
               "flat": false,
               "type": {
-                "value": "melee",
+                "value": "",
                 "classification": "weapon"
               }
             },
@@ -1340,8 +1770,15 @@
               "includeBase": true,
               "parts": []
             },
-            "img": null,
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
             "sort": 0,
+            "_id": "r1hUkUrLD8kqx8X0",
+            "name": "",
+            "img": "",
             "behaviors": [],
             "flags": {},
             "visibility": {
@@ -1352,12 +1789,141 @@
             }
           }
         },
+        "ammunition": {},
+        "mastery": "slow",
         "identifier": "javelin",
         "rarities": [],
         "crew": {
           "value": []
+        }
+      },
+      "_id": "orogJavelin00000",
+      "type": "weapon",
+      "folder": "FL1Jee9DzStc7vM3",
+      "img": "icons/weapons/polearms/javelin-flared.webp",
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "dnd5e": {
+          "riders": {
+            "activity": [],
+            "effect": []
+          }
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796051121372,
+        "modifiedTime": 1796051121372,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "exportSource": null,
+        "compendiumSource": null
+      },
+      "_key": "!actors.items!w8fyC80QAdXfRUes.orogJavelin00000"
+    },
+    {
+      "_id": "oB3SiNMh9pucIc2W",
+      "name": "Aggressive",
+      "type": "feat",
+      "img": "icons/skills/movement/arrow-upward-yellow.webp",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
         },
-        "ammunition": {}
+        "description": {
+          "value": "<p><strong>Bonus Action.</strong> Orog-Mar moves up to his Speed toward an enemy he can see.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "Aumyr",
+          "page": "",
+          "license": "CC-BY-4.0",
+          "rules": "2024",
+          "revision": 1
+        },
+        "activities": {
+          "aggrUtility00000": {
+            "_id": "aggrUtility00000",
+            "type": "utility",
+            "activation": {
+              "type": "bonus",
+              "override": false
+            },
+            "img": null,
+            "sort": 0,
+            "behaviors": [],
+            "consumption": {
+              "scaling": {
+                "allowed": false
+              },
+              "spellSlot": true,
+              "targets": []
+            },
+            "description": {
+              "value": ""
+            },
+            "duration": {
+              "units": "inst",
+              "expiry": null,
+              "concentration": false,
+              "override": false
+            },
+            "effects": [],
+            "flags": {},
+            "range": {
+              "units": "self",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "contiguous": false,
+                "stationary": false,
+                "units": "m"
+              },
+              "affects": {
+                "choice": false
+              },
+              "override": false,
+              "prompt": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": []
+            },
+            "visibility": {
+              "level": {},
+              "requireAttunement": false,
+              "requireIdentification": false,
+              "requireMagic": false
+            },
+            "roll": {
+              "prompt": false,
+              "visible": false
+            }
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "advancement": {},
+        "identifier": "",
+        "crewed": false,
+        "enchant": {},
+        "prerequisites": {
+          "items": [],
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": ""
       },
       "effects": [],
       "folder": null,
@@ -1365,43 +1931,39 @@
       "ownership": {
         "default": 0
       },
-      "flags": {
-        "core": {}
-      },
+      "flags": {},
       "_stats": {
-        "compendiumSource": "Compendium.dnd5e.items.DWLMnODrnHn8IbAG",
-        "duplicateSource": null,
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796045010371,
-        "modifiedTime": 1796045010371,
+        "createdTime": 1796051121372,
+        "modifiedTime": 1796051121372,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
         "exportSource": null
       },
-      "_key": "!actors.items!w8fyC80QAdXfRUes.SrRZ2hBUcaXZiRab"
+      "_key": "!actors.items!w8fyC80QAdXfRUes.oB3SiNMh9pucIc2W"
     }
   ],
   "effects": [],
   "folder": "5m4LZFiMlly25LrZ",
+  "flags": {},
+  "sort": 200000,
   "ownership": {
     "default": 0,
-    "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
   "_stats": {
-    "compendiumSource": "Compendium.dnd5e.monsters.Actor.HB49mCOVBXwWeKWQ",
-    "duplicateSource": null,
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796045010371,
-    "modifiedTime": 1796045010371,
+    "createdTime": 1796051121372,
+    "modifiedTime": 1796051121373,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
     "exportSource": null
   },
-  "_id": "w8fyC80QAdXfRUes",
-  "sort": 200000,
   "_key": "!actors!w8fyC80QAdXfRUes"
 }

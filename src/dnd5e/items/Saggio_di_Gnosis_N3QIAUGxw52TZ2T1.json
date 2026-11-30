@@ -5,18 +5,113 @@
   "_id": "N3QIAUGxw52TZ2T1",
   "img": "icons/magic/unholy/barrier-shield-glowing-pink.webp",
   "system": {
-    "description": {
-      "value": "<p>Sono visti dalla popolazione come eroi, nel bene o nel male. Data la loro profonda visione della Conoscenza sono chiamati a svolgere il ruolo di consiglieri alla Confraternita. Non si conosce il numero esatto degli appartenenti a questo ordine esclusivo, ma il loro numero è in costante aumento, segno che ogni giorno potenti forze si muovono in segreto.</p><p>Sono individui enigmatici. In alcune regionivengono adorati come veri e propri araldi divini, o Prescelti. A volte la loro natura li rende eremiti, schivi e poco propensi al contatto con altra gente. La Conoscenza offre loro molti poteri, paragonabili a quelli di potenti incantatori o grandiosi combattenti. Il loro destino segue quello degli eroi e degli eventi del mondo. </p><p>C’è chi pensa che in realtà siano una casta segreta di Askari ritornati e intenzionati a modificare il tempo e gli eventi di Aumyr. Spesso invece sono solamente individui benedetti o maledetti da poteri che perfino loro a volte stentano a comprendere a fondo.</p>",
-      "chat": ""
+    "advancement": {
+      "OLXChf8780k9bsRv": {
+        "_id": "OLXChf8780k9bsRv",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "dex",
+            "con"
+          ],
+          "recommendation": null
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "THuJdrTgTcu8Ia9k": {
+        "_id": "THuJdrTgTcu8Ia9k",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:arc",
+            "skills:ins",
+            "tool:art:calligrapher"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "i4hgz6wolbQItO3n": {
+        "_id": "i4hgz6wolbQItO3n",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.updppyPc5kIWfSJC",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "H7PshiDGBMc3suEA": {
+        "_id": "H7PshiDGBMc3suEA",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      }
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
       "revision": 1
     },
-    "startingEquipment": [],
+    "description": {
+      "value": "",
+      "chat": ""
+    },
     "identifier": "saggio-di-gnosis",
-    "advancement": {}
+    "startingEquipment": []
   },
   "effects": [],
   "sort": 0,
@@ -25,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -33,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009492,
-    "modifiedTime": 1796045009492,
+    "modifiedTime": 1796051296494,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

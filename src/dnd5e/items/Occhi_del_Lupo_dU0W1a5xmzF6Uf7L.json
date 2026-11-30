@@ -1,0 +1,121 @@
+{
+  "_id": "dU0W1a5xmzF6Uf7L",
+  "name": "Occhi del Lupo",
+  "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
+  "type": "feat",
+  "folder": "fwBaXbElxVjd2sec",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": "origin"
+    },
+    "description": {
+      "value": "<p><em>I Guardiani della Frontiera vegliano sugli avamposti, anche di notte.</em></p><p>Ottieni Scurovisione entro 18 metri; se hai già Scurovisione, la sua portata aumenta di 9 metri. Hai vantaggio alle prove di Saggezza (Sopravvivenza) per seguire tracce.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "requirements": "",
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "occhi-del-lupo",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": []
+  },
+  "effects": [
+    {
+      "_id": "SUSQHQJXSoKb14TI",
+      "name": "Occhi del Lupo",
+      "transfer": true,
+      "disabled": false,
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.senses.ranges.darkvision",
+            "value": 60,
+            "type": "upgrade",
+            "phase": "initial",
+            "priority": null,
+            "_id": "FndQuMybZSYcVsVH",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796051244590,
+        "modifiedTime": 1796051244590,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!dU0W1a5xmzF6Uf7L.SUSQHQJXSoKb14TI"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796051244590,
+    "modifiedTime": 1796051244592,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!dU0W1a5xmzF6Uf7L"
+}

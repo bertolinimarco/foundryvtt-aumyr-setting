@@ -1,0 +1,59 @@
+{
+  "_id": "Cad25mMhwKVmCbfx",
+  "name": "Occhio del Costruttore",
+  "img": "icons/tools/hand/hammer-and-nail.webp",
+  "type": "feat",
+  "folder": "fwBaXbElxVjd2sec",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": "origin"
+    },
+    "description": {
+      "value": "<p><em>I Maestri Costruttori sanno come si regge una struttura, e come cade.</em></p><p>Hai vantaggio alle prove di Intelligenza (Indagare) per trovare porte segrete, passaggi nascosti e trappole in muri, pavimenti e costruzioni. I tuoi attacchi con armi infliggono danni doppi a oggetti e strutture.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "requirements": "",
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "occhio-del-costruttore",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796051244590,
+    "modifiedTime": 1796051244592,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Cad25mMhwKVmCbfx"
+}

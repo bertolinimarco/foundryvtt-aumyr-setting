@@ -1,18 +1,28 @@
 {
-  "folder": "ZIFMLpvb7AvB4bi2",
-  "name": "Mordifiamma",
-  "type": "weapon",
   "_id": "LFKBOB4bFDms7ts7",
+  "name": "Mordifiamma",
   "img": "icons/weapons/hammers/hammer-double-glowing-yellow.webp",
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "sort": 0,
+  "type": "weapon",
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/items.md"
+    }
+  },
   "system": {
     "description": {
       "value": "<p>Maglio di lega d’argento. La testa del martello può emettere una fiamma infuocata e generare luce nel raggio di venti metri. Può essere utilizzata come maglio da fabbro: qualsiasi arma forgiata o riparata con essa acquista le proprietà di un’arma magica. E’ considerato da molti fabbri il più grande tesoro della metallurgia e della avanzata Conoscenza degli Askari.</p>",
       "chat": ""
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
+      "custom": "",
+      "rules": "2024",
+      "revision": 1,
+      "book": "Aumyr",
+      "page": "",
+      "license": ""
     },
     "identified": true,
     "unidentified": {
@@ -28,7 +38,7 @@
       "value": 0,
       "denomination": "gp"
     },
-    "attunement": "",
+    "attunement": "required",
     "attuned": false,
     "equipped": false,
     "cover": null,
@@ -44,10 +54,12 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
-        "types": [],
+        "types": [
+          "bludgeoning"
+        ],
         "custom": {
           "enabled": false,
           "formula": ""
@@ -60,14 +72,18 @@
         "modifiers": []
       },
       "base": {
-        "types": [],
+        "types": [
+          "bludgeoning"
+        ],
         "custom": {
           "enabled": false
         },
         "modifiers": [],
         "scaling": {
           "number": 1
-        }
+        },
+        "number": 1,
+        "denomination": 8
       }
     },
     "armor": {
@@ -84,8 +100,9 @@
       "baseItem": "warhammer"
     },
     "properties": [
+      "mgc",
       "sil",
-      "two"
+      "ver"
     ],
     "proficient": null,
     "identifier": "mordifiamma",
@@ -154,31 +171,107 @@
           "includeBase": true,
           "parts": []
         }
+      },
+      "X4NHQb7uJl1ix3Kj": {
+        "_id": "X4NHQb7uJl1ix3Kj",
+        "type": "damage",
+        "name": "Fiamma",
+        "activation": {
+          "type": "special",
+          "override": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "types": [
+                "fire"
+              ],
+              "custom": {
+                "enabled": false
+              },
+              "modifiers": [],
+              "scaling": {
+                "number": 1
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
       }
     },
-    "rarities": [],
+    "rarities": [
+      "rare"
+    ],
     "crew": {
       "value": []
     },
     "ammunition": {}
   },
   "effects": [],
-  "sort": 0,
   "ownership": {
     "default": 0,
-    "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
   "_stats": {
-    "compendiumSource": null,
-    "duplicateSource": null,
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796045009486,
-    "modifiedTime": 1796045009486,
+    "createdTime": 1796051178521,
+    "modifiedTime": 1796051208045,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
     "exportSource": null
   },
   "_key": "!items!LFKBOB4bFDms7ts7"

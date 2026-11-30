@@ -1,18 +1,28 @@
 {
-  "folder": "ZIFMLpvb7AvB4bi2",
-  "name": "Seme del Mondo",
-  "type": "loot",
   "_id": "gvaUcia89uqi5oiX",
+  "name": "Seme del Mondo",
   "img": "icons/commodities/treasure/glass-crystal-green.webp",
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "sort": 0,
+  "type": "loot",
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/items.md"
+    }
+  },
   "system": {
     "description": {
-      "value": "<p>Si tratta di un'oggetto sconosciuto.</p>",
+      "value": "<p>Si tratta di un oggetto sconosciuto.</p>\n<aside class=\"aumyr-callout aumyr-callout-warning\">\n<p>Questa voce non è ancora completa</p>\n</aside>",
       "chat": ""
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
+      "custom": "",
+      "rules": "2024",
+      "revision": 1,
+      "book": "Aumyr",
+      "page": "",
+      "license": ""
     },
     "identified": true,
     "unidentified": {
@@ -36,25 +46,24 @@
       "subtype": ""
     },
     "identifier": "seme-del-mondo",
-    "rarities": []
+    "rarities": [
+      "artifact"
+    ]
   },
   "effects": [],
-  "sort": 0,
   "ownership": {
     "default": 0,
-    "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
   "_stats": {
-    "compendiumSource": null,
-    "duplicateSource": null,
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796045009540,
-    "modifiedTime": 1796045009540,
+    "createdTime": 1796051178557,
+    "modifiedTime": 1796051208046,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
     "exportSource": null
   },
   "_key": "!items!gvaUcia89uqi5oiX"

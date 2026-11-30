@@ -5,18 +5,113 @@
   "_id": "GIwR7zF9fLfsIIYU",
   "img": "icons/tools/navigation/map-chart-tan.webp",
   "system": {
-    "description": {
-      "value": "<p>Rappresentano l’incarnazione del perfetto avventuriero: un esploratore indomito e un saggio osservatore, preparato per sopravvivere in territori estremi. Pochi di loro si dedicano ad una vita stanziale, preferendo un panorama denso di rovine e territori da esplorare. Ogni nuova rovina e ogni nuova scoperta sono per un Esploratore un momento degno di significato, mistero ed opportunità.</p><p>Chiunque è in grado di compiere un viaggio verso una meta sconosciuta, ma non tutti diventano degli Esploratori. La loro passione per l’ignoto sfida ogni costrizione fisica o mentale, contribuendo a prepararli per azioni spesso sconsiderate e audaci. Guide preparate e spesso esperti a tutto campo, molti di loro si dedicano ad una vita densa di azione e pericoli, esplorando dungeon dimenticati, mappando zone remote o scoprendo nuove forme di vita animale o vegetale in qualche avamposto sperduto tra le montagne. </p><p>Il loro obiettivo è spesso il gusto della conoscenza ottenuta tramite la scoperta di reperti archeologici, o tesori perduti. La curiosità che li spinge può avere varie origini che spaziano dalla pura sapienza accademica fino alla mera ricchezza materiale. Preferiscono viaggiare da soli o in gruppi ristretti. Per via del loro unico set di abilità, sono sempre i benvenuti in qualsiasi compagnia di avventurieri.</p><h3></h3>",
-      "chat": ""
+    "advancement": {
+      "FRhnrtsKb9AvEitj": {
+        "_id": "FRhnrtsKb9AvEitj",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "int",
+            "cha"
+          ],
+          "recommendation": null
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "uYbWYWKCr1MvmVOQ": {
+        "_id": "uYbWYWKCr1MvmVOQ",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:sur",
+            "skills:his",
+            "tool:art:cartographer"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "esWzzTXAo8nm9lXF": {
+        "_id": "esWzzTXAo8nm9lXF",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.nW5w5k8vDpSWeVdH",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "EMGQtw3UJ5XIxMCy": {
+        "_id": "EMGQtw3UJ5XIxMCy",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      }
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
       "revision": 1
     },
-    "startingEquipment": [],
+    "description": {
+      "value": "",
+      "chat": ""
+    },
     "identifier": "esploratore-di-dorne",
-    "advancement": {}
+    "startingEquipment": []
   },
   "effects": [],
   "sort": 0,
@@ -25,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -33,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009480,
-    "modifiedTime": 1796045009480,
+    "modifiedTime": 1796051296494,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

@@ -1,60 +1,162 @@
 {
-  "folder": "ZIFMLpvb7AvB4bi2",
-  "name": "Teschio di Ossidiana",
-  "type": "loot",
   "_id": "3ppYH4WQf4OoIFSV",
+  "name": "Teschio di Ossidiana",
   "img": "icons/commodities/bones/skull-hollow-brown.webp",
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "sort": 0,
+  "type": "equipment",
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/items.md"
+    }
+  },
   "system": {
     "description": {
       "value": "<p>Teschio di ossidiana parlante, rappresenta un cranio umano leggermente allungato. Nella parte laterale del teschio sono visibili alcune iscrizioni incise con precisione nella pietra. Può essere interpellato con alcune domande su eventi futuri che riguardano chi lo usa. Le risposte sono criptiche e si possono facilmente fraintendere, ma dice sempre la verità. Può essere fatta una domanda al giorno da qualsiasi creatura in qualsiasi linguaggio, il teschio risponderà sempre, possiede una volontà neutrale e non può essere distrutto (almeno non in modo convenzionale).</p>",
       "chat": ""
     },
-    "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
-    },
-    "identified": true,
-    "unidentified": {
-      "description": "<p>Teschio di ossidiana: rappresenta un cranio umano leggermente allungato. Nella parte laterale del teschio sono visibili alcune iscrizioni incise con precisione nella pietra.</p>"
-    },
-    "container": null,
-    "quantity": 1,
-    "weight": {
-      "value": 0,
-      "units": "lb"
-    },
+    "identifier": "teschio-di-ossidiana",
     "price": {
       "value": 0,
       "denomination": "gp"
     },
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "type": {
+      "value": "wondrous",
+      "baseItem": ""
+    },
+    "attunement": "",
     "properties": [
       "mgc"
     ],
-    "type": {
-      "value": "treasure",
-      "subtype": ""
+    "activities": {
+      "AvZG34JEtPX5lIBN": {
+        "_id": "AvZG34JEtPX5lIBN",
+        "type": "cast",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplDivination",
+          "challenge": {
+            "override": false
+          },
+          "spellbook": false,
+          "properties": []
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
     },
-    "identifier": "teschio-di-ossidiana",
-    "rarities": []
+    "rarities": [
+      "veryRare"
+    ],
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "attuned": false,
+    "equipped": false,
+    "crew": {
+      "value": []
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "proficient": null,
+    "strength": null
   },
   "effects": [],
-  "sort": 0,
   "ownership": {
     "default": 0,
-    "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
   "_stats": {
-    "compendiumSource": null,
-    "duplicateSource": null,
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796045009442,
-    "modifiedTime": 1796045009442,
+    "createdTime": 1796051178572,
+    "modifiedTime": 1796051178572,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
     "exportSource": null
   },
   "_key": "!items!3ppYH4WQf4OoIFSV"

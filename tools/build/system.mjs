@@ -48,10 +48,33 @@ function localNode(refTree, tree, p) {
  * @param {(file:string, heading:string)=>{uuid:string, anchor?:string}|null} o.lookup  lore link index
  * @param {(key:string)=>string} o.stubId      stable id for a generated sheet (content/ids.json)
  * @param {(src:string)=>string} o.asset       website image → module path (queued for conversion)
+ * @param {object} [o.rules]       content/rules/<lang>.yml "documents" (texts that are not on the website)
+ * @param {object} [o.i18n]        lang/<lang>.json
  * @param {(msg:string)=>void} o.warn
  * @returns {Promise<Record<string, {docs:object[], translated:number, total:number, fallback:string[]}>>}
  */
-export async function buildSystemPacks({ config, sources, lang, read, renderer, lookup, stubId, asset, warn }) {
+export async function buildSystemPacks({ config, sources, lang, read, renderer, lookup, stubId, asset, warn, rules = {}, i18n = {} }) {
+  const plain = renderer("README.md");
+  /** Texts from content/rules: name, description, "Rules" box, activity and effect names */
+  const applyRules = (doc, field, described) => {
+    const r = rules[doc._id];
+    if ( !r ) return;
+    if ( !described && r.name ) doc.name = r.name;
+    if ( !described && r.description ) foundry_set(doc, field, plain.render(r.description, { selfName: doc.name }));
+    if ( r.rules ) {
+      const title = i18n["AUMYR.Rules.Title"] ?? "Rules";
+      const box = `<aside class="aumyr-callout aumyr-callout-rules"><p class="aumyr-callout-title">${title}</p>${plain.render(r.rules)}</aside>`;
+      foundry_set(doc, field, `${foundry_get(doc, field) ?? ""}${box}`);
+    }
+    for ( const [id, name] of Object.entries(r.activities ?? {}) ) {
+      const activity = doc.system?.activities?.[id];
+      if ( activity ) activity.name = name;
+    }
+    for ( const effect of doc.effects ?? [] ) if ( r.effects?.[effect._id] ) effect.name = r.effects[effect._id];
+  };
+  /** References to the Italian system compendiums → the compendiums of this language */
+  const localize = doc => JSON.parse(JSON.stringify(doc).replace(/Compendium\.aumyr\.aumyr-(items|npcs)-it\./g,
+    (_, kind) => `Compendium.aumyr.aumyr-${kind}-${lang.lang}.`));
   // Trees of the describing files, reference and local
   const files = new Set([...config.sources, ...(config.stubs ?? []).map(s => s.source),
     ...Object.values(config.describedBy ?? {}).map(d => d.section ?? d.link)]);
@@ -91,8 +114,13 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
       result.total++;
       const where = describe(src.name);
       if ( !where ) {
-        warn(`${kind}: "${src.name}" is not described on the website, kept as is`);
-        result.fallback.push(src.name);
+        const r = rules[src._id];
+        if ( !r?.name && (lang !== C.REFERENCE) ) {
+          warn(`${kind}: "${src.name}" is not described on the website nor in content/rules/${lang.lang}.yml, kept as is`);
+          result.fallback.push(src.name);
+        }
+        else result.translated++;
+        applyRules(doc, pack.field, false);
         result.docs.push(doc);
         continue;
       }
@@ -112,10 +140,29 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
       doc.name = where.names?.[lang.lang] ?? used.text;
       foundry_set(doc, pack.field, html);
       doc.flags = { ...doc.flags, [C.MODULE_ID]: { lang: lang.lang, source: where.file } };
+      applyRules(doc, pack.field, true);
       result.docs.push(doc);
     }
     out[kind] = result;
   }
+
+  // Embedded copies of compendium items (e.g. an item in an actor's inventory): same name and text
+  const built = new Map(Object.values(out).flatMap(r => r.docs).map(d => [d._id, d]));
+  for ( const [embeddedId, sourceId] of Object.entries(config.embedded ?? {}) ) {
+    const source = built.get(sourceId);
+    if ( !source ) continue;
+    for ( const actor of out.npcs?.docs ?? [] ) {
+      const item = actor.items?.find(i => i._id === embeddedId);
+      if ( !item ) continue;
+      item.name = source.name;
+      item.system.description = structuredClone(source.system.description);
+      for ( const effect of item.effects ?? [] ) {
+        const translated = source.effects?.find(e => e._id === effect._id);
+        if ( translated ) effect.name = translated.name;
+      }
+    }
+  }
+  for ( const r of Object.values(out) ) r.docs = r.docs.map(localize);
 
   // Descriptive sheets for the sections that have none yet
   for ( const stub of config.stubs ?? [] ) {
@@ -186,6 +233,10 @@ function actorStub({ id, name, html, img, folder, lang, source }) {
     items: [], effects: [], ownership: { default: 0 },
     flags: { [C.MODULE_ID]: { lang, source, stub: true } }, ...STATS, _key: `!actors!${id}`
   };
+}
+
+function foundry_get(obj, key) {
+  return key.split(".").reduce((o, p) => o?.[p], obj);
 }
 
 function foundry_set(obj, key, value) {

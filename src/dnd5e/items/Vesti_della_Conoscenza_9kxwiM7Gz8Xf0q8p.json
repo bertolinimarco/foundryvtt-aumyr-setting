@@ -1,18 +1,28 @@
 {
-  "folder": "ZIFMLpvb7AvB4bi2",
-  "name": "Vesti della Conoscenza",
-  "type": "equipment",
   "_id": "9kxwiM7Gz8Xf0q8p",
+  "name": "Vesti della Conoscenza",
   "img": "icons/equipment/back/cloak-collared-red-gold.webp",
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "sort": 0,
+  "type": "equipment",
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/items.md"
+    }
+  },
   "system": {
     "description": {
       "value": "<p>Una serie di paramenti arcani di grande pregio, spesso tessuti tramite la magia e donati come onorificenza a grandi maghi o incantatori. Data la loro natura arcana possono essere indossati solo da coloro che praticano la magia. Conferiscono un bonus alla difesa, rendendo difficile colpire chi li indossa. Permettono di ignorare l’uso di componenti materiali per il lancio gli incantesimi.</p>",
       "chat": ""
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
+      "custom": "",
+      "rules": "2024",
+      "revision": 1,
+      "book": "Aumyr",
+      "page": "",
+      "license": ""
     },
     "identified": true,
     "unidentified": {
@@ -28,7 +38,7 @@
       "value": 0,
       "denomination": "gp"
     },
-    "attunement": "",
+    "attunement": "required",
     "attuned": false,
     "equipped": false,
     "cover": null,
@@ -63,28 +73,89 @@
     "proficient": null,
     "identifier": "vesti-della-conoscenza",
     "activities": {},
-    "rarities": [],
+    "rarities": [
+      "rare"
+    ],
     "crew": {
       "value": []
     }
   },
-  "effects": [],
-  "sort": 0,
+  "effects": [
+    {
+      "_id": "f0o3Rb56bK71IqFl",
+      "name": "Vesti della Conoscenza",
+      "transfer": true,
+      "disabled": false,
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "value": 2,
+            "type": "add",
+            "phase": "initial",
+            "priority": null,
+            "_id": "ahE3JMPdX1Enqgzk",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796051178591,
+        "modifiedTime": 1796051178591,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!9kxwiM7Gz8Xf0q8p.f0o3Rb56bK71IqFl"
+    }
+  ],
   "ownership": {
     "default": 0,
-    "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
   "_stats": {
-    "compendiumSource": null,
-    "duplicateSource": null,
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796045009454,
-    "modifiedTime": 1796045009454,
+    "createdTime": 1796051178591,
+    "modifiedTime": 1796051208047,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
     "exportSource": null
   },
   "_key": "!items!9kxwiM7Gz8Xf0q8p"

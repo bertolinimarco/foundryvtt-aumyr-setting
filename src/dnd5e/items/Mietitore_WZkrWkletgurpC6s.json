@@ -5,18 +5,113 @@
   "_id": "WZkrWkletgurpC6s",
   "img": "icons/magic/unholy/silhouette-light-fire-blue.webp",
   "system": {
-    "description": {
-      "value": "<p>I sacerdoti di Vel-Shar si definiscono Mietitori. Rappresentano e amministrano il volere della dea sul piano materiale. Essi nascondono spesso la loro identità e la loro appartenenza al culto, per insinuarsi in ranghi politici, militari o governativi.</p><p>Data la natura del loro credo, spesso intraprendono carriere diverse, ma sempre legate agli ordini del Volere di Vel-Shar. Non tutti risultano essere solo fanatici di caos e distruzione. Altri preferiscono utilizzare le loro capacità per unirsi ad un gruppo di avventurieri in cerca di tesori e scoperte. </p><p>Anche se Vel-Shar pretende disciplina e devozione assoluti, a volte i Mietitori abbandonano ogni dipendenza dal culto per inseguire la propria strada personale. Ciò li porta a divenire abili ladri o assassini, abili ad infiltrarsi tra le fila di una gilda e corrompere potenti, così come a sparire in mezzo alla folla, rubare tesori e altre attività poco lecite.</p>",
-      "chat": ""
+    "advancement": {
+      "l8iG5Vt0jeXRaz27": {
+        "_id": "l8iG5Vt0jeXRaz27",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "con",
+            "int"
+          ],
+          "recommendation": null
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "Z5Rlb5YZJgBIWs1N": {
+        "_id": "Z5Rlb5YZJgBIWs1N",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:dec",
+            "skills:rel",
+            "tool:disg"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "c5jvb2ZBO4OnpaOp": {
+        "_id": "c5jvb2ZBO4OnpaOp",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.G9NU1es5oO5REW1e",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "H6GXzUHYbiVsuwvZ": {
+        "_id": "H6GXzUHYbiVsuwvZ",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      }
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
       "revision": 1
     },
-    "startingEquipment": [],
+    "description": {
+      "value": "",
+      "chat": ""
+    },
     "identifier": "mietitore",
-    "advancement": {}
+    "startingEquipment": []
   },
   "effects": [],
   "sort": 0,
@@ -25,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -33,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009531,
-    "modifiedTime": 1796045009531,
+    "modifiedTime": 1796051296494,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

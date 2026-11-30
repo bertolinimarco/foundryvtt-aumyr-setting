@@ -1,9 +1,9 @@
 {
-  "name": "Aumyr - Backgrounds",
+  "name": "Creature",
   "sorting": "a",
   "folder": null,
-  "type": "Item",
-  "_id": "0QMzw1FmP6jzykb6",
+  "type": "Actor",
+  "_id": "PjEPAItUtRXQSEqC",
   "description": "",
   "sort": 100000,
   "color": "#b88006",
@@ -14,9 +14,9 @@
     "coreVersion": "12.328",
     "systemId": "dnd5e",
     "systemVersion": "3.2.1",
-    "createdTime": 1719556741924,
-    "modifiedTime": 1719556741924,
+    "createdTime": 1719556749818,
+    "modifiedTime": 1719556750115,
     "lastModifiedBy": "ljiIY9Ecdw03yIbP"
   },
-  "_key": "!folders!0QMzw1FmP6jzykb6"
+  "_key": "!folders!PjEPAItUtRXQSEqC"
 }

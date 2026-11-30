@@ -1,18 +1,28 @@
 {
-  "folder": "ZIFMLpvb7AvB4bi2",
-  "name": "Guanti della Creazione",
-  "type": "equipment",
   "_id": "BlCWE9C2PKxSENyS",
+  "name": "Guanti della Creazione",
   "img": "icons/equipment/hand/glove-tooled-leather-blue.webp",
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "sort": 0,
+  "type": "equipment",
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/items.md"
+    }
+  },
   "system": {
     "description": {
-      "value": "<p>Guanti pelle sconosciuta con numerosi rinforzi in una lega metallica simile al rame. </p><p>Manufatto di origine Askari, attualmente disperso e oggetto di molteplici speculazioni arcane e divine. Si pensa che sia un dispositivo per manipolare la materia del creato.</p>",
+      "value": "<p>Guanti pelle sconosciuta con numerosi rinforzi in una lega metallica simile al rame. Manufatto di origine Askari, attualmente disperso e oggetto di molteplici speculazioni arcane e divine. Si pensa che sia un dispositivo per manipolare la materia del creato.</p>",
       "chat": ""
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
+      "custom": "",
+      "rules": "2024",
+      "revision": 1,
+      "book": "Aumyr",
+      "page": "",
+      "license": ""
     },
     "identified": true,
     "unidentified": {
@@ -28,7 +38,7 @@
       "value": 0,
       "denomination": "gp"
     },
-    "attunement": "",
+    "attunement": "required",
     "attuned": false,
     "equipped": false,
     "cover": null,
@@ -48,7 +58,7 @@
       "conditions": ""
     },
     "type": {
-      "value": "clothing",
+      "value": "wondrous",
       "baseItem": ""
     },
     "properties": [
@@ -62,29 +72,241 @@
     "strength": null,
     "proficient": null,
     "identifier": "guanti-della-creazione",
-    "activities": {},
-    "rarities": [],
+    "activities": {
+      "MHqAL0JCDxScM45a": {
+        "_id": "MHqAL0JCDxScM45a",
+        "type": "cast",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplMending000",
+          "challenge": {
+            "override": false
+          },
+          "spellbook": false,
+          "properties": []
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "CTNG1o7r42REMM8Y": {
+        "_id": "CTNG1o7r42REMM8Y",
+        "type": "cast",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplStoneShape",
+          "challenge": {
+            "override": false
+          },
+          "spellbook": false,
+          "properties": []
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "XJ75E024RCVahvN3": {
+        "_id": "XJ75E024RCVahvN3",
+        "type": "cast",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplFabricate0",
+          "challenge": {
+            "override": false
+          },
+          "spellbook": false,
+          "properties": []
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "rarities": [
+      "artifact"
+    ],
     "crew": {
       "value": []
     }
   },
   "effects": [],
-  "sort": 0,
   "ownership": {
     "default": 0,
-    "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
   "_stats": {
-    "compendiumSource": null,
-    "duplicateSource": null,
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796045009467,
-    "modifiedTime": 1796045009467,
+    "createdTime": 1796051178400,
+    "modifiedTime": 1796051208045,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
     "exportSource": null
   },
   "_key": "!items!BlCWE9C2PKxSENyS"

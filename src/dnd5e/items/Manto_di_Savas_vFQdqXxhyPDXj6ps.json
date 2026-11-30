@@ -1,18 +1,28 @@
 {
-  "folder": "ZIFMLpvb7AvB4bi2",
-  "name": "Manto di Savas",
-  "type": "equipment",
   "_id": "vFQdqXxhyPDXj6ps",
+  "name": "Manto di Savas",
   "img": "icons/equipment/back/cloak-simple-tan.webp",
+  "folder": "ZIFMLpvb7AvB4bi2",
+  "sort": 0,
+  "type": "equipment",
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/items.md"
+    }
+  },
   "system": {
     "description": {
       "value": "<p>Lunga cappa color verde scuro, consacrato a Savas. Il lato interno del mantello è di un tessuto liscio e opaco simile al raso di seta. La parte esterna è fitta di scaglie e modifica la propria pigmentazione in base all’ambiente circostante, rendendo chi lo indossa difficilmente individuabile in un’ambiente selvaggio. Chi la indossa può mimetizzarsi in paesaggi naturali, diventare invisibile, cambiare forma una volta al giorno (purché non ecceda la sua taglia), comprendere e parlare tutti i linguaggi.</p>",
       "chat": ""
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
+      "custom": "",
+      "rules": "2024",
+      "revision": 1,
+      "book": "Aumyr",
+      "page": "",
+      "license": ""
     },
     "identified": true,
     "unidentified": {
@@ -28,7 +38,7 @@
       "value": 0,
       "denomination": "gp"
     },
-    "attunement": "",
+    "attunement": "required",
     "attuned": false,
     "equipped": false,
     "cover": null,
@@ -48,7 +58,7 @@
       "conditions": ""
     },
     "type": {
-      "value": "clothing",
+      "value": "wondrous",
       "baseItem": ""
     },
     "properties": [
@@ -62,82 +72,179 @@
     "strength": null,
     "proficient": null,
     "identifier": "manto-di-savas",
-    "activities": {},
-    "rarities": [],
+    "activities": {
+      "vONMItH2Idkno9kh": {
+        "_id": "vONMItH2Idkno9kh",
+        "type": "cast",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplInvisibili",
+          "challenge": {
+            "override": false
+          },
+          "spellbook": false,
+          "properties": []
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "jkSm0CmezFQ1SCWH": {
+        "_id": "jkSm0CmezFQ1SCWH",
+        "type": "cast",
+        "activation": {
+          "type": "action",
+          "override": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplAlterSelf0",
+          "challenge": {
+            "override": false
+          },
+          "spellbook": false,
+          "properties": []
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "rarities": [
+      "legendary"
+    ],
     "crew": {
       "value": []
     }
   },
-  "effects": [
-    {
-      "name": "Manto di Savas",
-      "origin": null,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "disabled": false,
-      "flags": {
-        "dnd5e": {}
-      },
-      "img": "icons/equipment/back/cloak-simple-tan.webp",
-      "_id": "EGtFw1j6wBrGm518",
-      "type": "base",
-      "system": {
-        "changes": [],
-        "magical": true,
-        "origin": {
-          "item": "Item.vFQdqXxhyPDXj6ps",
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "<p>Chi la indossa può mimetizzarsi in paesaggi naturali, diventare invisibile, cambiare forma una volta al giorno (purché non ecceda la sua taglia), comprendere e parlare tutti i linguaggi.</p>",
-      "tint": "#ffffff",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "14.371",
-        "systemId": "dnd5e",
-        "systemVersion": "6.1.2",
-        "createdTime": 1796045009592,
-        "modifiedTime": 1796045009592,
-        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
-        "exportSource": null
-      },
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!vFQdqXxhyPDXj6ps.EGtFw1j6wBrGm518"
-    }
-  ],
-  "sort": 0,
+  "effects": [],
   "ownership": {
     "default": 0,
-    "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
   "_stats": {
-    "compendiumSource": null,
-    "duplicateSource": null,
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796045009592,
-    "modifiedTime": 1796045009592,
+    "createdTime": 1796051178504,
+    "modifiedTime": 1796051208045,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
     "exportSource": null
   },
   "_key": "!items!vFQdqXxhyPDXj6ps"

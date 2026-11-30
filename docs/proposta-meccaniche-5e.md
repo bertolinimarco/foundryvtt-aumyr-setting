@@ -1,6 +1,6 @@
 # Proposta: meccaniche 5e per oggetti, background, specie e PNG
 
-> **Stato: decisioni prese il 30/11/2026 (vedi "Decisioni"), da applicare.** Correggi pure questo file: rarità, numeri, poteri, nomi.
+> **Stato: applicato il 30/11/2026** (compendio IT via API dnd5e, poi `npm run pull` in `src/dnd5e`; testi EN/FR in `content/rules/`). Correggi pure questo file: rarità, numeri, poteri, nomi.
 > Una volta approvato lo applico nel compendio IT tramite l'API di dnd5e, poi `npm run pull`.
 > Nomi e descrizioni restano quelli del sito: qui si decidono solo le meccaniche.
 

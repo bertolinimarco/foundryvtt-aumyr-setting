@@ -1,9 +1,9 @@
 {
-  "name": "Aumyr - PNG",
+  "name": "Oggetti",
   "sorting": "a",
   "folder": null,
-  "type": "Actor",
-  "_id": "RJGFnukMkNcLQsjd",
+  "type": "Item",
+  "_id": "ZIFMLpvb7AvB4bi2",
   "description": "",
   "sort": 100000,
   "color": "#b88006",
@@ -14,9 +14,9 @@
     "coreVersion": "12.328",
     "systemId": "dnd5e",
     "systemVersion": "3.2.1",
-    "createdTime": 1719556751232,
-    "modifiedTime": 1719556751543,
+    "createdTime": 1719556743592,
+    "modifiedTime": 1719556743727,
     "lastModifiedBy": "ljiIY9Ecdw03yIbP"
   },
-  "_key": "!folders!RJGFnukMkNcLQsjd"
+  "_key": "!folders!ZIFMLpvb7AvB4bi2"
 }

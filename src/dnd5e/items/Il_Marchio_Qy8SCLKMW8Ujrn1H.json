@@ -1,18 +1,21 @@
 {
   "folder": "dZGINz7OxKfIZnLW",
-  "name": "Marchio",
+  "name": "Il Marchio",
   "type": "feat",
   "_id": "Qy8SCLKMW8Ujrn1H",
   "img": "icons/skills/wounds/blood-cells-red.webp",
   "system": {
     "description": {
-      "value": "<p>Tutti i Nativi soffrono di una maledizione detta Marchio. Si tratta di una sorta di virus genetico che rende molto difficile la sopravvivenza dei nuovi nati. Per questi motivi la morte di uno di loro è vista come un momento di lutto condiviso e la prole è tenuta in grandissima considerazione. Qualche vecchio saggio la considera una punizione degli antichi Askari per aver profanato le loro tombe e questo ha dato origine a tutta una serie di storie e credenze che hanno profondamente segnato l’aspetto culturale e sociale della loro evoluzione dai tempi della Guerra dei Popoli fino ad oggi.</p>",
+      "value": "<p>Tutti i Nativi soffrono di una maledizione detta il Marchio. Si tratta di una sorta di virus genetico che rende molto difficile la sopravvivenza dei nuovi nati. Per questi motivi la morte di uno di loro è vista come un momento di lutto condiviso e la prole è tenuta in grandissima considerazione. Qualche vecchio saggio la considera una punizione degli antichi Askari per aver profanato le loro tombe e questo ha dato origine a tutta una serie di storie e credenze che hanno profondamente segnato l’aspetto culturale e sociale della loro evoluzione dai tempi delle Guerre dei Popoli fino ad oggi.</p>\n",
       "chat": ""
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
-      "revision": 1
+      "custom": "",
+      "rules": "2024",
+      "revision": 1,
+      "book": "Aumyr",
+      "page": "",
+      "license": ""
     },
     "cover": null,
     "crewed": false,
@@ -46,7 +49,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "society/README.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -54,7 +62,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009508,
-    "modifiedTime": 1796045009508,
+    "modifiedTime": 1796051272895,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

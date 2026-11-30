@@ -1,0 +1,135 @@
+{
+  "_id": "FFadb62u9aElYwpn",
+  "name": "Archivi della Confraternita",
+  "img": "icons/sundries/books/book-stack.webp",
+  "type": "feat",
+  "folder": "fwBaXbElxVjd2sec",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": "origin"
+    },
+    "description": {
+      "value": "<p><em>Gli Adepti hanno accesso alle biblioteche e alla rete della più antica organizzazione del mondo.</em></p><p><strong>Studio metodico.</strong> Quando fai una prova di Intelligenza (Arcano, Storia o Indagare), puoi aggiungere 1d4 al risultato. Puoi farlo un numero di volte pari al tuo bonus di competenza e recuperi gli usi spesi con un riposo lungo.</p><p><strong>Rete della Confraternita.</strong> Nelle sedi della Confraternita trovi alloggio modesto gratuito e accesso alle biblioteche.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "requirements": "",
+    "activities": {
+      "D95qkyCiyh5wFmFK": {
+        "_id": "D95qkyCiyh5wFmFK",
+        "type": "utility",
+        "name": "Studio metodico",
+        "activation": {
+          "type": "special",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "roll": {
+          "formula": "1d4",
+          "name": "Studio metodico",
+          "prompt": false,
+          "visible": true
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "archivi-della-confraternita",
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796051244586,
+    "modifiedTime": 1796051244592,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!FFadb62u9aElYwpn"
+}

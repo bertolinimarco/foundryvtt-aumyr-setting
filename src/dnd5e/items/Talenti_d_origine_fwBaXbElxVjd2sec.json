@@ -1,0 +1,23 @@
+{
+  "_id": "fwBaXbElxVjd2sec",
+  "name": "Talenti d'origine",
+  "type": "Item",
+  "sorting": "a",
+  "description": "",
+  "folder": null,
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796051244533,
+    "modifiedTime": 1796051244533,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!fwBaXbElxVjd2sec"
+}

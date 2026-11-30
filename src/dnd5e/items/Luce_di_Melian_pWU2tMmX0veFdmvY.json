@@ -5,18 +5,113 @@
   "_id": "pWU2tMmX0veFdmvY",
   "img": "icons/environment/people/cleric-orange.webp",
   "system": {
-    "description": {
-      "value": "<p>Soltanto pochi individui nascono con il Dono della Vita, un potere innato che consente loro di curare le ferite tramite il tocco e guarire dalle malattie in modo miracoloso. Costoro formano un gruppo scelto di protettori conosciuto come Luci di Melian. Si dice che i loro sensi possano avvertire il male in ogni sua manifestazione, così come zone di energia negativa, o alterazioni del velo della non-morte.</p><p>Nati con capacità divine innate, sono quasi sempre avviati verso carriere clericali. Sono individui positivi, intenti a seguire un proprio cammino di fede. Nei villaggi di frontiera sono sempre i benvenuti per via della loro empatia e capacità di guarire le ferite. Educati fin da giovani, il loro destino si snoda verso molteplici strade, una volta raggiunta l’età adulta. </p><p>Alcuni decidono di insediarsi in villaggi o città. Altri svolgono la carriera di avventurieri itineranti, decisi a portare il potere del Dono a chiunque incroci la loro strada.</p><h3></h3>",
-      "chat": ""
+    "advancement": {
+      "dJucBtHsKXE0VS1g": {
+        "_id": "dJucBtHsKXE0VS1g",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "dex",
+            "int"
+          ],
+          "recommendation": null
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "wLbRIknJv0RD40PD": {
+        "_id": "wLbRIknJv0RD40PD",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:med",
+            "skills:ins",
+            "tool:herb"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "hixKzHjBWtMRaSQq": {
+        "_id": "hixKzHjBWtMRaSQq",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.zx9eyEZys9tUoZbq",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "WOvdDoClxxaclbYd": {
+        "_id": "WOvdDoClxxaclbYd",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      }
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
       "revision": 1
     },
-    "startingEquipment": [],
+    "description": {
+      "value": "",
+      "chat": ""
+    },
     "identifier": "luce-di-melian",
-    "advancement": {}
+    "startingEquipment": []
   },
   "effects": [],
   "sort": 0,
@@ -25,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -33,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009568,
-    "modifiedTime": 1796045009568,
+    "modifiedTime": 1796051296494,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

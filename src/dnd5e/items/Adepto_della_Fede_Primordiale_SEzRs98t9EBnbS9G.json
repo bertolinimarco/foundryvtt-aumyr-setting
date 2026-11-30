@@ -4,18 +4,113 @@
   "_id": "SEzRs98t9EBnbS9G",
   "img": "icons/environment/wilderness/carved-standing-stone.webp",
   "system": {
-    "description": {
-      "value": "<p>Un adepto della Fede Primordiale spesso dedica la sua intera vita al culto, seguendo particolari modi e usanze tipici del Circolo di appartenenza. Per iniziarsi, tuttavia, non ci sono restrizioni razziali o di età di alcun tipo, è sufficiente essere riconosciuti degni dall’Anziano del Circolo.</p><p>Ogni Circolo induce i propri fedeli a seguire particolari principi; c’è chi conduce una vita più selvaggia e chi invece all’insegna della pace e dell’armonia, ma ogni affiliato è accomunato da un forte amore per la Natura in tutte le sue espressioni, in particolar modo verso gli aspetti riveriti dal Circolo di appartenenza. </p><p>Non mancano tuttavia fedeli che hanno deciso di vivere da eremiti, spesso nomadi o guardiani di luoghi sacri. Sebbene un adepto trascorra tutta la sua vita in un determinato bioma, non è così raro che qualcuno decida di darsi all’avventura; sia questo per aiutare un gruppo di avventurieri, sia per fare da messaggeri o ambasciatori presso altri Circoli. C’è chi decide di ritornare una volta compiuta la propria missione, ma c’è anche chi nell’avventura trova qualcosa di nuovo, come un amore per il viaggio o un’adorazione per un altro aspetto della Natura. </p><p>I Circoli più conosciuti dalla popolazione sono il Circolo delle Sabbie Roventi, il Circolo dell'Albero Eterno e il Circolo della Pietra Millenaria, rispettivamente collocati nel deserto, nelle foreste e nelle montagne. Girano voci anche su un ipotetico Circolo del Gelo, collocato probabilmente nelle zone più settentrionali di Aumyr.</p><h3></h3>",
-      "chat": ""
+    "advancement": {
+      "vdaCwjHABwhD5uoU": {
+        "_id": "vdaCwjHABwhD5uoU",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "cap": 2,
+          "points": 3,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "str",
+            "dex",
+            "cha"
+          ],
+          "recommendation": null
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "dJE9w2C47Ak17WAD": {
+        "_id": "dJE9w2C47Ak17WAD",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:nat",
+            "skills:med",
+            "tool:herb"
+          ],
+          "choices": []
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "iOfJ8cyazyII8W6W": {
+        "_id": "iOfJ8cyazyII8W6W",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "optional": false,
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.FMD97DOFHgdHBvjo",
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      },
+      "2x7NsrHwWG5WSzUK": {
+        "_id": "2x7NsrHwWG5WSzUK",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:standard:common"
+          ],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:standard:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "name": "",
+        "flags": {},
+        "hint": ""
+      }
     },
     "source": {
-      "custom": "Aumyr",
-      "rules": "2014",
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
       "revision": 1
     },
-    "startingEquipment": [],
+    "description": {
+      "value": "",
+      "chat": ""
+    },
     "identifier": "adepto-della-fede-primordiale",
-    "advancement": {}
+    "startingEquipment": []
   },
   "effects": [],
   "folder": "0QMzw1FmP6jzykb6",
@@ -25,7 +120,12 @@
     "ljiIY9Ecdw03yIbP": 3,
     "lGsD2c8lZAS7O1Pr": 3
   },
-  "flags": {},
+  "flags": {
+    "aumyr": {
+      "lang": "it",
+      "source": "almanac/backgrounds.md"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
@@ -33,7 +133,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009512,
-    "modifiedTime": 1796045009512,
+    "modifiedTime": 1796051296494,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },
