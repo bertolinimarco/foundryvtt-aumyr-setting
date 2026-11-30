@@ -6,9 +6,14 @@
 
 ## Principi
 
-- **Solo contenuti SRD 5.2** (regole 2024, CC-BY-4.0): incantesimi, condizioni, regole, talenti e
-  blocchi statistici citati qui sono tutti nel System Reference Document 5.2 (compendi `*24` di
-  dnd5e, licenza CC-BY-4.0 verificata documento per documento). Niente che sia solo nei manuali.
+- **SRD 5.2 come base** (regole 2024, CC-BY-4.0): incantesimi, condizioni, regole, talenti e
+  blocchi statistici dell'SRD si usano così come sono (compendi `*24` di dnd5e, licenza CC-BY-4.0
+  verificata documento per documento).
+- **Meccaniche originali di Aumyr** dove l'SRD non basta: talenti, tratti, poteri degli oggetti,
+  azioni dei PNG inventati da noi, purché compatibili con dnd5e, coerenti con le regole 2024 e
+  usabili in Foundry (Activities ed effetti automatizzabili). Nomi e testi sono nostri: niente che
+  sia copiato da contenuti non SRD (es. i talenti "Healer" o "Lucky" del manuale 2024 non si
+  usano, ma si può creare un talento di Aumyr con una funzione simile e un testo originale).
 - **Fonte "Aumyr"** su ogni documento (`source.book: "Aumyr"`). Dove la base è SRD, `license:
   CC-BY-4.0` e attribuzione nei crediti (vedi sotto).
 - **Niente marchi registrati.** Al posto di "D&D 5e" si scrive "5e" (es. "Aumyr – Oggetti 5e (IT)").
