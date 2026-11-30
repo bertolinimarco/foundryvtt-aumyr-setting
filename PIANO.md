@@ -75,6 +75,7 @@
 - Categoria **Panoramica / Overview / Aperçu** in testa: Foundry metteva in fondo le pagine senza categoria.
 - API: `game.modules.get("foundryvtt-aumyr-it").api` espone `openPanel()`, `importContent(kinds, lang)` e `switchLanguage(lang)`.
 - Verificato in Foundry: import IT (57 documenti, 178 note su 178), conversione in EN (nomi, categorie, cartelle e mappa EN, nessun duplicato), visibilità per lingua e stile. Poi ho eliminato dal mondo quello che avevo importato.
+- Nota per la fase 8: `en/almanac/backgrounds.md` ha i titoli dei background ancora in italiano.
 - Non ancora visto in Foundry: la categoria Panoramica, aggiunta dopo l'ultimo riavvio (il JSON generato è corretto).
 
 ## 1. Situazione attuale
