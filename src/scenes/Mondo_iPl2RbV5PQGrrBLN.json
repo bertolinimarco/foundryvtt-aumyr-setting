@@ -5622,7 +5622,7 @@
       "name": "Mondo",
       "background": {
         "color": "#999999",
-        "src": "modules/foundryvtt-aumyr-it/assets/maps/world-map-it-full.webp",
+        "src": "modules/aumyr/assets/maps/world-map-it-full.webp",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },

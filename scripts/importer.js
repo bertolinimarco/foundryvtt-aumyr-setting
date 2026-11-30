@@ -39,12 +39,28 @@ export async function importContent(kinds, lang) {
     const folder = await rootFolder(pack.documentName);
     const created = await pack.importAll({ folderId: folder.id, keepId: true, keepEmbeddedIds: true });
     count += created.length;
+    if ( pack.documentName === "JournalEntry" ) await relinkToWorld(created);
     // Folders that already existed keep their old name: align them with this language
     const renames = pack.folders.filter(f => game.folders.get(f.id) && (game.folders.get(f.id).name !== f.name))
       .map(f => ({ _id: f.id, name: f.name }));
     if ( renames.length ) await Folder.implementation.updateDocuments(renames);
   }
   return count;
+}
+
+/**
+ * Links between journals point to the compendium ("@UUID[Compendium.aumyr.aumyr-lore-it.JournalEntry.…]").
+ * Once imported with the same ids they must point to the world copies instead.
+ */
+async function relinkToWorld(journals) {
+  const source = `@UUID\\[Compendium\\.${MODULE_ID}\\.aumyr-lore-[a-z]+\\.JournalEntry\\.`;
+  const test = new RegExp(source);
+  const pattern = new RegExp(source, "g");
+  for ( const journal of journals ) {
+    const updates = journal.pages.filter(p => test.test(p.text?.content ?? ""))
+      .map(p => ({ _id: p.id, "text.content": p.text.content.replace(pattern, "@UUID[JournalEntry.") }));
+    if ( updates.length ) await journal.updateEmbeddedDocuments("JournalEntryPage", updates);
+  }
 }
 
 /** World documents imported from this module, grouped by language: { it: { lore: 21, maps: 5 }, … } */

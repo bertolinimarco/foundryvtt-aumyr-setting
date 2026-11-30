@@ -103,7 +103,7 @@
       "name": "Mondo (Fisica)",
       "background": {
         "color": "#999999",
-        "src": "modules/foundryvtt-aumyr-it/assets/maps/world-map-it-fullnolabels.webp",
+        "src": "modules/aumyr/assets/maps/world-map-it-fullnolabels.webp",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },

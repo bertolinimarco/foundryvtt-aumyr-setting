@@ -103,7 +103,7 @@
       "name": "Fivestar",
       "background": {
         "color": "#999999",
-        "src": "modules/foundryvtt-aumyr-it/assets/maps/fivestar_ld.webp",
+        "src": "modules/aumyr/assets/maps/fivestar_ld.webp",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },

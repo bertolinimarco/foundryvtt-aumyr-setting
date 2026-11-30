@@ -103,7 +103,7 @@
       "name": "Atanis",
       "background": {
         "color": "#999999",
-        "src": "modules/foundryvtt-aumyr-it/assets/maps/atanis_ld.webp",
+        "src": "modules/aumyr/assets/maps/atanis_ld.webp",
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },

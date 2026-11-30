@@ -1,7 +1,7 @@
 {
   "name": "Altus",
   "type": "npc",
-  "img": "modules/foundryvtt-aumyr-it/assets/npcs/altus.webp",
+  "img": "modules/aumyr/assets/npcs/altus.webp",
   "system": {
     "abilities": {
       "str": {

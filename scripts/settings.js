@@ -1,4 +1,4 @@
-export const MODULE_ID = "foundryvtt-aumyr-it";
+export const MODULE_ID = "aumyr";
 
 /** Content languages shipped with the module (compendiums aumyr-<kind>-<lang>) */
 export const LANGUAGES = { it: "Italiano", en: "English", fr: "Français" };

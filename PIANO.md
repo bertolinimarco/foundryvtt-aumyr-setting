@@ -4,7 +4,7 @@
 
 | Tema | Decisione |
 |---|---|
-| ID del modulo | Resta `foundryvtt-aumyr-it`. È lo standard Foundry: l'ID è tecnico e non si rinomina, perché chi ha installato il modulo continua a ricevere gli aggiornamenti e i link nei mondi esistenti restano validi. Il titolo diventa **"Aumyr"**. |
+| ID del modulo | **`aumyr`** (deciso il 30/11/2026). La v2 rompe già la compatibilità con la v1 (solo Foundry 14, compendi ristrutturati), quindi conviene un ID pulito adatto a un modulo multilingua. Va registrato come nuovo pacchetto su foundryvtt.com. Sul vecchio `foundryvtt-aumyr-it` va pubblicata un'ultima versione 1.x che rimanda al nuovo modulo. |
 | Fonte dei testi | Il repo del sito `aumyr-rpg-setting` (VuePress), che contiene IT, EN e FR. **Il modulo si genera da lì.** Niente più copia-incolla nell'editor di Foundry. |
 | Supporto v13 | No. Minimo `14`. L'attuale `1.0.0a` resta disponibile per chi è su v13. |
 | Lingua | Si sceglie da un **pannello di controllo del modulo**, separato dalla lingua di Foundry: per esempio interfaccia in inglese e contenuti in italiano. |
@@ -76,7 +76,8 @@
 - API: `game.modules.get("foundryvtt-aumyr-it").api` espone `openPanel()`, `importContent(kinds, lang)` e `switchLanguage(lang)`.
 - Verificato in Foundry: import IT (57 documenti, 178 note su 178), conversione in EN (nomi, categorie, cartelle e mappa EN, nessun duplicato), visibilità per lingua e stile. Poi ho eliminato dal mondo quello che avevo importato.
 - Nota per la fase 8: `en/almanac/backgrounds.md` ha i titoli dei background ancora in italiano.
-- Non ancora visto in Foundry: la categoria Panoramica, aggiunta dopo l'ultimo riavvio (il JSON generato è corretto).
+- All'import, i link tra diari vengono riscritti per puntare alle copie nel mondo invece che ai compendi.
+- Verificato dopo il cambio ID in `aumyr`: 8 compendi caricati, categoria Panoramica in testa, 178 note su 178, 87 link tutti verso il mondo e nessun link rotto.
 
 ## 1. Situazione attuale
 
