@@ -32,15 +32,15 @@
 | **Avonder** | Umano (sangue fatato) | Bardo (Sapienza) 12 / Mago (Evocatore) 5 / Ladro (Furfante) 3 | 20 | Saggio | Sangue di ninfa · Archivista di Gnosis · Mani d'Arcanista · Vecchie conoscenze |
 | **Argonos** | Umano | Guerriero (Campione) 10 / Ladro (Furfante) 3 | 13 | Criminale | Re di Damodar · Lupo di mare |
 | **Hakkan III** | Umano | Bardo (Collegio della Sapienza) | 9 | Saggio (al posto di "Nobile") | Paranoia imperiale · Araldo della Luce |
-| **Narak** | Umano (Nativo) | Chierico (Dominio della Vita) | 15 | Accolito | Tra i mondi · Eco del Piano Temporale · Profeta |
+| **Narak** | Nativo | Druido (Circolo della Terra) | 15 | Accolito | Tra i mondi · Eco del Piano Temporale · Profeta |
 | **Mannequin** | Spirito (Folletto) | Bardo (Collegio della Sapienza) | 12 | Criminale | Molte maschere · Natura di spirito · Illusione vivente |
 | Paartuk il Caduto | — | mostro: Mummy Lord (GS 15) | — | — | Re di Thanaros |
 | *Storici* | | | | | |
-| Arak-Thorak | Umano (Nativo) | Barbaro (Berserker) | 17 | Soldato | Cavalcadraghi · Profeta del Grande Padre |
+| Arak-Thorak | Nativo | Barbaro (Berserker) | 17 | Soldato | Cavalcadraghi · Profeta del Grande Padre |
 | Beonur | Umano | Barbaro (Berserker) | 15 | Soldato | Unificatore dei clan |
 | Arrus Highpine | Umano | Guerriero (Campione) | 12 | Saggio | Lettore del campo di battaglia · Filosofo |
 | Arvath Lindale | Umano | Ladro (Furfante) | 12 | Saggio | Esploratore degli Askari |
-| Tar-Alund | Umano (Nativo) | Chierico (Dominio della Vita) | 17 | Accolito | Veggente cieco · Profezia dei Cinque |
+| Tar-Alund | Nativo | Chierico (Dominio della Vita) | 17 | Accolito | Veggente cieco · Profezia dei Cinque |
 
 ## Un talento comune: «Prescelto»
 
@@ -189,22 +189,29 @@ arcana pura, Avonder sa un po' di tutto e trova sempre il modo.
 - Nota per il DM: è sempre scortato (2 cavalieri, un capitano delle guardie, un mago consigliere,
   a volte Mannequin).
 
-### Narak — Chierico (Dominio della Vita) 15
+### Narak — Druido (Circolo della Terra) 15, Nativo
+Sacerdote e profeta dei Nativi, viaggia per il mondo ad avvertire i popoli; vede il Velo, il Piano
+Temporale e il Piano delle Ombre.
 - **Caratteristiche**: For 10, Des 12, Cos 14, Int 12, Sag 20, Car 14.
-- **Incantesimi principali**: *Augury*, *Clairvoyance*, *Divination*, *Commune*, *Scrying*,
-  *True Seeing*, *Etherealness*, *Holy Aura* (8°).
-
-> L'SRD ha solo il Dominio della Vita. Un **Dominio del Velo** originale di Aumyr (divinazione e
-> piani) sarebbe più adatto a Narak: si può scrivere in un secondo momento.
+- **Dalla classe (SRD)**: Druidico, Ordine primordiale (*Mago*: un trucchetto in più e bonus a
+  Arcano/Natura), Forma selvatica, Compagno selvatico, Furia elementale, Rinascita selvatica;
+  Circolo della Terra: Aiuto della terra, Incantesimi del circolo, Recupero naturale, Protezione
+  della natura, Santuario della natura (liv. 14).
+- **Terra del circolo**: *Temperata* oppure *Tropicale* (dipende da com'è Inkari: da decidere).
+- **Incantesimi principali** (tutti dalla lista del druido SRD): *Guidance*, *Druidcraft*; *Augury*,
+  *Locate Object*, *Pass without Trace*; *Dispel Magic*, *Speak with Plants*; *Divination*,
+  *Locate Creature*; *Commune with Nature*, *Scrying*; *Find the Path*, *Transport via Plants*;
+  *Plane Shift*, *Mirage Arcane*; *Control Weather* (8°).
 
 **Poteri di Aumyr**
 - **Tra i mondi** — vedi nel Piano Etereo e nel Piano delle Ombre fino a 18 m; le creature
   invisibili o eteree entro quella distanza non hanno vantaggio contro di te. Una volta per riposo
-  lungo lanci *Etherealness* senza slot.
+  lungo lanci *Etherealness* senza slot (non è un incantesimo da druido: è il suo dono).
 - **Eco del Piano Temporale** — una volta per riposo breve, come reazione quando una creatura che
   vedi colpisce o supera un tiro salvezza, la costringi a ritirare il dado (vede già cosa succederà).
-- **Profeta** — *Divination* e *Commune* sono sempre preparati e non hanno costo in componenti; le
-  sue visioni contano come informazioni affidabili per la Confraternita (narrativo).
+- **Profeta** — *Divination* è sempre preparato; una volta per riposo lungo lanci anche *Commune*
+  (incantesimo da chierico) senza slot. Le sue visioni contano come informazioni affidabili per la
+  Confraternita (narrativo).
 
 ### Mannequin — Bardo (Collegio della Sapienza) 12
 - **Caratteristiche**: For 8, Des 16, Cos 12, Int 16, Sag 12, Car 20.
@@ -243,6 +250,38 @@ Per flashback, visioni, fantasmi o avventure nel passato.
   alla condizione accecato, vista cieca 9 m. *Profezia dei Cinque*: narrativo (aggancio per
   campagne).
 
+## Specie: Nativo (proposta)
+
+Oggi la specie "Nativo" nel compendio degli oggetti ha solo taglia Media, velocità 9 m, competenza
+in Storia e il tratto *Il Marchio* senza effetti. Dal sito (`society/README.md`): simili agli umani,
+tratti olivastri e selvaggi, cranio leggermente allungato; custodi della **Tradizione** (pergamene,
+tavole, profezie); curiosi, brillanti, adatti a qualsiasi ruolo, orgogliosi e fedeli; colpiti dal
+**Marchio**, una maledizione che rende difficile la sopravvivenza dei neonati e che molti
+attribuiscono agli antichi Askari.
+
+Come le specie 2024: **nessun bonus alle caratteristiche**, tre o quattro tratti. La specie esistente
+si arricchisce mantenendo il suo ID (chi l'ha già usata la vede aggiornata dopo l'import).
+
+- **Tipo** Umanoide · **Taglia** Media · **Velocità** 9 m · **Lingue**: Comune e Nativo.
+- **Custode della Tradizione** — competenza in Storia e in un'abilità a scelta tra Intuizione,
+  Natura, Religione e Sopravvivenza. Sai leggere le pergamene e le tavole della Tradizione.
+- **Presagio** — conosci il trucchetto *Guidance*. Dal 3° livello puoi lanciare *Augury* una volta
+  per riposo lungo senza slot; dal 5° livello anche *Clairvoyance*, una volta per riposo lungo.
+  Caratteristica da incantatore: Saggezza (o Intelligenza, a scelta quando scegli la specie).
+  Sono la radice delle profezie dei Nativi (Narak, Tar-Alund).
+- **Sopravvissuto al Marchio** (dà meccaniche al tratto *Il Marchio* che c'è già) — chi supera
+  l'infanzia è temprato: vantaggio ai tiri salvezza contro le malattie e contro la condizione
+  avvelenato. Nelle rovine e nelle tombe Askari alcune protezioni e creature reagiscono al Marchio
+  (decide il DM: un aggancio narrativo, non un malus).
+
+*Alternativa più "umana"*: al posto di *Presagio*, **Ingegno dei Nativi** — un talento d'origine SRD
+a scelta (Alert, Magic Initiate, Savage Attacker, Skilled), come la versatilità dell'Umano. Più
+adatto a Nativi guerrieri ed esploratori, meno ai profeti.
+
+Automazione in Foundry: avanzamenti della specie (abilità a scelta, incantesimi concessi con usi per
+riposo lungo), effetto attivo per il vantaggio contro malattie e veleno. Testi EN/FR in
+`content/rules/`; il nome e la descrizione della specie restano quelli del sito.
+
 ## Come la applico
 
 1. Creo ogni scheda di tipo personaggio nel compendio IT mantenendo l'ID della scheda descrittiva
@@ -257,7 +296,9 @@ Per flashback, visioni, fantasmi o avventure nel passato.
 
 1. Serenil e il **Calice di Melian**.
 2. Specie di Serenil (lunga vita: elfa? umana resa longeva da Melian?).
-3. Narak e Tar-Alund: chierici della Vita (SRD) o un **Dominio del Velo** originale?
+3. Tar-Alund: chierico della Vita come ora, o druido come Narak? Terra del circolo di Narak:
+   temperata o tropicale?
+7. Specie Nativo: *Presagio* (profeti) o *Ingegno dei Nativi* (più versatile)?
 4. I personaggi storici: tutti, alcuni o nessuno per ora?
 5. Livelli: va bene la scala (Altus e Avonder 20, Serenil 17, Herras e Narak 15, Argonos 13,
    Mannequin 12, Hakkan 9)?
