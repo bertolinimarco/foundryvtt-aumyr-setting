@@ -1,6 +1,8 @@
 # Proposta: le Figure storiche come PNG 5e
 
-> **Stato: bozza da approvare.** Correggi pure: classi, livelli, specie, background, poteri.
+> **Stato: approvata il 01/12/2026** con le scelte consigliate: Morgaine Warlock, Sari Stregone,
+> Akum-Ra Barbaro, Garik e Joan multiclasse.
+> **Prima: bozza da approvare.** Correggi pure: classi, livelli, specie, background, poteri.
 > Stesso metodo dei Personaggi famosi (`proposta-personaggi-5e.md`): schede **NPC con le classi SRD
 > 5.2** (livelli, slot, incantesimi completi; PF con la regola dei mostri), background di Aumyr dove
 > calzano, **due poteri originali** a testa con testi IT/EN/FR. Nomi, descrizioni e ritratti dal sito
