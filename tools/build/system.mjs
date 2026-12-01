@@ -126,6 +126,11 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
       }
       described.add(`${where.file}#${where.path.join(".")}`);
       const { ref, loc } = trees[where.file];
+      // A sheet left in the parent folder of a stub source with subfolders goes into its section's folder
+      const stub = (config.stubs ?? []).find(s => s.kind === kind && s.source === where.file && s.subfolders);
+      if ( stub && (doc.folder === stub.folder) && (where.path.length === 2) ) {
+        doc.folder = stubId(`stub:${kind}:${where.file}@${slug(ref.children[where.path[0]].text)}`);
+      }
       const node = localNode(ref, loc, where.path);
       const used = node ?? where.path.reduce((n, i) => n.children[i], ref);
       if ( node || lang === C.REFERENCE ) result.translated++;
