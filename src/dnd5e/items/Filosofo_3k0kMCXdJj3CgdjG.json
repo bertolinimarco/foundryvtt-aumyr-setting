@@ -1,0 +1,129 @@
+{
+  "name": "Filosofo",
+  "type": "feat",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "filosofo",
+    "description": {
+      "value": "<p>Filosofo oltre che guerriero: hai maestria in Storia e Intuizione.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [
+    {
+      "_id": "9VOBER64c4rsWzaW",
+      "name": "Filosofo",
+      "img": "icons/sundries/books/book-worn-brown-grey.webp",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "key": "system.skills.his.value",
+            "value": "2",
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "KVmQ2BXcKL9KQ4yp",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.skills.ins.value",
+            "value": "2",
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "05oyBCDYRVELDNxy",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796143980641,
+        "modifiedTime": 1796143980641,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!3k0kMCXdJj3CgdjG.9VOBER64c4rsWzaW"
+    }
+  ],
+  "_id": "3k0kMCXdJj3CgdjG",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796143980641,
+    "modifiedTime": 1796143980643,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!3k0kMCXdJj3CgdjG"
+}

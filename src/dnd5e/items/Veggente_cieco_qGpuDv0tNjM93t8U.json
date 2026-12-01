@@ -1,0 +1,129 @@
+{
+  "name": "Veggente cieco",
+  "type": "feat",
+  "img": "icons/magic/perception/third-eye-blue-red.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "veggente-cieco",
+    "description": {
+      "value": "<p>Sei cieco dalla nascita, ma vedi oltre gli occhi: sei immune alla condizione accecato e hai vista cieca entro 9 metri.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [
+    {
+      "_id": "iudX20bfthjUhjtQ",
+      "name": "Veggente cieco",
+      "img": "icons/magic/perception/third-eye-blue-red.webp",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.ci.value",
+            "value": "blinded",
+            "type": "add",
+            "phase": "initial",
+            "_id": "ibfWTufrlcvLj345",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.attributes.senses.ranges.blindsight",
+            "value": "30",
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "yarUUQZWgvmB6zBk",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796143980642,
+        "modifiedTime": 1796143980642,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!qGpuDv0tNjM93t8U.iudX20bfthjUhjtQ"
+    }
+  ],
+  "_id": "qGpuDv0tNjM93t8U",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796143980642,
+    "modifiedTime": 1796143980643,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!qGpuDv0tNjM93t8U"
+}

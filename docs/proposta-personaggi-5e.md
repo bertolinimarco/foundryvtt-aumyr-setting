@@ -1,7 +1,9 @@
 # Proposta: i Personaggi famosi come personaggi 5e con classe e livello
 
 > **Stato: approvata il 01/12/2026** (decisioni in fondo). **Fatti** (01/12/2026): Altus, la specie Nativo e tutti i personaggi vivi (Serenil, Herras, Avonder,
-> Argonos, Hakkan III, Narak, Mannequin) più Paartuk. Restano i personaggi storici.
+> Argonos, Hakkan III, Narak, Mannequin) più Paartuk e i personaggi storici (Arak-Thorak GS 13,
+> Tar-Alund 12, Beonur 11, Arrus Highpine 9, Arvath Lindale 9). Arvath usa il background
+> Esploratore di Dorne. Tutti come schede NPC con le classi.
 > Differenze rispetto al testo sotto: il potere di luce di Serenil si chiama **Splendore di Melian**
 > ("Luce di Melian" è un background, che lei usa); Serenil ha il background Luce di Melian, Narak
 > Adepto della Fede Primordiale, Hakkan Adepto della Confraternita; incantesimi non SRD sostituiti.

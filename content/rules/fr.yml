@@ -320,3 +320,41 @@ documents:
     name: Esprit
     description: |
       Un esprit qui a pris une forme tangible. Espèce réservée aux personnages du module, comme Mannequin.
+  gv3QLkk5fcpCeuED:
+    name: Chevaucheur de dragons
+    description: |
+      Un jeune dragon rouge est votre monture et combat à vos côtés. Vous avez la résistance aux dégâts de feu, et les dragons rouges ne vous attaquent pas s'ils ne sont pas provoqués.
+    effects: { JkvcjEXgjmxPlpdQ: Chevaucheur de dragons }
+  p7Oq2kuwBNZGxHkK:
+    name: Prophète du Grand Père
+    description: |
+      Les guerriers natifs voient en vous un prophète du Grand Père. Les alliés natifs à 9 mètres ou moins de vous ont l'avantage aux jets de sauvegarde pour éviter ou mettre fin à l'état effrayé.
+  HTXmeG6pKOIyMKpO:
+    name: Unificateur des clans
+    description: |
+      Une fois par repos long, quand vous entrez en rage, les alliés à 9 mètres ou moins de vous gagnent des points de vie temporaires égaux à votre niveau.
+    activities: { Nj4mM2zHzUH53dDr: Cri des clans }
+  QOkCAhcXOsncLdRD:
+    name: Lecteur du champ de bataille
+    description: |
+      Vous prévoyez les mouvements de vos ennemis. Par une réaction, quand une créature que vous voyez effectue une attaque, vous pouvez lui imposer le désavantage au jet. Vous pouvez le faire un nombre de fois égal à votre modificateur d'Intelligence (minimum une fois), et vous récupérez toutes les utilisations à la fin d'un repos long.
+    activities: { JzaTIPcKaq15sr7i: Coup prévu }
+  3k0kMCXdJj3CgdjG:
+    name: Philosophe
+    description: |
+      Philosophe autant que guerrier : vous avez l'expertise en Histoire et en Intuition.
+    effects: { 9VOBER64c4rsWzaW: Philosophe }
+  vfRAJy4p2OESQtKd:
+    name: Explorateur des Askari
+    description: |
+      Vous avez découvert le mythe des anciens Askari. Vous lisez l'askarien ; vous avez l'avantage aux tests pour trouver et désamorcer les pièges dans les ruines askari, et vous ne vous perdez jamais dans un donjon que vous avez déjà parcouru.
+    effects: { tQaRBTemu3lcX4dD: Explorateur des Askari }
+  qGpuDv0tNjM93t8U:
+    name: Voyant aveugle
+    description: |
+      Vous êtes aveugle de naissance, mais vous voyez au-delà des yeux : vous êtes immunisé contre l'état aveuglé et vous avez la vision aveugle à 9 mètres.
+    effects: { iudX20bfthjUhjtQ: Voyant aveugle }
+  E9ZxNy6lHCDBhIZ6:
+    name: Prophétie des Cinq
+    description: |
+      Vous avez prévu l'Arrivée des Cinq sur Aumyr et le début d'une nouvelle Ère. Vos prophéties, conservées par la Tradition, peuvent guider des campagnes entières : le MJ décide.

@@ -320,3 +320,41 @@ documents:
     name: Spirit
     description: |
       A spirit that has taken a tangible form. A species reserved for the characters of the module, such as Mannequin.
+  gv3QLkk5fcpCeuED:
+    name: Dragon Rider
+    description: |
+      A young red dragon is your mount and fights at your side. You have Resistance to Fire damage, and red dragons don't attack you unless provoked.
+    effects: { JkvcjEXgjmxPlpdQ: Dragon Rider }
+  p7Oq2kuwBNZGxHkK:
+    name: Prophet of the Great Father
+    description: |
+      Native warriors see you as a prophet of the Great Father. Native allies within 30 feet of you have Advantage on saving throws to avoid or end the Frightened condition.
+  HTXmeG6pKOIyMKpO:
+    name: Uniter of the Clans
+    description: |
+      Once per Long Rest, when you enter your Rage, allies within 30 feet of you gain Temporary Hit Points equal to your level.
+    activities: { Nj4mM2zHzUH53dDr: Cry of the Clans }
+  QOkCAhcXOsncLdRD:
+    name: Reader of the Battlefield
+    description: |
+      You foresee your enemies' moves. As a Reaction when a creature you can see makes an attack, you can impose Disadvantage on the roll. You can do this a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+    activities: { JzaTIPcKaq15sr7i: Foreseen Move }
+  3k0kMCXdJj3CgdjG:
+    name: Philosopher
+    description: |
+      A philosopher as well as a warrior: you have Expertise in History and Insight.
+    effects: { 9VOBER64c4rsWzaW: Philosopher }
+  vfRAJy4p2OESQtKd:
+    name: Explorer of the Askari
+    description: |
+      You uncovered the myth of the ancient Askari. You can read Askarian; you have Advantage on checks to find and disarm traps in Askari ruins, and you never get lost in a dungeon you have already explored.
+    effects: { tQaRBTemu3lcX4dD: Explorer of the Askari }
+  qGpuDv0tNjM93t8U:
+    name: Blind Seer
+    description: |
+      You have been blind since birth, but you see beyond the eyes: you have Immunity to the Blinded condition and Blindsight within 30 feet.
+    effects: { iudX20bfthjUhjtQ: Blind Seer }
+  E9ZxNy6lHCDBhIZ6:
+    name: Prophecy of the Five
+    description: |
+      You foresaw the Arrival of the Five on Aumyr and the beginning of a new Age. Your prophecies, kept by the Tradition, can guide entire campaigns: the DM decides.
