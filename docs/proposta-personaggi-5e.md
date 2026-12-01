@@ -298,8 +298,8 @@ riposo lungo), effetto attivo per il vantaggio contro malattie e veleno. Testi E
 2. Specie di Serenil (lunga vita: elfa? umana resa longeva da Melian?).
 3. Tar-Alund: chierico della Vita come ora, o druido come Narak? Terra del circolo di Narak:
    temperata o tropicale?
-7. Specie Nativo: *Presagio* (profeti) o *Ingegno dei Nativi* (più versatile)?
 4. I personaggi storici: tutti, alcuni o nessuno per ora?
 5. Livelli: va bene la scala (Altus e Avonder 20, Serenil 17, Herras e Narak 15, Argonos 13,
    Mannequin 12, Hakkan 9)?
 6. Avonder: *Wish* tra i Segreti magici (sarebbe l'unico, insieme ad Altus, a poterlo lanciare)?
+7. Specie Nativo: *Presagio* (profeti) o *Ingegno dei Nativi* (più versatile)?
