@@ -178,7 +178,7 @@ Due a testa; tra parentesi come si automatizza in Foundry.
 ## Domande aperte
 
 1. Livelli e GS vanno bene? (Kaien 16, Kellon 15, Dyamira e Sari 14 i più alti.)
-2. Garik e Joan multiclasse o classe singola?
+2. ~~Garik e Joan multiclasse o classe singola?~~ **Deciso: multiclasse** (Garik Ladro 8 / Bardo 3, Joan Guerriero 6 / Ladro 5).
 3. Morgaine **Warlock** (patto con il vampiro) o Mago?
 4. Sari **Stregone** (talento innato) o Maga dell'Accademia Grigia?
 5. Akum-Ra **Barbaro** (gladiatore) o Guerriero (comandante)?
