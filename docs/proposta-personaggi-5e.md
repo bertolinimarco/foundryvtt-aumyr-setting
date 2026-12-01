@@ -1,6 +1,6 @@
 # Proposta: i Personaggi famosi come personaggi 5e con classe e livello
 
-> **Stato: approvata il 01/12/2026** (decisioni in fondo). In corso: Altus e la specie Nativo.
+> **Stato: approvata il 01/12/2026** (decisioni in fondo). **Fatti**: Altus e la specie Nativo (01/12/2026). Prossimi: gli altri personaggi vivi.
 > **Prima: bozza da approvare.** Correggi pure questo file: classi, livelli, caratteristiche,
 > incantesimi, poteri. Una volta approvata la applico nel compendio IT (`aumyr-npcs-it`), poi
 > `npm run pull`; i testi EN/FR dei poteri di Aumyr vanno in `content/rules/`.
@@ -27,7 +27,7 @@
 
 | Personaggio | Specie | Classe (sottoclasse SRD) | Liv. | Background | Poteri di Aumyr |
 |---|---|---|---|---|---|
-| **Altus** | Umano | Mago (Evocatore) | 20 | Saggio | Prescelto di Normod · Codice inflessibile · Vesti della Conoscenza |
+| **Altus** | Umano | Mago (Evocatore) | 20 | Saggio di Gnosis (Aumyr) | Prescelto di Normod · Codice inflessibile · Vesti della Conoscenza |
 | **Serenil Emuniel** | da definire (lunga vita) | Chierica (Dominio della Vita) | 17 | Accolito | Prescelta di Melian · Premonizione |
 | **Herras l'Immortale** | Costrutto (forma umana) | Paladino (Giuramento di Devozione) | 15 | Soldato | Corpo costrutto · Mente inviolabile · Anima immortale · Guardiano della Profetessa |
 | **Avonder** | Umano (sangue fatato) | Bardo (Sapienza) 12 / Mago (Evocatore) 5 / Ladro (Furfante) 3 | 20 | Saggio | Sangue di ninfa · Archivista di Gnosis · Mani d'Arcanista · Vecchie conoscenze |
@@ -57,7 +57,11 @@ diverso per ogni divinità. Così in futuro si possono aggiungere altri Prescelt
 ## Dettaglio
 
 ### Altus — Mago (Evocatore) 20
-- **Caratteristiche**: For 10, Des 14, Cos 14, Int 21, Sag 15, Car 16 (Int 20 + dono epico).
+- **Caratteristiche** (come costruito: 27 punti + background + aumenti): For 8, Des 14, Cos 16, Int 21,
+  Sag 14, Car 10; 142 PF; CA 14 con le Vesti (17 con *Mage Armor*).
+- **Origine**: Umano (Intraprendente, Abile → Indagare, Versatile → *Alert*); background **Saggio di
+  Gnosis** di Aumyr (Arcano, Intuizione, calligrafo, talento *La Conoscenza*: *Guidance*, *Identify*
+  1/riposo lungo, lingua Askarian).
 - **Dalla classe (SRD)**: Recupero arcano, Studioso, Memorizzare incantesimo, Rituali;
   Evocatore: Trucchetto potenziato, Scolpire incantesimi, Evocazione potenziata, Sovraccarico.
 - **Padronanza degli incantesimi** (liv. 18): *Shield* e *Misty Step* a volontà.
