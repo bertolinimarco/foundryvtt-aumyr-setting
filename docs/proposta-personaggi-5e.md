@@ -259,12 +259,16 @@ tavole, profezie); curiosi, brillanti, adatti a qualsiasi ruolo, orgogliosi e fe
 **Marchio**, una maledizione che rende difficile la sopravvivenza dei neonati e che molti
 attribuiscono agli antichi Askari.
 
-Come le specie 2024: **nessun bonus alle caratteristiche**, tre o quattro tratti. La specie esistente
+Come le specie 2024: **nessun bonus alle caratteristiche**, quattro tratti. **Scelta: Presagio.** La specie esistente
 si arricchisce mantenendo il suo ID (chi l'ha già usata la vede aggiornata dopo l'import).
 
-- **Tipo** Umanoide · **Taglia** Media · **Velocità** 9 m · **Lingue**: Comune e Nativo.
+- **Tipo** Umanoide · **Taglia** Media · **Velocità** 9 m · **Lingue**: Comune e **Askari**.
 - **Custode della Tradizione** — competenza in Storia e in un'abilità a scelta tra Intuizione,
   Natura, Religione e Sopravvivenza. Sai leggere le pergamene e le tavole della Tradizione.
+- **Eredi degli Antichi** — parli, leggi e scrivi l'**Askari**, la lingua degli Antichi (la lingua
+  esotica che il modulo aggiunge già ai mondi dnd5e). Nelle rovine, nei dungeon e nei luoghi antichi
+  puoi leggere iscrizioni, avvertimenti e indizi che gli altri non capiscono: un aggancio per il DM.
+  Automazione: avanzamento "Tratto" con la lingua `languages:exotic:askari`.
 - **Presagio** — conosci il trucchetto *Guidance*. Dal 3° livello puoi lanciare *Augury* una volta
   per riposo lungo senza slot; dal 5° livello anche *Clairvoyance*, una volta per riposo lungo.
   Caratteristica da incantatore: Saggezza (o Intelligenza, a scelta quando scegli la specie).
@@ -274,7 +278,7 @@ si arricchisce mantenendo il suo ID (chi l'ha già usata la vede aggiornata dopo
   avvelenato. Nelle rovine e nelle tombe Askari alcune protezioni e creature reagiscono al Marchio
   (decide il DM: un aggancio narrativo, non un malus).
 
-*Alternativa più "umana"*: al posto di *Presagio*, **Ingegno dei Nativi** — un talento d'origine SRD
+*Scartata* (scelta: *Presagio*): **Ingegno dei Nativi** — un talento d'origine SRD
 a scelta (Alert, Magic Initiate, Savage Attacker, Skilled), come la versatilità dell'Umano. Più
 adatto a Nativi guerrieri ed esploratori, meno ai profeti.
 
@@ -302,4 +306,3 @@ riposo lungo), effetto attivo per il vantaggio contro malattie e veleno. Testi E
 5. Livelli: va bene la scala (Altus e Avonder 20, Serenil 17, Herras e Narak 15, Argonos 13,
    Mannequin 12, Hakkan 9)?
 6. Avonder: *Wish* tra i Segreti magici (sarebbe l'unico, insieme ad Altus, a poterlo lanciare)?
-7. Specie Nativo: *Presagio* (profeti) o *Ingegno dei Nativi* (più versatile)?
