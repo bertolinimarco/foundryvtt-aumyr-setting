@@ -262,13 +262,13 @@ attribuiscono agli antichi Askari.
 Come le specie 2024: **nessun bonus alle caratteristiche**, quattro tratti. **Scelta: Presagio.** La specie esistente
 si arricchisce mantenendo il suo ID (chi l'ha già usata la vede aggiornata dopo l'import).
 
-- **Tipo** Umanoide · **Taglia** Media · **Velocità** 9 m · **Lingue**: Comune e **Askari**.
+- **Tipo** Umanoide · **Taglia** Media · **Velocità** 9 m · **Lingue**: Comune e **Askarian**.
 - **Custode della Tradizione** — competenza in Storia e in un'abilità a scelta tra Intuizione,
   Natura, Religione e Sopravvivenza. Sai leggere le pergamene e le tavole della Tradizione.
-- **Eredi degli Antichi** — parli, leggi e scrivi l'**Askari**, la lingua degli Antichi (la lingua
-  esotica che il modulo aggiunge già ai mondi dnd5e). Nelle rovine, nei dungeon e nei luoghi antichi
+- **Eredi degli Antichi** — parli, leggi e scrivi l'**Askarian**, la lingua degli Antichi (gli Askari).
+  **C'è già**: la specie la concede oggi con l'effetto "Lingua degli Antichi" (chiave `askari`, la lingua
+  esotica che il modulo aggiunge ai mondi dnd5e); qui si aggiunge solo il testo del tratto. Nelle rovine, nei dungeon e nei luoghi antichi
   puoi leggere iscrizioni, avvertimenti e indizi che gli altri non capiscono: un aggancio per il DM.
-  Automazione: avanzamento "Tratto" con la lingua `languages:exotic:askari`.
 - **Presagio** — conosci il trucchetto *Guidance*. Dal 3° livello puoi lanciare *Augury* una volta
   per riposo lungo senza slot; dal 5° livello anche *Clairvoyance*, una volta per riposo lungo.
   Caratteristica da incantatore: Saggezza (o Intelligenza, a scelta quando scegli la specie).

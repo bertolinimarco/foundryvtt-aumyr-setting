@@ -55,7 +55,7 @@ Hooks.on("renderCompendiumDirectory", (app, html) => {
   }
 });
 
-/** Aumyr languages for dnd5e worlds: Askari, the language of the Ancients (exotic) */
+/** Aumyr languages for dnd5e worlds: Askarian, the language of the Ancients (exotic; key "askari" kept for existing actors) */
 function registerLanguages() {
   const exotic = CONFIG.DND5E?.languages?.exotic;
   if ( !exotic ) return;
