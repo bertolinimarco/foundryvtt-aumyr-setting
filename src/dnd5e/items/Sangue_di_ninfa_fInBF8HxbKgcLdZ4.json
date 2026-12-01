@@ -1,0 +1,195 @@
+{
+  "name": "Sangue di ninfa",
+  "type": "feat",
+  "img": "icons/magic/nature/leaf-glow-green.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "sangue-di-ninfa",
+    "description": {
+      "value": "<p>Nelle tue vene scorre il sangue di una ninfa dei boschi. Hai vantaggio ai tiri salvezza per non essere affascinato e la magia non può addormentarti. Parli il Silvano.</p><p>Una volta per riposo lungo, in un bosco o in un luogo naturale, puoi lanciare @UUID[Compendium.dnd5e.spells24.Item.phbsplPasswithou]{Pass without Trace} senza spendere uno slot.</p>",
+      "chat": ""
+    },
+    "activities": {
+      "8TKVjp9ZCr9c8ulN": {
+        "_id": "8TKVjp9ZCr9c8ulN",
+        "type": "cast",
+        "name": "Passo silvano",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplPasswithou",
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": true,
+          "challenge": {
+            "override": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [
+    {
+      "_id": "MMUalIRKH15OAmFZ",
+      "name": "Sangue di ninfa",
+      "img": "icons/magic/nature/leaf-glow-green.webp",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.languages.value",
+            "value": "sylvan",
+            "type": "add",
+            "phase": "initial",
+            "_id": "RQrP3fBv1LkzJmls",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796143033008,
+        "modifiedTime": 1796143033008,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!fInBF8HxbKgcLdZ4.MMUalIRKH15OAmFZ"
+    }
+  ],
+  "_id": "fInBF8HxbKgcLdZ4",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796143033008,
+    "modifiedTime": 1796143033014,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!fInBF8HxbKgcLdZ4"
+}

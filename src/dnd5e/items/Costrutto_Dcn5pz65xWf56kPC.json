@@ -1,0 +1,79 @@
+{
+  "name": "Costrutto",
+  "type": "race",
+  "img": "icons/commodities/tech/cog-brass.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "costrutto",
+    "type": {
+      "value": "construct",
+      "subtype": "",
+      "custom": ""
+    },
+    "movement": {
+      "units": "ft",
+      "speeds": {
+        "walk": "30"
+      },
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "description": {
+      "value": "<p>Un corpo artificiale di complessità eccezionale, animato da un'anima. Specie riservata ai personaggi del modulo, come Herras l'Immortale.</p>",
+      "chat": ""
+    },
+    "advancement": {
+      "zMuGZbBabvJcso4S": {
+        "_id": "zMuGZbBabvJcso4S",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
+    "senses": {
+      "ranges": {
+        "blindsight": null,
+        "darkvision": null,
+        "tremorsense": null,
+        "truesight": null
+      },
+      "units": "m",
+      "special": ""
+    }
+  },
+  "_id": "Dcn5pz65xWf56kPC",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796143033013,
+    "modifiedTime": 1796143033015,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Dcn5pz65xWf56kPC"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Re di Thanaros",
+  "type": "feat",
+  "img": "icons/commodities/treasure/crown-gold-satin-gems-red.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "re-di-thanaros",
+    "description": {
+      "value": "<p>Nella sua tomba i non morti obbediscono soltanto a Paartuk. Mentre si trova nella sua tana, ogni tentativo di scacciarlo o di controllarlo con la magia fallisce automaticamente.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [],
+  "_id": "XPVe2NvrRJkEsvq3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796143033013,
+    "modifiedTime": 1796143033015,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!XPVe2NvrRJkEsvq3"
+}

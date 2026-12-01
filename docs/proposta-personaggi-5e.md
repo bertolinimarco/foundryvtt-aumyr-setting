@@ -1,6 +1,10 @@
 # Proposta: i Personaggi famosi come personaggi 5e con classe e livello
 
-> **Stato: approvata il 01/12/2026** (decisioni in fondo). **Fatti**: Altus e la specie Nativo (01/12/2026). Prossimi: gli altri personaggi vivi.
+> **Stato: approvata il 01/12/2026** (decisioni in fondo). **Fatti** (01/12/2026): Altus, la specie Nativo e tutti i personaggi vivi (Serenil, Herras, Avonder,
+> Argonos, Hakkan III, Narak, Mannequin) più Paartuk. Restano i personaggi storici.
+> Differenze rispetto al testo sotto: il potere di luce di Serenil si chiama **Splendore di Melian**
+> ("Luce di Melian" è un background, che lei usa); Serenil ha il background Luce di Melian, Narak
+> Adepto della Fede Primordiale, Hakkan Adepto della Confraternita; incantesimi non SRD sostituiti.
 > **Prima: bozza da approvare.** Correggi pure questo file: classi, livelli, caratteristiche,
 > incantesimi, poteri. Una volta approvata la applico nel compendio IT (`aumyr-npcs-it`), poi
 > `npm run pull`; i testi EN/FR dei poteri di Aumyr vanno in `content/rules/`.

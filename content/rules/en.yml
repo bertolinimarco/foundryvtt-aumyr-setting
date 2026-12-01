@@ -194,3 +194,129 @@ documents:
       *The prophecies of the Natives spring from a gift that runs in their blood.*
 
       You know the *Guidance* cantrip. Starting at level 3, you can cast *Augury* once without expending a spell slot, and you regain the ability to do so when you finish a Long Rest. Starting at level 5, you can also cast *Clairvoyance* this way. You can also cast these spells using your spell slots. Wisdom or Intelligence (choose when you gain this trait) is your spellcasting ability for these spells.
+  WLdVkdjtLWb5DS0z:
+    name: Chosen of Melian
+    description: |
+      *Melian chose Serenil among mortals: her light follows her everywhere.*
+
+      **Long Life.** You age one year every ten, and magic can't age you.
+
+      **Voice of the God.** Once per Long Rest you can cast *Commune* without expending a spell slot and without Material components.
+
+      **Radiance of Melian.** As a Bonus Action you shed Bright Light in a 30-foot radius and Dim Light for an additional 30 feet for 1 minute. Undead and Fiends in the Bright Light have Disadvantage on attack rolls against you, and allies in the Bright Light regain 1d6 Hit Points at the start of each of their turns. Once per Long Rest.
+    activities: { f4tbtKdTqsbcXZzK: Voice of the God, tcf4TVoVE8iDSNxj: Radiance of Melian }
+  7PzXEJshRS2X0lAL:
+    name: Premonition
+    description: |
+      You can't be surprised. When initiative is rolled, you and allies within 30 feet add your Wisdom modifier to the roll.
+
+      **I Saw It.** Once per Long Rest, as a Reaction when a creature within 60 feet rolls a d20, you can force it to reroll the die and use the new roll.
+    activities: { NFP0aBF31qurAU7U: I Saw It }
+    effects: { 9YZR8M3YUni9VdQf: Premonition }
+  pFVafydVCEDzSO7H:
+    name: Construct Body
+    description: |
+      Your body is a magical construct of exceptional complexity. You have Immunity to Poison damage and to the Poisoned and Exhaustion conditions. You don't need to eat, drink, breathe, or sleep: a Long Rest is 6 hours of light activity for you.
+    effects: { Ppak12bn8lTSWbM3: Construct Body }
+  EbflxSwRBQilu1sI:
+    name: Inviolable Mind
+    description: |
+      You have Immunity to the Charmed and Frightened conditions. No magic can read your thoughts or take control of your mind.
+    effects: { 5dbcrrjas16lcCg3: Inviolable Mind }
+  elY7tErVaWUBs0pW:
+    name: Undying Soul
+    description: |
+      If you drop to 0 Hit Points you don't make Death Saving Throws: your body shuts down. If it remains at least partly intact, your soul revives it with 1 Hit Point in 1d10 days; if it is destroyed, the soul seeks another one (the DM decides). Only a specific ritual, yet to be discovered, can destroy your soul.
+  6go4T7swYIOvry1h:
+    name: Guardian of the Prophetess
+    description: |
+      As a Reaction when a creature within 5 feet of you is hit by an attack, you can take the hit in its place (damage and effects). If the creature is Serenil Emuniel, you have Resistance to that damage.
+    activities: { AcaZ3mSceeV7lJPF: Guardian }
+  fInBF8HxbKgcLdZ4:
+    name: Nymph Blood
+    description: |
+      The blood of a wood nymph runs in your veins. You have Advantage on saving throws to avoid or end the Charmed condition, and magic can't put you to sleep. You speak Sylvan.
+
+      Once per Long Rest, in a forest or another natural place, you can cast *Pass without Trace* without expending a spell slot.
+    activities: { 8TKVjp9ZCr9c8ulN: Sylvan Step }
+    effects: { MMUalIRKH15OAmFZ: Nymph Blood }
+  DAcpm3BgNLgokF2S:
+    name: Archivist of Gnosis
+    description: |
+      You can cast *Identify* at will, without Material components.
+
+      During a Short Rest you can study a magic item: you learn whether it is cursed, who made it (if it is the work of an Arcanist), and one hidden property, if it has any (the DM decides).
+    activities: { MKlX5zxjJM28uVyb: Identify }
+  dyIWjfUOaI8TzCNn:
+    name: Arcanist's Hands
+    description: |
+      You can attune to one more magic item than normal, and you ignore class, species, and spellcaster requirements for attunement. Once per Long Rest you can activate a magic item as a Bonus Action instead of an action.
+    activities: { BMosWA4GerAmj3mk: Quick Activation }
+    effects: { Z50S8Nfu0oYcBNy8: Arcanist's Hands }
+  QEDG0qkClGPIPItt:
+    name: Old Acquaintances
+    description: |
+      Once per adventure, in any place (even on an Outer Plane), you know someone who can give you information, shelter, or a favor. The DM decides.
+  3ulGiyn2dqHOB3C6:
+    name: King of Damodar
+    description: |
+      In Damodar, as an action, you can call 2d4 guards and a guard captain, who arrive within 1 minute. You have Advantage on Charisma (Persuasion and Intimidation) checks with the sailors and pirates of the Sea of Night, who always recognize you.
+    activities: { fenTQIdujzer32Q2: Call the Guard }
+  syS3kQmU2AErXx3s:
+    name: Sea Dog
+    description: |
+      You have a Swim Speed equal to your Speed. On a ship you never have Disadvantage because of rough seas, and you add twice your Proficiency Bonus to checks with water vehicles and to find your way at sea.
+    effects: { nNf0unIxphQgJZvO: Sea Dog }
+  jAHz7okuzktNYVQu:
+    name: Imperial Paranoia
+    description: |
+      You can't be surprised. You have Advantage on Wisdom (Insight) checks to tell whether someone is lying and on saving throws against poisons: your food tasters never sleep.
+  4qoIbSktYtFAKoF1:
+    name: Herald of the Light
+    description: |
+      Once per Long Rest, with a 1-minute speech, up to ten allies who can hear you gain Temporary Hit Points equal to twice your level and Advantage on saving throws to avoid or end the Frightened condition for 1 hour.
+    activities: { n1NuCUUtWNpfnhSw: Imperial Speech }
+  MeeOWIQd6dqkBqvL:
+    name: Between Worlds
+    description: |
+      You can see into the Ethereal Plane and the Shadowfell within 60 feet; invisible or ethereal creatures within that range don't have Advantage on attack rolls against you.
+
+      Once per Long Rest you can cast *Etherealness* without expending a spell slot.
+    activities: { cOple2XH6MQ4Tn4S: Etherealness }
+  DKbrqhUPUCkCjCrZ:
+    name: Echo of the Time Plane
+    description: |
+      Once per Short Rest, as a Reaction when a creature you can see hits with an attack or succeeds on a saving throw, you can force it to reroll the die and use the new roll: you have already seen what will happen.
+    activities: { ofNrb8bPN62HyihR: Echo }
+  vYVpOdMwY3r73skg:
+    name: Prophet
+    description: |
+      *Divination* is always prepared for you. Once per Long Rest you can cast *Commune* without expending a spell slot. Your visions are held in high regard by the Council.
+    activities: { rONmlDR8ZfM4o5LO: Commune }
+  NbLK6Ehm6tnltIof:
+    name: Spirit Nature
+    description: |
+      You are a spirit: you don't age, and you have Resistance to Psychic damage.
+    effects: { NzY9HhlGVHbqQaSW: Spirit Nature }
+  z715E1qMSTZmLbdc:
+    name: Many Masks
+    description: |
+      As a Bonus Action you can take the appearance of any Small or Medium Humanoid you have seen, or return to your true form. Your statistics don't change. You have Advantage on Charisma (Deception) checks to pass yourself off as someone else.
+    activities: { eplhwF2aZEpq5qMj: Change Mask }
+  Q58SWP4MXJJuge69:
+    name: Living Illusion
+    description: |
+      Once per Long Rest, as a Reaction when you are hit by an attack, the blow passes through an illusion: you take no damage, you become Invisible until the start of your next turn, and you teleport up to 30 feet to an unoccupied space you can see.
+    activities: { YXgtGyh36MgOufsk: Illusion }
+  XPVe2NvrRJkEsvq3:
+    name: King of Thanaros
+    description: |
+      In his tomb the Undead obey Paartuk alone. While he is in his lair, any attempt to turn him or control him with magic automatically fails.
+  Dcn5pz65xWf56kPC:
+    name: Construct
+    description: |
+      An artificial body of exceptional complexity, animated by a soul. A species reserved for the characters of the module, such as Herras the Immortal.
+  z68iMB4Fc9p27VYJ:
+    name: Spirit
+    description: |
+      A spirit that has taken a tangible form. A species reserved for the characters of the module, such as Mannequin.

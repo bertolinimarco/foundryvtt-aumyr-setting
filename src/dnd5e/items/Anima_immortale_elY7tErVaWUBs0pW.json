@@ -1,0 +1,59 @@
+{
+  "name": "Anima immortale",
+  "type": "feat",
+  "img": "icons/magic/life/heart-glowing-red.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "anima-immortale",
+    "description": {
+      "value": "<p>Se scendi a 0 punti ferita non effettui tiri salvezza contro la morte: il tuo corpo si spegne. Se resta almeno in parte intatto, in 1d10 giorni la tua anima lo rianima con 1 punto ferita; se è distrutto, l'anima ne cerca un altro (decide il DM). Solo un rituale specifico, da scoprire, può distruggere la tua anima.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [],
+  "_id": "elY7tErVaWUBs0pW",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796143033007,
+    "modifiedTime": 1796143033014,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!elY7tErVaWUBs0pW"
+}

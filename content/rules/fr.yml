@@ -194,3 +194,129 @@ documents:
       *Les prophéties des Natifs naissent d'un don qui coule dans leurs veines.*
 
       Vous connaissez le sort mineur *Assistance*. À partir du niveau 3, vous pouvez lancer *Augure* une fois sans dépenser d'emplacement de sort, et vous récupérez cette capacité à la fin d'un repos long. À partir du niveau 5, vous pouvez aussi lancer *Clairvoyance* de cette manière. Vous pouvez aussi lancer ces sorts avec vos emplacements. La Sagesse ou l'Intelligence (au choix quand vous obtenez ce trait) est votre caractéristique d'incantation pour ces sorts.
+  WLdVkdjtLWb5DS0z:
+    name: Élue de Melian
+    description: |
+      *Melian a choisi Serenil parmi les mortels : sa lumière l'accompagne partout.*
+
+      **Longue vie.** Vous vieillissez d'un an tous les dix ans, et la magie ne peut pas vous faire vieillir.
+
+      **Voix du dieu.** Une fois par repos long, vous pouvez lancer *Communion* sans dépenser d'emplacement de sort et sans composantes matérielles.
+
+      **Splendeur de Melian.** Par une action bonus, vous émettez une lumière vive dans un rayon de 9 mètres et une lumière faible sur 9 mètres supplémentaires pendant 1 minute. Les morts-vivants et les fiélons dans la lumière vive ont le désavantage aux jets d'attaque contre vous, et les alliés dans la lumière vive récupèrent 1d6 points de vie au début de chacun de leurs tours. Une fois par repos long.
+    activities: { f4tbtKdTqsbcXZzK: Voix du dieu, tcf4TVoVE8iDSNxj: Splendeur de Melian }
+  7PzXEJshRS2X0lAL:
+    name: Prémonition
+    description: |
+      Vous ne pouvez pas être surprise. Quand l'initiative est déterminée, vous et les alliés à 9 mètres ou moins ajoutez votre modificateur de Sagesse au résultat.
+
+      **Je l'ai vu.** Une fois par repos long, par une réaction quand une créature à 18 mètres ou moins lance un d20, vous pouvez l'obliger à relancer le dé et à utiliser le nouveau résultat.
+    activities: { NFP0aBF31qurAU7U: Je l'ai vu }
+    effects: { 9YZR8M3YUni9VdQf: Prémonition }
+  pFVafydVCEDzSO7H:
+    name: Corps artificiel
+    description: |
+      Votre corps est une créature artificielle magique d'une complexité exceptionnelle. Vous êtes immunisé contre les dégâts de poison et contre les états empoisonné et épuisement. Vous n'avez pas besoin de manger, de boire, de respirer ni de dormir : un repos long est pour vous une activité légère de 6 heures.
+    effects: { Ppak12bn8lTSWbM3: Corps artificiel }
+  EbflxSwRBQilu1sI:
+    name: Esprit inviolable
+    description: |
+      Vous êtes immunisé contre les états charmé et effrayé. Aucune magie ne peut lire vos pensées ni prendre le contrôle de votre esprit.
+    effects: { 5dbcrrjas16lcCg3: Esprit inviolable }
+  elY7tErVaWUBs0pW:
+    name: Âme immortelle
+    description: |
+      Si vous tombez à 0 point de vie, vous ne faites pas de jets de sauvegarde contre la mort : votre corps s'éteint. S'il reste au moins en partie intact, votre âme le ranime avec 1 point de vie en 1d10 jours ; s'il est détruit, l'âme en cherche un autre (le MJ décide). Seul un rituel précis, à découvrir, peut détruire votre âme.
+  6go4T7swYIOvry1h:
+    name: Gardien de la Prophétesse
+    description: |
+      Par une réaction, quand une créature à 1,50 mètre ou moins de vous est touchée par une attaque, vous pouvez subir le coup à sa place (dégâts et effets). Si la créature est Serenil Emuniel, vous avez la résistance à ces dégâts.
+    activities: { AcaZ3mSceeV7lJPF: Gardien }
+  fInBF8HxbKgcLdZ4:
+    name: Sang de nymphe
+    description: |
+      Le sang d'une nymphe des bois coule dans vos veines. Vous avez l'avantage aux jets de sauvegarde pour éviter ou mettre fin à l'état charmé, et la magie ne peut pas vous endormir. Vous parlez le sylvestre.
+
+      Une fois par repos long, dans une forêt ou un autre lieu naturel, vous pouvez lancer *Passage sans trace* sans dépenser d'emplacement de sort.
+    activities: { 8TKVjp9ZCr9c8ulN: Pas sylvestre }
+    effects: { MMUalIRKH15OAmFZ: Sang de nymphe }
+  DAcpm3BgNLgokF2S:
+    name: Archiviste de Gnosis
+    description: |
+      Vous pouvez lancer *Identification* à volonté, sans composantes matérielles.
+
+      Pendant un repos court, vous pouvez étudier un objet magique : vous apprenez s'il est maudit, qui l'a créé (s'il est l'œuvre d'un Arcaniste) et une de ses propriétés cachées, s'il en a (le MJ décide).
+    activities: { MKlX5zxjJM28uVyb: Identification }
+  dyIWjfUOaI8TzCNn:
+    name: Mains d'Arcaniste
+    description: |
+      Vous pouvez être lié à un objet magique de plus que la normale, et vous ignorez les conditions de classe, d'espèce et de lanceur de sorts pour vous lier. Une fois par repos long, vous pouvez activer un objet magique par une action bonus au lieu d'une action.
+    activities: { BMosWA4GerAmj3mk: Activation rapide }
+    effects: { Z50S8Nfu0oYcBNy8: Mains d'Arcaniste }
+  QEDG0qkClGPIPItt:
+    name: Vieilles connaissances
+    description: |
+      Une fois par aventure, en n'importe quel lieu (même sur un Plan extérieur), vous connaissez quelqu'un qui peut vous donner une information, un abri ou une faveur. Le MJ décide.
+  3ulGiyn2dqHOB3C6:
+    name: Roi de Damodar
+    description: |
+      À Damodar, par une action, vous pouvez appeler 2d4 gardes et un capitaine de la garde, qui arrivent en 1 minute. Vous avez l'avantage aux tests de Charisme (Persuasion et Intimidation) avec les marins et les pirates de la Mer de la Nuit, qui vous reconnaissent toujours.
+    activities: { fenTQIdujzer32Q2: Appel de la garde }
+  syS3kQmU2AErXx3s:
+    name: Loup de mer
+    description: |
+      Vous avez une vitesse de nage égale à votre vitesse. Sur un navire, vous n'avez jamais le désavantage à cause de la mer agitée, et vous ajoutez deux fois votre bonus de maîtrise aux tests avec les véhicules aquatiques et pour vous orienter en mer.
+    effects: { nNf0unIxphQgJZvO: Loup de mer }
+  jAHz7okuzktNYVQu:
+    name: Paranoïa impériale
+    description: |
+      Vous ne pouvez pas être surpris. Vous avez l'avantage aux tests de Sagesse (Intuition) pour savoir si quelqu'un ment et aux jets de sauvegarde contre les poisons : vos goûteurs ne dorment jamais.
+  4qoIbSktYtFAKoF1:
+    name: Héraut de la Lumière
+    description: |
+      Une fois par repos long, avec un discours d'une minute, jusqu'à dix alliés qui vous entendent gagnent des points de vie temporaires égaux au double de votre niveau et l'avantage aux jets de sauvegarde pour éviter ou mettre fin à l'état effrayé pendant 1 heure.
+    activities: { n1NuCUUtWNpfnhSw: Discours impérial }
+  MeeOWIQd6dqkBqvL:
+    name: Entre les mondes
+    description: |
+      Vous voyez dans le Plan éthéré et dans le Plan des ombres jusqu'à 18 mètres ; les créatures invisibles ou éthérées à cette distance n'ont pas l'avantage aux jets d'attaque contre vous.
+
+      Une fois par repos long, vous pouvez lancer *Forme éthérée* sans dépenser d'emplacement de sort.
+    activities: { cOple2XH6MQ4Tn4S: Forme éthérée }
+  DKbrqhUPUCkCjCrZ:
+    name: Écho du Plan temporel
+    description: |
+      Une fois par repos court, par une réaction quand une créature que vous voyez touche avec une attaque ou réussit un jet de sauvegarde, vous pouvez l'obliger à relancer le dé et à utiliser le nouveau résultat : vous avez déjà vu ce qui va se passer.
+    activities: { ofNrb8bPN62HyihR: Écho }
+  vYVpOdMwY3r73skg:
+    name: Prophète
+    description: |
+      *Divination* est toujours préparé pour vous. Une fois par repos long, vous pouvez lancer *Communion* sans dépenser d'emplacement de sort. Vos visions sont tenues en haute estime par la Confrérie.
+    activities: { rONmlDR8ZfM4o5LO: Communion }
+  NbLK6Ehm6tnltIof:
+    name: Nature d'esprit
+    description: |
+      Vous êtes un esprit : vous ne vieillissez pas et vous avez la résistance aux dégâts psychiques.
+    effects: { NzY9HhlGVHbqQaSW: Nature d'esprit }
+  z715E1qMSTZmLbdc:
+    name: Mille masques
+    description: |
+      Par une action bonus, vous pouvez prendre l'apparence de n'importe quel humanoïde de taille P ou M que vous avez vu, ou reprendre votre forme. Vos statistiques ne changent pas. Vous avez l'avantage aux tests de Charisme (Tromperie) pour vous faire passer pour quelqu'un d'autre.
+    activities: { eplhwF2aZEpq5qMj: Changer de masque }
+  Q58SWP4MXJJuge69:
+    name: Illusion vivante
+    description: |
+      Une fois par repos long, par une réaction quand vous êtes touché par une attaque, le coup traverse une illusion : vous ne subissez aucun dégât, vous devenez invisible jusqu'au début de votre prochain tour et vous vous téléportez jusqu'à 9 mètres dans un espace inoccupé que vous voyez.
+    activities: { YXgtGyh36MgOufsk: Illusion }
+  XPVe2NvrRJkEsvq3:
+    name: Roi de Thanaros
+    description: |
+      Dans sa tombe, les morts-vivants n'obéissent qu'à Paartuk. Tant qu'il se trouve dans son antre, toute tentative de le renvoyer ou de le contrôler par la magie échoue automatiquement.
+  Dcn5pz65xWf56kPC:
+    name: Créature artificielle
+    description: |
+      Un corps artificiel d'une complexité exceptionnelle, animé par une âme. Espèce réservée aux personnages du module, comme Herras l'Immortel.
+  z68iMB4Fc9p27VYJ:
+    name: Esprit
+    description: |
+      Un esprit qui a pris une forme tangible. Espèce réservée aux personnages du module, comme Mannequin.

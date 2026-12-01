@@ -1,0 +1,79 @@
+{
+  "name": "Spirito",
+  "type": "race",
+  "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "spirito",
+    "type": {
+      "value": "fey",
+      "subtype": "",
+      "custom": ""
+    },
+    "movement": {
+      "units": "ft",
+      "speeds": {
+        "walk": "30"
+      },
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "description": {
+      "value": "<p>Uno spirito che ha assunto una forma tangibile. Specie riservata ai personaggi del modulo, come Mannequin.</p>",
+      "chat": ""
+    },
+    "advancement": {
+      "zjvO1AhHOlCmI4le": {
+        "_id": "zjvO1AhHOlCmI4le",
+        "type": "Size",
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {},
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
+    "senses": {
+      "ranges": {
+        "blindsight": null,
+        "darkvision": null,
+        "tremorsense": null,
+        "truesight": null
+      },
+      "units": "m",
+      "special": ""
+    }
+  },
+  "_id": "z68iMB4Fc9p27VYJ",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796143033013,
+    "modifiedTime": 1796143033015,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!z68iMB4Fc9p27VYJ"
+}
