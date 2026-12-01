@@ -1,125 +1,264 @@
-# Proposta: schede 5e dei Personaggi famosi
+# Proposta: i Personaggi famosi come personaggi 5e con classe e livello
 
-> **Stato: bozza da approvare.** Correggi pure questo file: basi, GS, tratti, incantesimi.
-> Una volta approvata la applico nel compendio IT (`aumyr-npcs-it`) tramite l'API di dnd5e, poi
-> `npm run pull`; i testi EN/FR dei tratti originali vanno in `content/rules/`.
-> Nomi, descrizioni e immagini restano quelli del sito (`almanac/characters.md`).
+> **Stato: bozza da approvare.** Correggi pure questo file: classi, livelli, caratteristiche,
+> incantesimi, poteri. Una volta approvata la applico nel compendio IT (`aumyr-npcs-it`), poi
+> `npm run pull`; i testi EN/FR dei poteri di Aumyr vanno in `content/rules/`.
+> Nomi, descrizioni e ritratti restano quelli del sito (`almanac/characters.md`).
 
-## Principi (gli stessi degli oggetti, vedi `proposta-meccaniche-5e.md`)
+## Principi
 
-- **Base SRD 5.2** (compendio `dnd5e.actors24`, regole 2024, CC-BY-4.0): un blocco statistico
-  esistente, rinominato, con nome, descrizione e ritratto dal sito. Come Altus (Archmage).
-- **Adattamenti originali di Aumyr** dove la base non basta: tratti e azioni con nome e testo
-  nostri, incantesimi presi solo dall'SRD 5.2 (`dnd5e.spells24`), GS ricalcolato a occhio con la
-  tabella dell'SRD (PF, CA, danni per round, CD).
-- **Solo i personaggi che si possono incontrare** hanno una scheda di gioco. Quelli morti o
-  scomparsi secoli fa restano schede descrittive (GS 0), salvo dove il sito suggerisce un
-  incontro (la tomba di Paartuk).
-- **Coppie e gerarchie coerenti**: i Prescelti degli dèi (Altus, Serenil) sono allo stesso livello
-  (GS 12); i loro compagni e i sovrani un gradino sotto.
+- **Classi SRD 5.2** (compendio `dnd5e.classes24`, regole 2024, CC-BY-4.0): le 12 classi dal livello
+  1 al 20 con la loro sottoclasse SRD, i 340 incantesimi di `dnd5e.spells24`, i talenti e i doni
+  epici di `dnd5e.feats24`. Le schede si costruiscono con l'avanzamento di classe di dnd5e, che
+  aggiunge da solo i privilegi di ogni livello.
+- **Poteri di Aumyr originali**: talenti con nome e testo nostri, automatizzati dove possibile
+  (Activities ed Active Effects), il resto spiegato nel riquadro "Regole". Sono ciò che rende
+  unico ogni personaggio. Nessun testo copiato da manuali non SRD.
+- **Schede di tipo "personaggio"** (non blocchi da mostro): giocabili come PNG, alleati o PG pronti.
+  Fa eccezione Paartuk, che resta un mostro (Mummy Lord).
+- **Specie**: quelle del sito, con i tratti 2024 dell'SRD quando corrispondono (Umano, Elfo, …).
+- **Background SRD 5.2**: Accolito, Criminale, Saggio, Soldato (gli unici quattro nell'SRD), con il
+  loro talento d'origine. Dove nessuno calza si usa quello più vicino e lo si dichiara.
+- **Priorità**: prima i personaggi vivi (si incontrano in gioco), poi quelli storici, utili per
+  flashback, visioni, fantasmi o avventure nel passato.
 
 ## Riepilogo
 
-| Personaggio | Stato nel sito | Base SRD 5.2 | GS base → proposto | Cosa aggiungere |
-|---|---|---|---|---|
-| **Altus** | vivo | Archmage | 12 → 12 | fatto (con Vesti della Conoscenza) |
-| **Serenil Emuniel** | viva | Archmage, versione divina | 12 → 12 | incantatrice di Saggezza, incantesimi da chierico SRD, attacco radioso |
-| **Herras l'Immortale** | vivo | Knight | 3 → 8 | corpo da costrutto, anima indistruttibile, colpo sacro |
-| **Avonder** | vivo | Mage | 6 → 6 | sangue di ninfa, incantesimi per studiare gli oggetti |
-| **Argonos** | vivo (anziano) | Pirate Captain | 6 → 6 | abilità da re e diplomatico |
-| **Hakkan III** | vivo | Noble | 1/8 → 1/2 | paranoia, oratoria; scorta suggerita |
-| **Mannequin** | vivo | Doppelganger | 3 → 5 | spirito (tipo Folletto), illusioni innate |
-| **Narak** | vivo | Priest | 2 → 7 | divinazione, vista sui piani paralleli |
-| **Paartuk il Caduto** | sepolto (tomba mai trovata) | Mummy Lord | 15 → 15 | semidio caduto: boss della tomba |
-| Arak-Thorak | sepolto | — | descrittivo | (nella tomba: draghi rossi SRD come guardiani) |
-| Arrus Highpine | morto | — | descrittivo | |
-| Arvath Lindale | scomparso nel 1566 EC | — | descrittivo | |
-| Beonur | morto | — | descrittivo | |
-| Tar-Alund | morto (Era Antica) | — | descrittivo | |
+| Personaggio | Specie | Classe (sottoclasse SRD) | Liv. | Background | Poteri di Aumyr |
+|---|---|---|---|---|---|
+| **Altus** | Umano | Mago (Evocatore) | 20 | Saggio | Prescelto di Normod · Codice inflessibile · Vesti della Conoscenza |
+| **Serenil Emuniel** | da definire (lunga vita) | Chierica (Dominio della Vita) | 17 | Accolito | Prescelta di Melian · Premonizione |
+| **Herras l'Immortale** | Costrutto (forma umana) | Paladino (Giuramento di Devozione) | 15 | Soldato | Corpo costrutto · Mente inviolabile · Anima immortale · Guardiano della Profetessa |
+| **Avonder** | Umano (sangue fatato) | Bardo (Sapienza) 12 / Mago (Evocatore) 5 / Ladro (Furfante) 3 | 20 | Saggio | Sangue di ninfa · Archivista di Gnosis · Mani d'Arcanista · Vecchie conoscenze |
+| **Argonos** | Umano | Guerriero (Campione) 10 / Ladro (Furfante) 3 | 13 | Criminale | Re di Damodar · Lupo di mare |
+| **Hakkan III** | Umano | Bardo (Collegio della Sapienza) | 9 | Saggio (al posto di "Nobile") | Paranoia imperiale · Araldo della Luce |
+| **Narak** | Umano (Nativo) | Chierico (Dominio della Vita) | 15 | Accolito | Tra i mondi · Eco del Piano Temporale · Profeta |
+| **Mannequin** | Spirito (Folletto) | Bardo (Collegio della Sapienza) | 12 | Criminale | Molte maschere · Natura di spirito · Illusione vivente |
+| Paartuk il Caduto | — | mostro: Mummy Lord (GS 15) | — | — | Re di Thanaros |
+| *Storici* | | | | | |
+| Arak-Thorak | Umano (Nativo) | Barbaro (Berserker) | 17 | Soldato | Cavalcadraghi · Profeta del Grande Padre |
+| Beonur | Umano | Barbaro (Berserker) | 15 | Soldato | Unificatore dei clan |
+| Arrus Highpine | Umano | Guerriero (Campione) | 12 | Saggio | Lettore del campo di battaglia · Filosofo |
+| Arvath Lindale | Umano | Ladro (Furfante) | 12 | Saggio | Esploratore degli Askari |
+| Tar-Alund | Umano (Nativo) | Chierico (Dominio della Vita) | 17 | Accolito | Veggente cieco · Profezia dei Cinque |
+
+## Un talento comune: «Prescelto»
+
+I Prescelti degli dèi (Altus di Normod, Serenil di Melian) condividono una base, più un dono
+diverso per ogni divinità. Così in futuro si possono aggiungere altri Prescelti con poco lavoro.
+
+**Prescelto** (talento di Aumyr, prerequisito: scelto da una divinità, decide il DM)
+- *Vita lunga*: invecchi di un anno ogni dieci; non puoi essere invecchiato dalla magia.
+- *Voce del dio*: una volta per riposo lungo lanci *Commune* senza slot e senza componenti
+  materiali (la divinità risponde sempre, a modo suo).
+- *Dono*: un beneficio legato alla divinità (sotto, per ciascuno).
 
 ## Dettaglio
 
-### Serenil Emuniel – Oracolo di Melian (Archmage divina, GS 12)
-Il sito la descrive come Prescelta di Melian (dal 2270 EC), Alta Sacerdotessa, esperta di
-incantesimi divini: è la controparte di Altus, Prescelto di Normod.
-- Caratteristiche dell'Archmage con **Saggezza 20** e Intelligenza 15 (scambiate); abilità:
-  Intuizione, Medicina, Religione, Storia.
-- **Incantesimi (Saggezza)**, tutti SRD 5.2: a volontà *Light*, *Thaumaturgy*, *Spare the Dying*;
-  2/giorno *Cure Wounds*, *Guiding Bolt*, *Revivify*, *Spirit Guardians*; 1/giorno *Divination*,
-  *Commune*, *Mass Cure Wounds*, *Heal*, *Raise Dead*.
-- **Luce di Melian** (al posto di Arcane Burst): attacco a distanza con danni radiosi invece che
-  di forza; stessi numeri.
-- **Benedizione della Prescelta** (al posto di Protective Magic, testo nostro): reazione, quando
-  un alleato entro 9 m fallisce un tiro salvezza può ritirarlo.
-- Resistenza alla magia come l'Archmage.
+### Altus — Mago (Evocatore) 20
+- **Caratteristiche**: For 10, Des 14, Cos 14, Int 21, Sag 15, Car 16 (Int 20 + dono epico).
+- **Dalla classe (SRD)**: Recupero arcano, Studioso, Memorizzare incantesimo, Rituali;
+  Evocatore: Trucchetto potenziato, Scolpire incantesimi, Evocazione potenziata, Sovraccarico.
+- **Padronanza degli incantesimi** (liv. 18): *Shield* e *Misty Step* a volontà.
+- **Incantesimi distintivi** (liv. 20): *Counterspell* e *Fly*.
+- **Dono epico** (liv. 19): *Boon of Spell Recall* (+1 Int).
+- **Incantesimi principali**: *Detect Magic*, *Detect Thoughts*, *Invisibility*, *Lightning Bolt*,
+  *Dispel Magic*, *Cone of Cold*, *Scrying*, *Teleport*, *Mind Blank*, *Wish* (9°), più trucchetti
+  da Evocatore. Lista completa nella scheda.
+- **Equipaggiamento**: Vesti della Conoscenza (già nel modulo), un bastone e un libro degli
+  incantesimi.
 
-### Herras l'Immortale – il paladino costrutto (Knight potenziato, GS 8)
-Sito: corpo costrutto di complessità eccezionale, immune al controllo mentale, anima che non può
-essere distrutta, forse un paladino, protettore di Serenil.
-- Tipo **Costrutto**; PF ~150; CA 18 (armatura completa + scudo).
-- Immunità: veleno; condizioni affascinato, spaventato, avvelenato, indebolimento. Non respira,
-  non mangia, non dorme.
-- **Anima immortale** (testo nostro): se scende a 0 PF il corpo si spegne; l'anima si risveglia
-  in 1d10 giorni in un corpo riparato, salvo che non venga distrutto con un rituale (decide il DM).
-- **Multiattacco** (3 attacchi), **Colpo sacro** (1/turno, +2d8 radiosi), **Parata** e
-  **Guardiano** (reazione: subisce lui l'attacco diretto a Serenil o a un alleato adiacente).
+**Poteri di Aumyr**
+- **Prescelto di Normod** — talento *Prescelto*, con il dono:
+  - *Sapere arcano e divino*: competenza doppia (maestria) in Arcano, Religione e Storia; puoi
+    preparare *Divination* e *Commune* come incantesimi da mago (contano come tali).
+  - Automazione: effetto attivo sulle abilità; i due incantesimi sono nella scheda come "sempre
+    preparati".
+- **Codice inflessibile** — vantaggio ai tiri salvezza contro affascinato; chi tenta di leggergli i
+  pensieri (*Detect Thoughts* e simili) deve superare un tiro salvezza su Intelligenza contro la sua
+  CD degli incantesimi o non ottiene nulla, e Altus sa chi ci ha provato.
 
-### Avonder – Adepto di Gnosis (Mage, GS 6)
-Sito: umano, sangue di uno stregone e di una ninfa dei boschi; studia e cataloga oggetti magici.
-- Mage SRD 5.2 così com'è, con incantesimi rivisti verso lo studio: aggiunge *Identify* e
-  *Legend Lore* (1/giorno), toglie qualcosa di offensivo per restare GS 6.
-- **Sangue di ninfa** (testo nostro): vantaggio ai tiri salvezza contro l'affascinamento; la magia
-  non può addormentarlo; parla Silvano.
-- Ritratto: quello del sito. (Il bot Avonder è un'altra storia, vedi più avanti.)
+### Serenil Emuniel — Chierica (Dominio della Vita) 17
+- **Caratteristiche**: For 10, Des 12, Cos 14, Int 14, Sag 20, Car 16.
+- **Dalla classe (SRD)**: Incanalare Divinità, Intervento divino, Colpi potenziati; Dominio della
+  Vita: Discepolo della Vita, Preservare la vita, Guaritore benedetto, Guarigione suprema (liv. 17).
+- **Incantesimi principali**: *Cure Wounds*, *Guiding Bolt*, *Bless*, *Revivify*, *Spirit Guardians*,
+  *Death Ward*, *Mass Cure Wounds*, *Greater Restoration*, *Heal*, *Divination*, *Resurrection*,
+  *Mass Heal* (9°).
 
-### Argonos – Re di Damodar (Pirate Captain, GS 6)
-Sito: nobile, valoroso guerriero, forse ex pirata, oggi re anziano del più grande porto.
-- Pirate Captain SRD 5.2 (la base racconta già il suo passato).
-- Abilità in più: Intuizione, Persuasione, Storia. **Re di Damodar** (testo nostro, narrativo):
-  in città può chiamare 2d4 guardie e un Guard Captain in 1 minuto.
+**Poteri di Aumyr**
+- **Prescelta di Melian** — talento *Prescelto*, con il dono:
+  - *Luce di Melian*: come azione bonus emani luce intensa per 9 m (e fioca per altri 9) per
+    1 minuto; i non morti e gli immondi nella luce intensa hanno svantaggio ai tiri per colpirti e
+    gli alleati nella luce recuperano 1d6 PF all'inizio del loro turno. Una volta per riposo lungo.
+  - Automazione: Activity "Utilità" con effetto luce sul token (come gli oggetti luminosi) e
+    guarigione da applicare a mano.
+- **Premonizione** — non puoi essere sorpresa; quando si tira l'iniziativa, tu e gli alleati entro
+  9 m aggiungete il tuo modificatore di Saggezza. Una volta per riposo lungo, come reazione quando
+  una creatura entro 18 m tira un d20, puoi dire "l'ho visto": quella creatura ritira il dado e usa
+  il nuovo risultato.
 
-### Hakkan III – Imperatore di Gwaldur (Noble, GS 1/2)
-Sito: stratega, diplomatico, grande oratore, paranoico, sempre scortato da consiglieri potenti.
-- Noble SRD 5.2 con PF e abilità alzati (Inganno, Intuizione, Persuasione, Storia).
-- **Paranoia** (testo nostro): non può essere sorpreso; vantaggio a Intuizione per scoprire bugie.
-- **Oratore imperiale** (azione, 1/giorno): gli alleati che lo sentono ottengono PF temporanei.
-- Nota per il DM nella descrizione: scorta tipica (Guard Captain, 2 Knight, un Mage come
-  consigliere; a volte Mannequin).
+> Da decidere: possiede il **Calice di Melian**? Se sì va nel suo inventario (come le Vesti per
+> Altus) e si rivede *Luce di Melian* per non duplicare la luce del Calice.
 
-### Mannequin – lo spirito dalle molte maschere (Doppelganger, GS 5)
-Sito: potente spirito mutaforma, buffone di corte e consigliere dell'imperatore, forse
-un'illusione permanente.
-- Doppelganger SRD 5.2 (mutaforma, legge i pensieri) con tipo **Folletto** invece di Mostruosità.
-- **Incantesimi innati** (Carisma, SRD): a volontà *Minor Illusion*, *Disguise Self*; 1/giorno
-  *Major Image*, *Invisibility*, *Suggestion*. Questi lo portano a GS 5.
+### Herras l'Immortale — Paladino (Giuramento di Devozione) 15
+- **Caratteristiche**: For 18, Des 10, Cos 16, Int 10, Sag 14, Car 16.
+- **Dalla classe (SRD)**: Imposizione delle mani, Stili di combattimento (*Defense*), *Divine
+  Smite*, Attacco extra, Aura di protezione, Colpi radiosi, Tocco ristoratore; Devozione: Arma
+  sacra, Aura di devozione.
+- **Equipaggiamento**: armatura completa, scudo, spada lunga.
 
-### Narak – il profeta dei Nativi (Priest potenziato, GS 7)
-Sito: sacerdote, profeta, potente divinatore, vede il Velo, il Piano Temporale e il Piano delle
-Ombre come se fosse in tutti.
-- Priest SRD 5.2 con Saggezza 20, PF ~100 e incantesimi di divinazione SRD: *Augury*,
-  *Clairvoyance*, *Divination*, *Commune*, *See Invisibility*, *Scrying* (1/giorno ciascuno).
-- **Tra i mondi** (testo nostro): vede nel Piano Etereo e nel Piano delle Ombre fino a 18 m;
-  non può essere sorpreso; 1/giorno può passare al Piano Etereo come *Etherealness*.
+**Poteri di Aumyr**
+- **Corpo costrutto** — sei un Costrutto (gli effetti che colpiscono solo umanoidi non ti colpiscono);
+  immunità ai danni da veleno e alle condizioni avvelenato e indebolimento; non hai bisogno di
+  mangiare, bere, respirare o dormire (il riposo lungo è un'attività leggera di 6 ore).
+  Automazione: effetto attivo (immunità e tipo di creatura).
+- **Mente inviolabile** — immunità alle condizioni affascinato e spaventato; nessuna magia può
+  leggere i tuoi pensieri o controllarti. Automazione: effetto attivo.
+- **Anima immortale** — se scendi a 0 punti ferita non fai tiri salvezza contro la morte: il corpo
+  si spegne. Se resta almeno in parte intatto, in 1d10 giorni l'anima lo rianima con 1 PF; se è
+  distrutto, l'anima ne cerca un altro (decide il DM). Solo un rituale specifico, scoperto
+  nell'avventura, può distruggerla.
+- **Guardiano della Profetessa** — reazione: quando una creatura entro 1,5 m da te viene colpita da
+  un attacco, puoi subire tu il colpo al suo posto (danni ed effetti). Se la creatura è Serenil,
+  hai resistenza a quei danni.
 
-### Paartuk il Caduto – il semidio della tomba (Mummy Lord, GS 15)
-Sito: antico semidio sovrano di Thanaros; dungeon mortali proteggono la tomba; nessuna
-spedizione è tornata.
-- Mummy Lord SRD 5.2 così com'è (tana e azioni leggendarie comprese): è già un sovrano non morto
-  nella sua tomba. Nome e descrizione dal sito.
+### Avonder — Bardo (Collegio della Sapienza) 12 / Mago (Evocatore) 5 / Ladro (Furfante) 3
+Il personaggio più particolare: studioso, cercatore di oggetti, sangue di stregone e ninfa,
+"vecchie conoscenze" ovunque. Livello 20 come Altus, ma tutt'altro profilo: Altus è potenza
+arcana pura, Avonder sa un po' di tutto e trova sempre il modo.
 
-## Ordine di lavoro
+- **Multiclasse (regole 2024 SRD)**: serve almeno 13 nella caratteristica principale di ogni classe
+  (Carisma per il bardo, Intelligenza per il mago, Destrezza per il ladro): soddisfatto.
+- **Caratteristiche**: For 8, Des 16, Cos 14, Int 18, Sag 12, Car 20 (con gli aumenti di bardo 4, 8,
+  12 e mago 4).
+- **Perché queste classi**
+  - *Bardo 12 (Sapienza)*: il cuore del personaggio. Ispirazione bardica, Maestria, Parole
+    taglienti, **Segreti magici** (incantesimi da qualsiasi lista), Scoperte magiche.
+  - *Mago 5 (Evocatore)*: il libro degli incantesimi e i **rituali** (studia e copia la magia che
+    trova), Studioso, Memorizzare incantesimo (cambia un incantesimo preparato dopo un riposo breve).
+    L'Evocatore è l'unica sottoclasse SRD; al livello 3 dà Studioso di evocazione e Trucchetto
+    potenziato, poco importanti per lui.
+  - *Ladro 3 (Furfante)*: Attacco furtivo, Azione scaltra, Gergo dei ladri, Maestria in più, e dal
+    Furfante **Mani veloci** (azione bonus per usare un oggetto o disattivare una trappola) e
+    Lavoro al secondo piano. Il "cercatore di vari oggetti".
+- **Incantesimi**: livello da incantatore 17 (bardo 12 + mago 5), quindi slot fino al 9° livello.
+  Bardo (Carisma): *Identify*, *Comprehend Languages*, *Dispel Magic*, *Legend Lore*, *Arcane Eye*,
+  *Mass Suggestion*, *Teleportation Circle*; Segreti magici: *Counterspell* e forse *Wish* (da
+  decidere). Mago (Intelligenza), soprattutto rituali: *Detect Magic*, *Find Familiar*, *Tiny Hut*,
+  *Comprehend Languages*.
+- **Limite delle regole**: i doni epici si ottengono solo al livello 19 di una classe, quindi
+  Avonder non ne ha (Altus sì). Lo compensano i poteri di Aumyr.
 
-1. **Tu** correggi questo file (basi, GS, tratti, chi resta descrittivo).
-2. **Io** creo le schede nel compendio IT in Foundry partendo dai blocchi `actors24`
-   (per le schede descrittive esistenti mantengo l'ID, così note e link non si rompono),
-   aggiungo tratti e incantesimi, verifico GS e tiri sulla scheda.
-3. `npm run pull` → `src/dnd5e/npcs`; testi dei tratti originali in EN/FR in `content/rules/`.
-4. `npm run check` e prova in un mondo dnd5e (import, tiri, incantesimi, token).
-5. Release come al solito.
+**Poteri di Aumyr**
+- **Sangue di ninfa** — vantaggio ai tiri salvezza contro affascinato; la magia non può
+  addormentarti; parli Silvano. Una volta per riposo lungo, in un bosco o in un luogo naturale,
+  lanci *Pass without Trace* senza slot.
+- **Archivista di Gnosis** — lanci *Identify* a volontà, senza componenti materiali. Durante un
+  riposo breve puoi studiare un oggetto magico: scopri se è maledetto, chi l'ha creato (se un
+  Arcanista) e una proprietà nascosta, se c'è (decide il DM).
+- **Mani d'Arcanista** — puoi sintonizzarti con un oggetto in più del normale (4 invece di 3) e
+  ignori i requisiti di classe, specie e incantatore per sintonizzarti. Una volta per riposo lungo
+  puoi attivare un oggetto magico con un'azione bonus invece che con un'azione.
+- **Vecchie conoscenze** — una volta per avventura, in un luogo qualsiasi (anche su un Piano
+  Esterno), conosci qualcuno che può darti un'informazione, un riparo o un favore (decide il DM).
+
+### Argonos — Guerriero (Campione) 10 / Ladro (Furfante) 3
+- **Caratteristiche**: For 16, Des 16, Cos 14, Int 13, Sag 13, Car 16.
+- **Dalla classe (SRD)**: Recuperare energie, Azione impetuosa, Attacco extra, Critico migliorato,
+  Atleta straordinario; Ladro: Attacco furtivo, Azione scaltra, Mani veloci.
+- **Equipaggiamento**: scimitarra, pugnali, abiti regali.
+
+**Poteri di Aumyr**
+- **Re di Damodar** — a Damodar, con un'azione, chiama 2d4 guardie e un capitano che arrivano entro
+  1 minuto. Vantaggio alle prove di Persuasione e Intimidire con marinai e pirati del Mare della
+  Notte, che lo riconoscono sempre.
+- **Lupo di mare** — velocità di nuoto pari a quella a piedi; su una nave non hai mai svantaggio per
+  il mare mosso; competenza doppia con i veicoli acquatici e la navigazione.
+
+### Hakkan III — Bardo (Collegio della Sapienza) 9
+- **Caratteristiche**: For 9, Des 12, Cos 12, Int 15, Sag 14, Car 18.
+- **Equipaggiamento**: abiti imperiali, sigillo, stocco.
+
+**Poteri di Aumyr**
+- **Paranoia imperiale** — non puoi essere sorpreso; vantaggio a Intuizione per capire se qualcuno
+  mente; vantaggio ai tiri salvezza contro il veleno (i suoi assaggiatori non dormono mai).
+- **Araldo della Luce** — una volta per riposo lungo, con un discorso di 1 minuto, fino a dieci
+  alleati che ti sentono ottengono PF temporanei pari al doppio del tuo livello e vantaggio ai tiri
+  salvezza contro spaventato per 1 ora.
+- Nota per il DM: è sempre scortato (2 cavalieri, un capitano delle guardie, un mago consigliere,
+  a volte Mannequin).
+
+### Narak — Chierico (Dominio della Vita) 15
+- **Caratteristiche**: For 10, Des 12, Cos 14, Int 12, Sag 20, Car 14.
+- **Incantesimi principali**: *Augury*, *Clairvoyance*, *Divination*, *Commune*, *Scrying*,
+  *True Seeing*, *Etherealness*, *Holy Aura* (8°).
+
+> L'SRD ha solo il Dominio della Vita. Un **Dominio del Velo** originale di Aumyr (divinazione e
+> piani) sarebbe più adatto a Narak: si può scrivere in un secondo momento.
+
+**Poteri di Aumyr**
+- **Tra i mondi** — vedi nel Piano Etereo e nel Piano delle Ombre fino a 18 m; le creature
+  invisibili o eteree entro quella distanza non hanno vantaggio contro di te. Una volta per riposo
+  lungo lanci *Etherealness* senza slot.
+- **Eco del Piano Temporale** — una volta per riposo breve, come reazione quando una creatura che
+  vedi colpisce o supera un tiro salvezza, la costringi a ritirare il dado (vede già cosa succederà).
+- **Profeta** — *Divination* e *Commune* sono sempre preparati e non hanno costo in componenti; le
+  sue visioni contano come informazioni affidabili per la Confraternita (narrativo).
+
+### Mannequin — Bardo (Collegio della Sapienza) 12
+- **Caratteristiche**: For 8, Des 16, Cos 12, Int 16, Sag 12, Car 20.
+- **Incantesimi principali**: *Minor Illusion*, *Disguise Self*, *Silent Image*, *Invisibility*,
+  *Major Image*, *Hypnotic Pattern*, *Mislead*, *Programmed Illusion* (6°).
+
+**Poteri di Aumyr**
+- **Natura di spirito** — sei un Folletto; non invecchi; resistenza ai danni psichici.
+- **Molte maschere** — con un'azione bonus assumi l'aspetto di qualsiasi umanoide di taglia Piccola
+  o Media che hai visto, o torni alla tua forma; statistiche invariate. Vantaggio alle prove di
+  Inganno per farti passare per qualcun altro.
+- **Illusione vivente** — una volta per riposo lungo, come reazione quando vieni colpito, il colpo
+  attraversa un'illusione: non subisci danni, diventi invisibile fino all'inizio del tuo prossimo
+  turno e ti teletrasporti fino a 9 m in uno spazio che vedi.
+
+### Paartuk il Caduto — Mummy Lord (GS 15)
+- Blocco SRD 5.2 così com'è (tana e azioni leggendarie comprese), nome e descrizione dal sito.
+- **Re di Thanaros** (potere di Aumyr): nella sua tomba i non morti obbediscono solo a lui; chi lo
+  scaccia o lo controlla con la magia fallisce automaticamente mentre è nella tana.
+
+### Personaggi storici (dopo i vivi)
+Per flashback, visioni, fantasmi o avventure nel passato.
+- **Arak-Thorak — Barbaro (Berserker) 17.** *Cavalcadraghi*: un drago rosso giovane (SRD) è la sua
+  cavalcatura e combatte con lui; resistenza ai danni da fuoco; i draghi rossi non lo attaccano
+  se non provocati. *Profeta del Grande Padre*: i Nativi alleati entro 9 m hanno vantaggio ai tiri
+  salvezza contro spaventato.
+- **Beonur — Barbaro (Berserker) 15.** *Unificatore dei clan*: una volta per riposo lungo, quando
+  entra in ira, gli alleati entro 9 m ottengono PF temporanei pari al suo livello.
+- **Arrus Highpine — Guerriero (Campione) 12.** *Lettore del campo di battaglia*: un numero di volte
+  pari al modificatore di Intelligenza per riposo lungo, come reazione impone svantaggio a un
+  attacco che vede arrivare. *Filosofo*: maestria in Storia e Intuizione.
+- **Arvath Lindale — Ladro (Furfante) 12.** *Esploratore degli Askari*: legge la scrittura degli
+  Askari; vantaggio a trovare e disattivare trappole nelle rovine Askari; non si perde mai in un
+  dungeon che ha già percorso.
+- **Tar-Alund — Chierico (Dominio della Vita) 17.** *Veggente cieco*: cieco dalla nascita, immune
+  alla condizione accecato, vista cieca 9 m. *Profezia dei Cinque*: narrativo (aggancio per
+  campagne).
+
+## Come la applico
+
+1. Creo ogni scheda di tipo personaggio nel compendio IT mantenendo l'ID della scheda descrittiva
+   attuale (note e link non si rompono), con specie, background e livelli di classe dall'SRD.
+2. Scelgo incantesimi, equipaggiamento e caratteristiche come sopra.
+3. Creo i poteri di Aumyr come talenti (tipo "Privilegio" con sottotipo Aumyr), con Activities ed
+   effetti dove possibile; testi IT nei talenti, EN/FR in `content/rules/`.
+4. `npm run pull`, `npm run check`, prova in un mondo dnd5e (tiri, incantesimi, effetti, token).
+5. Release.
 
 ## Domande aperte
 
-- Serenil possiede il **Calice di Melian**? Il sito non lo dice: se sì, lo metto nel suo inventario
-  come le Vesti della Conoscenza per Altus.
-- Herras a GS 8 o più vicino a Serenil (GS 10–11)?
-- Le **Figure storiche** (Ajani, Aktaros, …) per ora restano descrittive: si valutano dopo.
+1. Serenil e il **Calice di Melian**.
+2. Specie di Serenil (lunga vita: elfa? umana resa longeva da Melian?).
+3. Narak e Tar-Alund: chierici della Vita (SRD) o un **Dominio del Velo** originale?
+4. I personaggi storici: tutti, alcuni o nessuno per ora?
+5. Livelli: va bene la scala (Altus e Avonder 20, Serenil 17, Herras e Narak 15, Argonos 13,
+   Mannequin 12, Hakkan 9)?
+6. Avonder: *Wish* tra i Segreti magici (sarebbe l'unico, insieme ad Altus, a poterlo lanciare)?
