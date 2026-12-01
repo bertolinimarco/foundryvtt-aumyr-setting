@@ -165,6 +165,10 @@ export async function buildSystemPacks({ config, sources, lang, read, renderer, 
         const translated = source.effects?.find(e => e._id === effect._id);
         if ( translated ) effect.name = translated.name;
       }
+      for ( const [id, activity] of Object.entries(item.system?.activities ?? {}) ) {
+        const translated = source.system?.activities?.[id];
+        if ( translated ) activity.name = translated.name;
+      }
     }
   }
   for ( const r of Object.values(out) ) r.docs = r.docs.map(localize);

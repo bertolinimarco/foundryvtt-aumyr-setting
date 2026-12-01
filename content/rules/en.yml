@@ -71,6 +71,12 @@ documents:
     effects: { f0o3Rb56bK71IqFl: Vests of Knowledge }
   zGwiK0tndVPfIqnP:
     # Native
+    rules: |
+      **Keeper of the Tradition.** You have proficiency in History and in one skill of your choice among Insight, Nature, Religion, and Survival. You can read the scrolls and tablets of the Tradition.
+
+      **Heirs of the Ancients.** You can speak, read, and write Askarian, the language of the Ancients: in ruins, dungeons, and ancient places you can read inscriptions, warnings, and clues that others can't understand.
+
+      **Presage** and **The Mark**: see the traits granted by the species.
     effects: { nUk7ZkAhoH8NoRHr: Language of the Ancients }
 
   # Origin feats -------------------------------------------------------------------------------
@@ -156,3 +162,35 @@ documents:
 
       **Language of the Ancients.** You can read, write, and speak Askarian, the language of the Ancients. Askari inscriptions reveal themselves only to those who know the language: you see and can read Askari texts and writings that appear to others as mere decorations or remain invisible.
     effects: { Nngc9Uye3MHc4qIf: Language of the Ancients }
+
+  # Species: Native ----------------------------------------------------------------------------
+  Qy8SCLKMW8Ujrn1H:
+    # The Mark
+    rules: |
+      **Survivor of the Mark.** Those who survive childhood are hardened: you have Advantage on saving throws against diseases and against the Poisoned condition. In Askari ruins and tombs some wards and creatures react to the Mark: the DM decides.
+
+  # Character powers ---------------------------------------------------------------------------
+  S39YVkuGl0oeDzRX:
+    name: Chosen of Normod
+    description: |
+      *Normod chose Altus among mortals: his favor lengthens life and sharpens the mind.*
+
+      **Long Life.** You age one year every ten, and magic can't age you.
+
+      **Voice of the God.** Once per Long Rest you can cast *Commune* without expending a spell slot and without Material components.
+
+      **Arcane and Divine Lore.** You have Expertise in Arcana, History, and Religion. *Divination* is always prepared for you and counts as a wizard spell for you.
+    activities: { lKTeYraJkir3u7Bb: Voice of the God }
+    effects: { mlkLA0tfPtGwos10: Arcane and Divine Lore }
+  fZR7IIUVoAtQWZWR:
+    name: Unyielding Code
+    description: |
+      *Altus follows a personal code he never strays from.*
+
+      You have Advantage on saving throws to avoid or end the Charmed condition. When a creature tries to read your thoughts or probe your mind with magic, it must succeed on an Intelligence saving throw against your spell save DC or learn nothing; either way, you know who tried.
+  TdqZd8XNd7iWZPn9:
+    name: Presage
+    description: |
+      *The prophecies of the Natives spring from a gift that runs in their blood.*
+
+      You know the *Guidance* cantrip. Starting at level 3, you can cast *Augury* once without expending a spell slot, and you regain the ability to do so when you finish a Long Rest. Starting at level 5, you can also cast *Clairvoyance* this way. You can also cast these spells using your spell slots. Wisdom or Intelligence (choose when you gain this trait) is your spellcasting ability for these spells.

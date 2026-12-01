@@ -58,3 +58,23 @@ documents:
     rules: |
       Solo un incantatore può sintonizzarsi. Il bonus di +2 alla CA vale solo se non indossi armature. Puoi ignorare le componenti materiali senza costo dei tuoi incantesimi.
     effects: { f0o3Rb56bK71IqFl: Vesti della Conoscenza }
+
+  # Specie: Nativo ------------------------------------------------------------------------------
+  zGwiK0tndVPfIqnP:
+    # Nativo
+    rules: |
+      **Custode della Tradizione.** Competenza in Storia e in un'abilità a scelta tra Intuizione, Natura, Religione e Sopravvivenza. Sai leggere le pergamene e le tavole della Tradizione.
+
+      **Eredi degli Antichi.** Parli, leggi e scrivi l'Askarian, la lingua degli Antichi: nelle rovine, nei dungeon e nei luoghi antichi puoi leggere iscrizioni, avvertimenti e indizi che gli altri non capiscono.
+
+      **Presagio** e **Il Marchio**: vedi i tratti concessi dalla specie.
+  Qy8SCLKMW8Ujrn1H:
+    # Il Marchio
+    rules: |
+      **Sopravvissuto al Marchio.** Chi supera l'infanzia è temprato: hai vantaggio ai tiri salvezza contro le malattie e contro la condizione avvelenato. Nelle rovine e nelle tombe Askari alcune protezioni e creature reagiscono al Marchio: decide il DM.
+
+  # Poteri dei personaggi ----------------------------------------------------------------------
+  S39YVkuGl0oeDzRX:
+    # Prescelto di Normod
+    activities: { lKTeYraJkir3u7Bb: Voce del dio }
+    effects: { mlkLA0tfPtGwos10: Sapere arcano e divino }

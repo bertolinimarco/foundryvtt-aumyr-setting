@@ -1,0 +1,159 @@
+{
+  "name": "Presagio",
+  "type": "feat",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-small-teal.webp",
+  "folder": "dZGINz7OxKfIZnLW",
+  "system": {
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "presagio",
+    "description": {
+      "value": "<p><em>Le profezie dei Nativi nascono da un dono che scorre nel loro sangue.</em></p>\n<p>Conosci il trucchetto @UUID[Compendium.dnd5e.spells24.Item.phbsplGuidance00]{Guidance}. Dal 3° livello puoi lanciare @UUID[Compendium.dnd5e.spells24.Item.phbsplAugury0000]{Augury} una volta senza spendere uno slot, e recuperi questo uso con un riposo lungo. Dal 5° livello puoi lanciare allo stesso modo anche @UUID[Compendium.dnd5e.spells24.Item.phbsplClairvoyan]{Clairvoyance}. Puoi lanciare questi incantesimi anche con i tuoi slot. Saggezza o Intelligenza (a tua scelta quando ottieni questo tratto) è la caratteristica da incantatore per questi incantesimi.</p>",
+      "chat": ""
+    },
+    "advancement": {
+      "9ys0VKi8qE8orRBu": {
+        "_id": "9ys0VKi8qE8orRBu",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplGuidance00",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "sorting": "m",
+          "spell": {
+            "ability": [
+              "wis",
+              "int"
+            ],
+            "method": "spell",
+            "prepared": 2,
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            }
+          }
+        },
+        "name": "Presagio",
+        "flags": {},
+        "value": {},
+        "hint": ""
+      },
+      "JmTa7ZLv0Hk91bHn": {
+        "_id": "JmTa7ZLv0Hk91bHn",
+        "type": "ItemGrant",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplAugury0000",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "sorting": "m",
+          "spell": {
+            "ability": [
+              "wis",
+              "int"
+            ],
+            "method": "spell",
+            "prepared": 2,
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            }
+          }
+        },
+        "name": "Presagio",
+        "flags": {},
+        "value": {},
+        "hint": ""
+      },
+      "kfYwpvIuiYYPX6d5": {
+        "_id": "kfYwpvIuiYYPX6d5",
+        "type": "ItemGrant",
+        "level": 5,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e.spells24.Item.phbsplClairvoyan",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "sorting": "m",
+          "spell": {
+            "ability": [
+              "wis",
+              "int"
+            ],
+            "method": "spell",
+            "prepared": 2,
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            }
+          }
+        },
+        "name": "Presagio",
+        "flags": {},
+        "value": {},
+        "hint": ""
+      }
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "_id": "TdqZd8XNd7iWZPn9",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796142288756,
+    "modifiedTime": 1796142288757,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!TdqZd8XNd7iWZPn9"
+}

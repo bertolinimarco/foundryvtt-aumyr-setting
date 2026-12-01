@@ -1,0 +1,213 @@
+{
+  "name": "Prescelto di Normod",
+  "type": "feat",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "prescelto-di-normod",
+    "description": {
+      "value": "<p><em>Normod ha scelto Altus tra i mortali: il suo favore allunga la vita e affina la mente.</em></p>\n<p><strong>Vita lunga.</strong> Invecchi di un anno ogni dieci e la magia non può farti invecchiare.</p>\n<p><strong>Voce del dio.</strong> Una volta per riposo lungo puoi lanciare @UUID[Compendium.dnd5e.spells24.Item.phbsplCommune000]{Commune} senza spendere uno slot e senza componenti materiali.</p>\n<p><strong>Sapere arcano e divino.</strong> Hai maestria in Arcano, Religione e Storia. @UUID[Compendium.dnd5e.spells24.Item.phbsplDivination]{Divination} è sempre preparato per te e conta come incantesimo da mago.</p>",
+      "chat": ""
+    },
+    "activities": {
+      "lKTeYraJkir3u7Bb": {
+        "_id": "lKTeYraJkir3u7Bb",
+        "type": "cast",
+        "name": "Voce del dio",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplCommune000",
+          "ability": "int",
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": true,
+          "challenge": {
+            "override": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [
+    {
+      "_id": "mlkLA0tfPtGwos10",
+      "name": "Sapere arcano e divino",
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "key": "system.skills.arc.value",
+            "value": "2",
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "CdnqKzvGa0BSfhaf",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.skills.his.value",
+            "value": "2",
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "yGTLFhNQfKs23Adu",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.skills.rel.value",
+            "value": "2",
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "nAaHgkegT2lv8Gbj",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796142288755,
+        "modifiedTime": 1796142288755,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!S39YVkuGl0oeDzRX.mlkLA0tfPtGwos10"
+    }
+  ],
+  "_id": "S39YVkuGl0oeDzRX",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796142288755,
+    "modifiedTime": 1796142288756,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!S39YVkuGl0oeDzRX"
+}

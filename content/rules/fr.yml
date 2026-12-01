@@ -71,6 +71,12 @@ documents:
     effects: { f0o3Rb56bK71IqFl: Vêtements de la connaissance }
   zGwiK0tndVPfIqnP:
     # Natif
+    rules: |
+      **Gardien de la Tradition.** Vous maîtrisez l'Histoire et une compétence au choix parmi Intuition, Nature, Religion et Survie. Vous savez lire les parchemins et les tablettes de la Tradition.
+
+      **Héritiers des Anciens.** Vous parlez, lisez et écrivez l'askarien, la langue des Anciens : dans les ruines, les donjons et les lieux antiques, vous pouvez lire des inscriptions, des avertissements et des indices que les autres ne comprennent pas.
+
+      **Présage** et **La Marque** : voir les traits accordés par l'espèce.
     effects: { nUk7ZkAhoH8NoRHr: Langue des Anciens }
 
   # Dons d'origine -----------------------------------------------------------------------------
@@ -156,3 +162,35 @@ documents:
 
       **Langue des Anciens.** Vous savez lire, écrire et parler l'askarien, la langue des Anciens. Les inscriptions askari ne se révèlent qu'à ceux qui connaissent la langue : vous voyez et pouvez lire des textes et écrits askari qui apparaissent aux autres comme de simples décorations ou restent invisibles.
     effects: { Nngc9Uye3MHc4qIf: Langue des Anciens }
+
+  # Espèce : Natif -----------------------------------------------------------------------------
+  Qy8SCLKMW8Ujrn1H:
+    # La Marque
+    rules: |
+      **Survivant de la Marque.** Ceux qui survivent à l'enfance en sortent endurcis : vous avez l'avantage aux jets de sauvegarde contre les maladies et contre l'état empoisonné. Dans les ruines et les tombes askari, certaines protections et créatures réagissent à la Marque : le MJ décide.
+
+  # Pouvoirs des personnages -------------------------------------------------------------------
+  S39YVkuGl0oeDzRX:
+    name: Élu de Normod
+    description: |
+      *Normod a choisi Altus parmi les mortels : sa faveur allonge la vie et aiguise l'esprit.*
+
+      **Longue vie.** Vous vieillissez d'un an tous les dix ans, et la magie ne peut pas vous faire vieillir.
+
+      **Voix du dieu.** Une fois par repos long, vous pouvez lancer *Communion* sans dépenser d'emplacement de sort et sans composantes matérielles.
+
+      **Savoir arcanique et divin.** Vous avez l'expertise en Arcanes, Histoire et Religion. *Divination* est toujours préparé pour vous et compte comme un sort de magicien.
+    activities: { lKTeYraJkir3u7Bb: Voix du dieu }
+    effects: { mlkLA0tfPtGwos10: Savoir arcanique et divin }
+  fZR7IIUVoAtQWZWR:
+    name: Code inflexible
+    description: |
+      *Altus suit un code personnel dont il ne s'écarte jamais.*
+
+      Vous avez l'avantage aux jets de sauvegarde pour éviter ou mettre fin à l'état charmé. Quand une créature tente de lire vos pensées ou de sonder votre esprit par la magie, elle doit réussir un jet de sauvegarde d'Intelligence contre le DD de vos sorts, sans quoi elle n'apprend rien ; dans tous les cas, vous savez qui a essayé.
+  TdqZd8XNd7iWZPn9:
+    name: Présage
+    description: |
+      *Les prophéties des Natifs naissent d'un don qui coule dans leurs veines.*
+
+      Vous connaissez le sort mineur *Assistance*. À partir du niveau 3, vous pouvez lancer *Augure* une fois sans dépenser d'emplacement de sort, et vous récupérez cette capacité à la fin d'un repos long. À partir du niveau 5, vous pouvez aussi lancer *Clairvoyance* de cette manière. Vous pouvez aussi lancer ces sorts avec vos emplacements. La Sagesse ou l'Intelligence (au choix quand vous obtenez ce trait) est votre caractéristique d'incantation pour ces sorts.

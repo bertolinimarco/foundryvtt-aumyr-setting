@@ -28,13 +28,23 @@
           "grants": [
             "skills:his"
           ],
-          "choices": []
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ins",
+                "skills:nat",
+                "skills:rel",
+                "skills:sur"
+              ]
+            }
+          ]
         },
         "value": {
           "chosen": []
         },
         "level": 0,
-        "name": "Lingua Askarian",
+        "name": "",
         "flags": {},
         "hint": ""
       },
@@ -46,6 +56,11 @@
             {
               "optional": false,
               "uuid": "Compendium.aumyr.aumyr-items-it.Item.Qy8SCLKMW8Ujrn1H",
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.aumyr.aumyr-items-it.Item.TdqZd8XNd7iWZPn9",
+              "optional": false,
               "sort": 0
             }
           ],
@@ -177,7 +192,7 @@
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
     "createdTime": 1796045009600,
-    "modifiedTime": 1796051296494,
+    "modifiedTime": 1796142346660,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "exportSource": null
   },

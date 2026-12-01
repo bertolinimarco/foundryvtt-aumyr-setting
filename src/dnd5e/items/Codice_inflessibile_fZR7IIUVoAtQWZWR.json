@@ -1,0 +1,59 @@
+{
+  "name": "Codice inflessibile",
+  "type": "feat",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "codice-inflessibile",
+    "description": {
+      "value": "<p><em>Altus segue un codice personale da cui non si allontana mai.</em></p>\n<p>Hai vantaggio ai tiri salvezza per non essere affascinato. Quando una creatura tenta di leggere i tuoi pensieri o di sondare la tua mente con la magia, deve superare un tiro salvezza su Intelligenza contro la CD dei tuoi incantesimi o non ottiene nulla; in ogni caso sai chi ci ha provato.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "_id": "fZR7IIUVoAtQWZWR",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796142288756,
+    "modifiedTime": 1796142288757,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!fZR7IIUVoAtQWZWR"
+}

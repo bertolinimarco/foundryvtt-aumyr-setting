@@ -41,11 +41,16 @@ folders:
   peQR2zSAYggr5lUa: { it: Esterni, en: Outsiders, fr: Extérieurs }
   5m4LZFiMlly25LrZ: { it: Mostri, en: Monsters, fr: Monstres }
   fwBaXbElxVjd2sec: { it: Talenti d'origine, en: Origin Feats, fr: Dons d'origine }
+  yuOIqC9TK8z0Gcv2: { it: Poteri dei personaggi, en: Character Powers, fr: Pouvoirs des personnages }
 
 # Items embedded in actors that are copies of compendium items (embedded id: item id):
 # they get the same translated name and description.
 embedded:
   altusVestiConosc: 9kxwiM7Gz8Xf0q8p   # Vesti della Conoscenza, in Altus' inventory
+  aZI3PtToSXt7bSHt: N3QIAUGxw52TZ2T1   # Altus: background Saggio di Gnosis
+  NkSXzBXOs8IfRKnM: updppyPc5kIWfSJC   # Altus: La Conoscenza
+  uhezFq7vQlRvet2o: S39YVkuGl0oeDzRX   # Altus: Prescelto di Normod
+  ay0YmaxQXibZFX3C: fZR7IIUVoAtQWZWR   # Altus: Codice inflessibile
 
 # Descriptive sheets created automatically for every section of these files that has no sheet
 # yet (no statistics, no activities: mechanics are added later in Foundry and then kept).
