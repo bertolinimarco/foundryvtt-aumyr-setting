@@ -19,8 +19,10 @@
 - **Poteri di Aumyr originali**: talenti con nome e testo nostri, automatizzati dove possibile
   (Activities ed Active Effects), il resto spiegato nel riquadro "Regole". Sono ciò che rende
   unico ogni personaggio. Nessun testo copiato da manuali non SRD.
-- **Schede di tipo "personaggio"** (non blocchi da mostro): giocabili come PNG, alleati o PG pronti.
-  Fa eccezione Paartuk, che resta un mostro (Mummy Lord).
+- **Schede NPC con le classi** (decisione 01/12/2026): scheda compatta da PNG con GS stimato, ma con
+  classi, livelli, slot e incantesimi completi. I PF seguono la regola dei mostri (dado vita della
+  taglia: Media = d8). GS: Altus 14, Avonder 13, Serenil 12, Narak 11, Herras 10, Argonos 8,
+  Mannequin 7, Hakkan III 3; Paartuk 15 (Mummy Lord).
 - **Specie**: quelle del sito, con i tratti 2024 dell'SRD quando corrispondono (Umano, Elfo, …).
 - **Background SRD 5.2**: Accolito, Criminale, Saggio, Soldato (gli unici quattro nell'SRD), con il
   loro talento d'origine. Dove nessuno calza si usa quello più vicino e lo si dichiara.

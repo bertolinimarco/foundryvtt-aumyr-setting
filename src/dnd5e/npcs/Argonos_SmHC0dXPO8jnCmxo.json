@@ -1,7 +1,7 @@
 {
   "_id": "SmHC0dXPO8jnCmxo",
   "name": "Argonos",
-  "type": "character",
+  "type": "npc",
   "img": "modules/aumyr/assets/site/characters/argonos.webp",
   "folder": "qErA5wXHH2ddlfVf",
   "sort": 0,
@@ -109,498 +109,6 @@
     "randomImg": false,
     "appendNumber": false,
     "prependAdjective": false
-  },
-  "system": {
-    "abilities": {
-      "str": {
-        "value": 16,
-        "proficient": 1,
-        "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "check": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "save": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        }
-      },
-      "dex": {
-        "value": 16,
-        "proficient": 0,
-        "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "check": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "save": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        }
-      },
-      "con": {
-        "value": 14,
-        "proficient": 1,
-        "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "check": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "save": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        }
-      },
-      "int": {
-        "value": 13,
-        "proficient": 0,
-        "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "check": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "save": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        }
-      },
-      "wis": {
-        "value": 13,
-        "proficient": 0,
-        "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "check": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "save": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        }
-      },
-      "cha": {
-        "value": 16,
-        "proficient": 0,
-        "max": null,
-        "attack": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "check": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        },
-        "save": {
-          "roll": {
-            "min": null,
-            "max": null,
-            "mode": 0
-          }
-        }
-      }
-    },
-    "skills": {
-      "slt": {
-        "value": 1,
-        "ability": "dex",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "bonuses": {
-          "passive": ""
-        }
-      },
-      "ste": {
-        "value": 1,
-        "ability": "dex",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "bonuses": {
-          "passive": ""
-        }
-      },
-      "ath": {
-        "value": 1,
-        "ability": "dex",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "bonuses": {
-          "passive": ""
-        }
-      },
-      "prc": {
-        "value": 1,
-        "ability": "dex",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "bonuses": {
-          "passive": ""
-        }
-      },
-      "itm": {
-        "value": 2,
-        "ability": "dex",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "bonuses": {
-          "passive": ""
-        }
-      },
-      "per": {
-        "value": 2,
-        "ability": "dex",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "bonuses": {
-          "passive": ""
-        }
-      },
-      "ins": {
-        "value": 1,
-        "ability": "dex",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "bonuses": {
-          "passive": ""
-        }
-      }
-    },
-    "attributes": {
-      "spellcasting": "",
-      "ac": {
-        "calcs": [
-          "unarmored",
-          "armored"
-        ],
-        "flat": null,
-        "formulas": [],
-        "override": null
-      },
-      "init": {
-        "ability": "",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        }
-      },
-      "movement": {
-        "speeds": {},
-        "units": null,
-        "hover": false,
-        "ignoredDifficultTerrain": []
-      },
-      "attunement": {
-        "max": 3
-      },
-      "senses": {
-        "ranges": {
-          "blindsight": null,
-          "darkvision": null,
-          "tremorsense": null,
-          "truesight": null
-        },
-        "units": null,
-        "special": ""
-      },
-      "exhaustion": 0,
-      "concentration": {
-        "ability": "",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "limit": 1
-      },
-      "loyalty": {},
-      "hp": {
-        "max": null,
-        "temp": 0,
-        "tempmax": 0,
-        "value": 105,
-        "bonuses": {}
-      },
-      "death": {
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        },
-        "success": 0,
-        "failure": 0
-      },
-      "inspiration": false,
-      "piety": {
-        "value": null
-      }
-    },
-    "details": {
-      "biography": {
-        "value": "<p><img src=\"modules/aumyr/assets/site/characters/argonos.webp\" alt=\"Argonos\"></p>\n<p>Di nobili natali e da molti considerato un valoroso guerriero, si mette in luce come prode avventuriero contribuendo a liberare Damodar dal controllo di un potente gruppo di pirati del Mare della Notte. Argonos viene in seguito incoronato Re del più grande porto commerciale e marittimo del continente, come ricompensa del suo operato. Al contrario di ciò che farebbe supporre il suo nobile lignaggio, alcuni pensano che in passato Argonos sia stato un potente pirata e che abbia sfruttato le sue conoscenze politiche per scalare i ranghi del potere di Damodar. Alcuni avventurieri sono convinti che il vecchio Argonos abbia nascosto un enorme tesoro in qualche porto del Mare della Notte.</p>",
-        "public": ""
-      },
-      "alignment": "Neutral",
-      "xp": {
-        "value": 120000
-      },
-      "race": "Cqgo14mXnH3yOy0X",
-      "background": "7dLdNv7Nw1joOMcM",
-      "originalClass": "ExasDkcOsL49Az9w",
-      "ideal": "",
-      "bond": "",
-      "flaw": "",
-      "appearance": "",
-      "trait": ""
-    },
-    "traits": {
-      "size": "med",
-      "languages": {
-        "value": [
-          "common",
-          "cant"
-        ],
-        "custom": "",
-        "communication": {}
-      },
-      "weaponProf": {
-        "value": [
-          "sim",
-          "mar"
-        ],
-        "custom": "",
-        "mastery": {
-          "value": [],
-          "bonus": []
-        }
-      },
-      "armorProf": {
-        "value": [
-          "lgt",
-          "med",
-          "hvy",
-          "shl"
-        ],
-        "custom": ""
-      },
-      "di": {
-        "value": [],
-        "custom": "",
-        "bypasses": []
-      },
-      "dr": {
-        "value": [],
-        "custom": "",
-        "bypasses": []
-      },
-      "dv": {
-        "value": [],
-        "custom": "",
-        "bypasses": []
-      },
-      "dm": {
-        "amount": {},
-        "bypasses": []
-      },
-      "ci": {
-        "value": [],
-        "custom": ""
-      }
-    },
-    "tools": {
-      "thief": {
-        "value": 1,
-        "ability": "dex",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        }
-      },
-      "navg": {
-        "value": 2,
-        "ability": "wis",
-        "roll": {
-          "min": null,
-          "max": null,
-          "mode": 0
-        }
-      }
-    },
-    "currency": {
-      "pp": 0,
-      "gp": 0,
-      "ep": 0,
-      "sp": 0,
-      "cp": 0
-    },
-    "identifier": "argonos",
-    "bonuses": {
-      "spell": {
-        "dc": ""
-      }
-    },
-    "rolls": {},
-    "spells": {
-      "spell1": {
-        "value": 0,
-        "override": null
-      },
-      "spell2": {
-        "value": 0,
-        "override": null
-      },
-      "spell3": {
-        "value": 0,
-        "override": null
-      },
-      "spell4": {
-        "value": 0,
-        "override": null
-      },
-      "spell5": {
-        "value": 0,
-        "override": null
-      },
-      "spell6": {
-        "value": 0,
-        "override": null
-      },
-      "spell7": {
-        "value": 0,
-        "override": null
-      },
-      "spell8": {
-        "value": 0,
-        "override": null
-      },
-      "spell9": {
-        "value": 0,
-        "override": null
-      },
-      "pact": {
-        "value": 0,
-        "override": null
-      }
-    },
-    "bastion": {
-      "name": "",
-      "description": ""
-    },
-    "resources": {
-      "primary": {
-        "value": 0,
-        "max": 0,
-        "sr": false,
-        "lr": false,
-        "label": ""
-      },
-      "secondary": {
-        "value": 0,
-        "max": 0,
-        "sr": false,
-        "lr": false,
-        "label": ""
-      },
-      "tertiary": {
-        "value": 0,
-        "max": 0,
-        "sr": false,
-        "lr": false,
-        "label": ""
-      }
-    },
-    "favorites": []
   },
   "items": [
     {
@@ -718,8 +226,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.origins24.Item.phbspHuman000000"
@@ -848,8 +356,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.origins24.Item.phbsptResourcefu"
@@ -936,8 +444,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.origins24.Item.phbsptSkillful00"
@@ -1039,8 +547,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.origins24.Item.phbsptVersatile0"
@@ -1111,8 +619,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.feats24.Item.phbftSavageAttac"
@@ -1333,8 +841,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.origins24.Item.phbbgCriminal000"
@@ -1436,8 +944,8 @@
             "coreVersion": "14.371",
             "systemId": "dnd5e",
             "systemVersion": "6.1.2",
-            "createdTime": 1796143251073,
-            "modifiedTime": 1796143251073,
+            "createdTime": 1796143779423,
+            "modifiedTime": 1796143779423,
             "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
             "exportSource": null
           },
@@ -1467,8 +975,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.feats24.Item.phbftAlert000000"
@@ -2298,8 +1806,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrFighter000"
@@ -2474,8 +1982,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrFightingSt"
@@ -2548,8 +2056,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.feats24.Item.phbfstTwoWeaponF"
@@ -2706,8 +2214,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrSecondWind"
@@ -2872,8 +2380,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrWeaponMast"
@@ -3054,8 +2562,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrActionSurg"
@@ -3201,8 +2709,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrTacticalMi"
@@ -3265,8 +2773,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrExtraAttac"
@@ -3329,8 +2837,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrTacticalSh"
@@ -3510,8 +3018,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrIndomitabl"
@@ -3639,8 +3147,8 @@
             "coreVersion": "14.371",
             "systemId": "dnd5e",
             "systemVersion": "6.1.2",
-            "createdTime": 1796143251073,
-            "modifiedTime": 1796143251073,
+            "createdTime": 1796143779423,
+            "modifiedTime": 1796143779423,
             "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
             "exportSource": null
           },
@@ -3661,8 +3169,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrTacticalMa"
@@ -3837,8 +3345,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrChampion00"
@@ -3946,8 +3454,8 @@
             "coreVersion": "14.371",
             "systemId": "dnd5e",
             "systemVersion": "6.1.2",
-            "createdTime": 1796143251073,
-            "modifiedTime": 1796143251073,
+            "createdTime": 1796143779423,
+            "modifiedTime": 1796143779423,
             "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
             "exportSource": null
           },
@@ -3968,8 +3476,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrImprovedCr"
@@ -4072,8 +3580,8 @@
             "coreVersion": "14.371",
             "systemId": "dnd5e",
             "systemVersion": "6.1.2",
-            "createdTime": 1796143251073,
-            "modifiedTime": 1796143251073,
+            "createdTime": 1796143779423,
+            "modifiedTime": 1796143779423,
             "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
             "exportSource": null
           },
@@ -4094,8 +3602,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrRemarkable"
@@ -4193,8 +3701,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143260025,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrAdditional"
@@ -4257,8 +3765,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbftrHeroicWarr"
@@ -5045,8 +4553,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeRogue00000"
@@ -5159,8 +4667,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeExpertise0"
@@ -5461,8 +4969,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeSneakAttac"
@@ -5555,8 +5063,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeThievesCan"
@@ -5645,8 +5153,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeWeaponMast"
@@ -5974,8 +5482,8 @@
             "coreVersion": "14.371",
             "systemId": "dnd5e",
             "systemVersion": "6.1.2",
-            "createdTime": 1796143251073,
-            "modifiedTime": 1796143251073,
+            "createdTime": 1796143779423,
+            "modifiedTime": 1796143779423,
             "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
             "exportSource": null
           },
@@ -5996,8 +5504,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeCunningAct"
@@ -6145,8 +5653,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeSteadyAim0"
@@ -6292,8 +5800,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeThief00000"
@@ -6513,8 +6021,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeFastHands0"
@@ -6625,8 +6133,8 @@
             "coreVersion": "14.371",
             "systemId": "dnd5e",
             "systemVersion": "6.1.2",
-            "createdTime": 1796143251073,
-            "modifiedTime": 1796143251073,
+            "createdTime": 1796143779423,
+            "modifiedTime": 1796143779423,
             "lastModifiedBy": "lGsD2c8lZAS7O1Pr"
           },
           "start": null,
@@ -6646,8 +6154,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.classes24.Item.phbrgeSecondstor"
@@ -6775,8 +6283,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "compendiumSource": "Compendium.aumyr.aumyr-items-it.Item.3ulGiyn2dqHOB3C6",
         "duplicateSource": null,
@@ -6874,8 +6382,8 @@
             "coreVersion": "14.371",
             "systemId": "dnd5e",
             "systemVersion": "6.1.2",
-            "createdTime": 1796143251073,
-            "modifiedTime": 1796143251073,
+            "createdTime": 1796143779423,
+            "modifiedTime": 1796143779423,
             "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
             "compendiumSource": null,
             "duplicateSource": null,
@@ -6899,8 +6407,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "compendiumSource": "Compendium.aumyr.aumyr-items-it.Item.syS3kQmU2AErXx3s",
         "duplicateSource": null,
@@ -7127,8 +6635,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.equipment24.Item.phbwepScimitar00"
@@ -7354,8 +6862,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.equipment24.Item.phbwepScimitar00"
@@ -7451,8 +6959,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.equipment24.Item.phbarmBreastplat"
@@ -7679,8 +7187,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143251073,
-        "modifiedTime": 1796143251073,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "exportSource": null,
         "compendiumSource": "Compendium.dnd5e.equipment24.Item.phbwepDagger0000"
@@ -7780,8 +7288,8 @@
             "coreVersion": "14.371",
             "systemId": "dnd5e",
             "systemVersion": "6.1.2",
-            "createdTime": 1796143259996,
-            "modifiedTime": 1796143259996,
+            "createdTime": 1796143779423,
+            "modifiedTime": 1796143779423,
             "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
             "exportSource": null
           },
@@ -7808,8 +7316,8 @@
         "coreVersion": "14.371",
         "systemId": "dnd5e",
         "systemVersion": "6.1.2",
-        "createdTime": 1796143259996,
-        "modifiedTime": 1796143259996,
+        "createdTime": 1796143779423,
+        "modifiedTime": 1796143779423,
         "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
         "duplicateSource": null,
         "exportSource": null
@@ -7818,12 +7326,493 @@
     }
   ],
   "effects": [],
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 16,
+        "proficient": 1,
+        "max": null,
+        "attack": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "dex": {
+        "value": 16,
+        "proficient": 0,
+        "max": null,
+        "attack": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "con": {
+        "value": 14,
+        "proficient": 1,
+        "max": null,
+        "attack": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "int": {
+        "value": 13,
+        "proficient": 0,
+        "max": null,
+        "attack": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "wis": {
+        "value": 13,
+        "proficient": 0,
+        "max": null,
+        "attack": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      },
+      "cha": {
+        "value": 16,
+        "proficient": 0,
+        "max": null,
+        "attack": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "check": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        },
+        "save": {
+          "roll": {
+            "min": null,
+            "max": null,
+            "mode": 0
+          }
+        }
+      }
+    },
+    "skills": {
+      "slt": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "passive": ""
+        }
+      },
+      "ste": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "passive": ""
+        }
+      },
+      "ath": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "passive": ""
+        }
+      },
+      "prc": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "passive": ""
+        }
+      },
+      "itm": {
+        "value": 2,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "passive": ""
+        }
+      },
+      "per": {
+        "value": 2,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "passive": ""
+        }
+      },
+      "ins": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "bonuses": {
+          "passive": ""
+        }
+      }
+    },
+    "tools": {
+      "thief": {
+        "value": 1,
+        "ability": "dex",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        }
+      },
+      "navg": {
+        "value": 2,
+        "ability": "wis",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        }
+      }
+    },
+    "traits": {
+      "size": "med",
+      "languages": {
+        "value": [
+          "common",
+          "cant"
+        ],
+        "custom": "",
+        "communication": {}
+      },
+      "di": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dr": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dv": {
+        "value": [],
+        "custom": "",
+        "bypasses": []
+      },
+      "dm": {
+        "amount": {},
+        "bypasses": []
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "important": false
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "attributes": {
+      "ac": {
+        "calcs": [
+          "unarmored",
+          "armored"
+        ],
+        "flat": null,
+        "formulas": [],
+        "override": null
+      },
+      "movement": {
+        "speeds": {},
+        "units": null,
+        "hover": false,
+        "ignoredDifficultTerrain": []
+      },
+      "senses": {
+        "ranges": {
+          "blindsight": null,
+          "darkvision": null,
+          "tremorsense": null,
+          "truesight": null
+        },
+        "units": null,
+        "special": ""
+      },
+      "spellcasting": "",
+      "hp": {
+        "value": 94,
+        "max": null,
+        "formula": "",
+        "temp": 0,
+        "tempmax": 0
+      },
+      "init": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        }
+      },
+      "attunement": {
+        "max": 3
+      },
+      "spell": {
+        "level": 0
+      },
+      "exhaustion": 0,
+      "concentration": {
+        "ability": "",
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "limit": 1
+      },
+      "loyalty": {},
+      "hd": {
+        "spent": 0
+      },
+      "death": {
+        "roll": {
+          "min": null,
+          "max": null,
+          "mode": 0
+        },
+        "success": 0,
+        "failure": 0
+      },
+      "price": {
+        "value": null,
+        "denomination": "gp"
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p><img src=\"modules/aumyr/assets/site/characters/argonos.webp\" alt=\"Argonos\"></p>\n<p>Di nobili natali e da molti considerato un valoroso guerriero, si mette in luce come prode avventuriero contribuendo a liberare Damodar dal controllo di un potente gruppo di pirati del Mare della Notte. Argonos viene in seguito incoronato Re del più grande porto commerciale e marittimo del continente, come ricompensa del suo operato. Al contrario di ciò che farebbe supporre il suo nobile lignaggio, alcuni pensano che in passato Argonos sia stato un potente pirata e che abbia sfruttato le sue conoscenze politiche per scalare i ranghi del potere di Damodar. Alcuni avventurieri sono convinti che il vecchio Argonos abbia nascosto un enorme tesoro in qualche porto del Mare della Notte.</p>",
+        "public": ""
+      },
+      "alignment": "Neutral",
+      "cr": 8,
+      "type": {
+        "value": "humanoid",
+        "subtype": "Human",
+        "swarm": "",
+        "custom": ""
+      },
+      "ideal": "",
+      "bond": "",
+      "flaw": "",
+      "race": null,
+      "habitat": {
+        "value": [],
+        "custom": ""
+      },
+      "treasure": {
+        "value": []
+      }
+    },
+    "resources": {
+      "legact": {
+        "max": 0,
+        "spent": 0
+      },
+      "legres": {
+        "max": 0,
+        "spent": 0
+      },
+      "lair": {
+        "value": false,
+        "initiative": null,
+        "inside": false
+      }
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "argonos",
+    "bonuses": {
+      "spell": {
+        "dc": ""
+      }
+    },
+    "rolls": {},
+    "spells": {
+      "spell1": {
+        "value": 0,
+        "override": null
+      },
+      "spell2": {
+        "value": 0,
+        "override": null
+      },
+      "spell3": {
+        "value": 0,
+        "override": null
+      },
+      "spell4": {
+        "value": 0,
+        "override": null
+      },
+      "spell5": {
+        "value": 0,
+        "override": null
+      },
+      "spell6": {
+        "value": 0,
+        "override": null
+      },
+      "spell7": {
+        "value": 0,
+        "override": null
+      },
+      "spell8": {
+        "value": 0,
+        "override": null
+      },
+      "spell9": {
+        "value": 0,
+        "override": null
+      },
+      "pact": {
+        "value": 0,
+        "override": null
+      }
+    }
+  },
   "_stats": {
     "coreVersion": "14.371",
     "systemId": "dnd5e",
     "systemVersion": "6.1.2",
-    "createdTime": 1796143251073,
-    "modifiedTime": 1796143251137,
+    "createdTime": 1796143779423,
+    "modifiedTime": 1796143779483,
     "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
     "compendiumSource": null,
     "duplicateSource": null,
