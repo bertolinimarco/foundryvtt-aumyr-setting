@@ -1,6 +1,7 @@
 # Proposta: i Personaggi famosi come personaggi 5e con classe e livello
 
-> **Stato: bozza da approvare.** Correggi pure questo file: classi, livelli, caratteristiche,
+> **Stato: approvata il 01/12/2026** (decisioni in fondo). In corso: Altus e la specie Nativo.
+> **Prima: bozza da approvare.** Correggi pure questo file: classi, livelli, caratteristiche,
 > incantesimi, poteri. Una volta approvata la applico nel compendio IT (`aumyr-npcs-it`), poi
 > `npm run pull`; i testi EN/FR dei poteri di Aumyr vanno in `content/rules/`.
 > Nomi, descrizioni e ritratti restano quelli del sito (`almanac/characters.md`).
@@ -40,7 +41,7 @@
 | Beonur | Umano | Barbaro (Berserker) | 15 | Soldato | Unificatore dei clan |
 | Arrus Highpine | Umano | Guerriero (Campione) | 12 | Saggio | Lettore del campo di battaglia · Filosofo |
 | Arvath Lindale | Umano | Ladro (Furfante) | 12 | Saggio | Esploratore degli Askari |
-| Tar-Alund | Nativo | Chierico (Dominio della Vita) | 17 | Accolito | Veggente cieco · Profezia dei Cinque |
+| Tar-Alund | Nativo | Druido (Circolo della Terra) | 17 | Accolito | Veggente cieco · Profezia dei Cinque |
 
 ## Un talento comune: «Prescelto»
 
@@ -197,7 +198,7 @@ Temporale e il Piano delle Ombre.
   Arcano/Natura), Forma selvatica, Compagno selvatico, Furia elementale, Rinascita selvatica;
   Circolo della Terra: Aiuto della terra, Incantesimi del circolo, Recupero naturale, Protezione
   della natura, Santuario della natura (liv. 14).
-- **Terra del circolo**: *Temperata* oppure *Tropicale* (dipende da com'è Inkari: da decidere).
+- **Terra del circolo**: *Tropicale* (Inkari: giungle e foresta pluviale).
 - **Incantesimi principali** (tutti dalla lista del druido SRD): *Guidance*, *Druidcraft*; *Augury*,
   *Locate Object*, *Pass without Trace*; *Dispel Magic*, *Speak with Plants*; *Divination*,
   *Locate Creature*; *Commune with Nature*, *Scrying*; *Find the Path*, *Transport via Plants*;
@@ -246,7 +247,7 @@ Per flashback, visioni, fantasmi o avventure nel passato.
 - **Arvath Lindale — Ladro (Furfante) 12.** *Esploratore degli Askari*: legge la scrittura degli
   Askari; vantaggio a trovare e disattivare trappole nelle rovine Askari; non si perde mai in un
   dungeon che ha già percorso.
-- **Tar-Alund — Chierico (Dominio della Vita) 17.** *Veggente cieco*: cieco dalla nascita, immune
+- **Tar-Alund — Druido (Circolo della Terra, Tropicale) 17.** *Veggente cieco*: cieco dalla nascita, immune
   alla condizione accecato, vista cieca 9 m. *Profezia dei Cinque*: narrativo (aggancio per
   campagne).
 
@@ -296,13 +297,14 @@ riposo lungo), effetto attivo per il vantaggio contro malattie e veleno. Testi E
 4. `npm run pull`, `npm run check`, prova in un mondo dnd5e (tiri, incantesimi, effetti, token).
 5. Release.
 
-## Domande aperte
+## Decisioni (01/12/2026)
 
-1. Serenil e il **Calice di Melian**.
-2. Specie di Serenil (lunga vita: elfa? umana resa longeva da Melian?).
-3. Tar-Alund: chierico della Vita come ora, o druido come Narak? Terra del circolo di Narak:
-   temperata o tropicale?
-4. I personaggi storici: tutti, alcuni o nessuno per ora?
-5. Livelli: va bene la scala (Altus e Avonder 20, Serenil 17, Herras e Narak 15, Argonos 13,
-   Mannequin 12, Hakkan 9)?
-6. Avonder: *Wish* tra i Segreti magici (sarebbe l'unico, insieme ad Altus, a poterlo lanciare)?
+1. Serenil **non** possiede il Calice di Melian (resta un artefatto da trovare).
+2. Serenil è un'**Elfa**.
+3. Tar-Alund è un **Druido (Circolo della Terra)** come Narak; per entrambi terra **Tropicale**
+   (Inkari: giungle, foresta pluviale, paludi).
+4. Personaggi storici: **per ora nessuno**, prima i vivi.
+5. Scala dei livelli confermata.
+6. Avonder **senza** *Wish*: tra i Segreti magici *Counterspell* e *Legend Lore*.
+7. Specie Nativo: **Presagio**; la lingua degli Antichi si chiama **Askarian** (gli Askari sono la
+   razza).
