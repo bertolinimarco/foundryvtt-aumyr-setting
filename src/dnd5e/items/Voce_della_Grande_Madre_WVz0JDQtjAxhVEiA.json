@@ -1,0 +1,272 @@
+{
+  "name": "Voce della Grande Madre",
+  "type": "feat",
+  "img": "icons/magic/nature/tree-spirit-green.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "voce-della-grande-madre",
+    "description": {
+      "value": "<p>Parli con gli spiriti del creato. Puoi lanciare @UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithA]{Speak with Animals} e @UUID[Compendium.dnd5e.spells24.Item.phbsplSpeakwithP]{Speak with Plants} a volontà, senza spendere slot. Una volta per riposo lungo puoi lanciare @UUID[Compendium.dnd5e.spells24.Item.phbsplCommunewit]{Commune with Nature} senza spendere uno slot.</p>",
+      "chat": ""
+    },
+    "activities": {
+      "d4Gt37p60ZD5eubG": {
+        "_id": "d4Gt37p60ZD5eubG",
+        "type": "cast",
+        "name": "Speak with Animals",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplSpeakwithA",
+          "ability": "wis",
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": true,
+          "challenge": {
+            "override": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "MZg1ynqVMwkfwYbo": {
+        "_id": "MZg1ynqVMwkfwYbo",
+        "type": "cast",
+        "name": "Speak with Plants",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplSpeakwithP",
+          "ability": "wis",
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": true,
+          "challenge": {
+            "override": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "6TlydSDQofkFeG4n": {
+        "_id": "6TlydSDQofkFeG4n",
+        "type": "cast",
+        "name": "Commune with Nature",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e.spells24.Item.phbsplCommunewit",
+          "ability": "wis",
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": true,
+          "challenge": {
+            "override": false
+          }
+        },
+        "img": null,
+        "sort": 0,
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "flags": {},
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "m"
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [],
+  "_id": "WVz0JDQtjAxhVEiA",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796144523254,
+    "modifiedTime": 1796144523263,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!WVz0JDQtjAxhVEiA"
+}

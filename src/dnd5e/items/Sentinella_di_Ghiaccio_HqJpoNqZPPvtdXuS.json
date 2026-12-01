@@ -1,0 +1,120 @@
+{
+  "name": "Sentinella di Ghiaccio",
+  "type": "feat",
+  "img": "icons/magic/water/snowflake-ice-blue-white.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "sentinella-di-ghiaccio",
+    "description": {
+      "value": "<p>Hai resistenza ai danni da freddo. Il ghiaccio e la neve non sono terreno difficile per te e per il tuo gruppo.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [
+    {
+      "_id": "euo9giI145qSMrMk",
+      "name": "Sentinella di Ghiaccio",
+      "img": "icons/magic/water/snowflake-ice-blue-white.webp",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "cold",
+            "type": "add",
+            "phase": "initial",
+            "_id": "SQifURKDBBB7wq8p",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796144523258,
+        "modifiedTime": 1796144523258,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!HqJpoNqZPPvtdXuS.euo9giI145qSMrMk"
+    }
+  ],
+  "_id": "HqJpoNqZPPvtdXuS",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796144523258,
+    "modifiedTime": 1796144523264,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!HqJpoNqZPPvtdXuS"
+}

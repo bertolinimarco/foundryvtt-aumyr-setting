@@ -1,0 +1,59 @@
+{
+  "name": "Antica maledizione",
+  "type": "feat",
+  "img": "icons/magic/unholy/hand-claw-glow-orange.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "antica-maledizione",
+    "description": {
+      "value": "<p>Sembri un vecchio senzatetto confuso: chi ti osserva con la magia di divinazione vede solo un vecchio innocuo. Hai vantaggio ai tiri salvezza contro gli incantesimi e gli altri effetti magici.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [],
+  "_id": "9xA6L9xirepFOlKK",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796144523259,
+    "modifiedTime": 1796144523265,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!9xA6L9xirepFOlKK"
+}

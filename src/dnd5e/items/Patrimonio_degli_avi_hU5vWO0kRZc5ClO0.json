@@ -1,0 +1,59 @@
+{
+  "name": "Patrimonio degli avi",
+  "type": "feat",
+  "img": "icons/commodities/currency/coins-assorted-mix-copper-silver-gold.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "patrimonio-degli-avi",
+    "description": {
+      "value": "<p>Una volta per avventura puoi finanziare una spedizione o procurarti un oggetto non magico costoso, un passaggio o un'udienza. Decide il DM.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [],
+  "_id": "hU5vWO0kRZc5ClO0",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796144523257,
+    "modifiedTime": 1796144523264,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!hU5vWO0kRZc5ClO0"
+}

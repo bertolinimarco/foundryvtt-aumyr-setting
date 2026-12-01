@@ -1,6 +1,8 @@
 # Proposta: le Figure storiche come PNG 5e
 
-> **Stato: approvata il 01/12/2026** con le scelte consigliate: Morgaine Warlock, Sari Stregone,
+> **Fatto il 01/12/2026**: tutte le 22 schede (NPC con classi) e i 43 poteri, con testi IT/EN/FR.
+> Incantesimi scelti solo dalla lista SRD della classe e del livello giusto.
+> **Approvata il 01/12/2026** con le scelte consigliate: Morgaine Warlock, Sari Stregone,
 > Akum-Ra Barbaro, Garik e Joan multiclasse.
 > **Prima: bozza da approvare.** Correggi pure: classi, livelli, specie, background, poteri.
 > Stesso metodo dei Personaggi famosi (`proposta-personaggi-5e.md`): schede **NPC con le classi SRD

@@ -358,3 +358,202 @@ documents:
     name: Prophétie des Cinq
     description: |
       Vous avez prévu l'Arrivée des Cinq sur Aumyr et le début d'une nouvelle Ère. Vos prophéties, conservées par la Tradition, peuvent guider des campagnes entières : le MJ décide.
+  WVz0JDQtjAxhVEiA:
+    name: "Voix de la Grande Mère"
+    description: |
+      Vous parlez avec les esprits de la création. Vous pouvez lancer *Communication avec les animaux* et *Communication avec les plantes* à volonté, sans dépenser d'emplacement de sort. Une fois par repos long, vous pouvez lancer *Communion avec la nature* sans dépenser d'emplacement de sort.
+    activities: { d4Gt37p60ZD5eubG: "Communication avec les animaux", MZg1ynqVMwkfwYbo: "Communication avec les plantes", 6TlydSDQofkFeG4n: "Communion avec la nature" }
+  daLGHpsaGQ8YvGka:
+    name: "Gardienne des Salles du Souvenir"
+    description: |
+      Vous avez découvert les Salles du Souvenir, l'archive askari de Meentum. Vous lisez l'askarien. Une fois par repos long, vous pouvez lancer *Mythes et légendes* sans dépenser d'emplacement de sort et sans composantes, uniquement sur des lieux et objets askari.
+    activities: { rlSRcBZHLL1JY62d: "Mythes et légendes" }
+    effects: { AjcsIgm6z21SyGIj: "Gardienne des Salles du Souvenir" }
+  dXTI0JIwbe8Eln0A:
+    name: "Premier Guerrier"
+    description: |
+      Général d'armée et Premier Guerrier de Khoralis : les alliés à 9 mètres ou moins qui peuvent vous voir ont l'avantage aux jets de sauvegarde pour éviter ou mettre fin à l'état effrayé.
+  dXGZ8FQ60sdnu1UE:
+    name: "Escorte de la Matriarche"
+    description: |
+      Par une réaction, quand un allié à 1,50 mètre ou moins de vous est touché, vous réduisez les dégâts de 1d10 + votre niveau. Contre les fiélons, vos attaques infligent 1d8 dégâts radiants supplémentaires, une fois par tour.
+    activities: { ze8Dl0AausV2jevm: "Escorte" }
+  Yim3LQ8nFOmlClPp:
+    name: "Roi des Fosses"
+    description: |
+      Vous avez l'avantage aux tests de Charisme (Intimidation). Quand vous faites tomber une créature à 0 point de vie, vous gagnez des points de vie temporaires égaux à 1d10 + votre modificateur de Constitution.
+  a6DRf3ZS0MX3k7DL:
+    name: "Commandant des Boucliers Noirs"
+    description: |
+      Vous commandez la milice de Pendor. En ville, par une action, vous pouvez appeler 2d4 guerriers des Boucliers Noirs, qui arrivent en 1 minute.
+    activities: { djxNkTTs9qfz1s3M: "Appel des Boucliers Noirs" }
+  iv1ALJz6P9ZaXPTq:
+    name: "Femme aux mille visages"
+    description: |
+      Vous pouvez lancer *Déguisement* à volonté, sans dépenser d'emplacement de sort. Vous avez l'avantage aux tests de Charisme (Tromperie) pour maintenir une fausse identité.
+    activities: { MlpZnH8X4McwyRyE: "Déguisement" }
+  NfXYlJQWSSGOnjh7:
+    name: "Frappe silencieuse"
+    description: |
+      Une fois par tour, quand vous touchez une créature qui ne vous a pas vue, le coup ne révèle pas votre position et vous infligez 2d6 dégâts supplémentaires (en plus de l'Attaque sournoise).
+  hU5vWO0kRZc5ClO0:
+    name: "Fortune des ancêtres"
+    description: |
+      Une fois par aventure, vous pouvez financer une expédition ou obtenir un objet non magique coûteux, un passage ou une audience. Le MJ décide.
+  2YjWfqgSzRIERfs7:
+    name: "Antiquaire"
+    description: |
+      Expert des Natifs et des anciens Askari : vous lisez l'askarien et vous avez l'expertise en Histoire. Par une action, vous reconnaissez l'âge et la provenance d'un artefact.
+    effects: { 1mIKVJVV8EfQ8G7A: "Antiquaire" }
+  raAPwBGVWTW4ZvCw:
+    name: "Cartes qui cherchent"
+    description: |
+      Sur une carte que vous avez dessinée, vous pouvez lancer *Localisation d'objet* ou *Localisation de créature* sans dépenser d'emplacement de sort, une fois par repos long chacun ; la portée est la zone représentée sur la carte.
+    activities: { QKOl3m3Hg8x7vscM: "Localisation d'objet", YdhsIBtKmFjzFJ5C: "Localisation de créature" }
+  uctQbeRpMnznGCLe:
+    name: "Boutique de Viriana"
+    description: |
+      Vous avez l'expertise avec les outils de cartographe, et vos cartes valent le double du prix normal.
+    effects: { 3K9sSdByoS1sWzAy: "Boutique de Viriana" }
+  BM1Qv9710wQrWP9f:
+    name: "Voyageuse des Plans"
+    description: |
+      Vous vivez entre les Plans. Une fois par repos long, vous pouvez lancer *Changement de plan* sur vous-même sans dépenser d'emplacement de sort.
+    activities: { LkWOhHLa1j5PhFaJ: "Changement de plan" }
+  ULzUAFN88Qrvbvrl:
+    name: "Survivante"
+    description: |
+      Vous avez l'avantage aux jets de sauvegarde contre les pièges. Une fois par repos long, si vous tombez à 0 point de vie, vous restez à 1 point de vie à la place.
+    activities: { GHcX85o0suHeFlV7: "Toujours debout" }
+  HqJpoNqZPPvtdXuS:
+    name: "Sentinelle de glace"
+    description: |
+      Vous avez la résistance aux dégâts de froid. La glace et la neige ne sont pas un terrain difficile pour vous et votre groupe.
+    effects: { euo9giI145qSMrMk: "Sentinelle de glace" }
+  KuqpST1psvfDschq:
+    name: "Guide des Pics"
+    description: |
+      Vous et jusqu'à huit compagnons ne vous perdez pas et voyagez à allure normale en montagne. Vous avez l'avantage aux tests de Sagesse (Survie) dans les environnements enneigés.
+  lD6Bn5MmZriaXLV3:
+    name: "Évadé légendaire"
+    description: |
+      Vous avez l'avantage aux tests pour échapper aux états agrippé et entravé et aux menottes et chaînes. Une fois par repos long, vous pouvez lancer *Déblocage* sans dépenser d'emplacement de sort.
+    activities: { B5ZdLADPN5Gon9Rj: "Déblocage" }
+  gH1Qpj9tKg3kxYwN:
+    name: "Ami des dragons"
+    description: |
+      Un dragonnet rouge vous suit partout, combat avec vous et peut vous porter en vol.
+  qnLbMZu7HizoLg10:
+    name: "Histoires incroyables"
+    description: |
+      Une fois par repos long, vous racontez un exploit (vrai ou non) sur un lieu : ceux qui écoutent ont l'avantage à leur prochain test lié à ce lieu.
+    activities: { kgcML1xSk3VXA8pm: "Récit" }
+  vLdd0SjX9EPnt6Lg:
+    name: "L'Auberge de la Licorne Noire"
+    description: |
+      À Nayalis, vous connaissez toujours une rumeur, un contact ou un engagement : votre auberge attire des aventuriers de tout Aumyr. Le MJ décide.
+  2m3cvDMVt9ehgWxT:
+    name: "Chasseuse de trésors"
+    description: |
+      Vous avez l'avantage aux tests pour trouver des trésors cachés et des objets magiques. Vous connaissez des côtes et des îles au-delà des cartes marines de la Mer de la Nuit.
+  WY9nYQjBR5rKzqqr:
+    name: "Sang des Krall"
+    description: |
+      Une bénédiction divine coule dans le sang des Krall. Une fois par repos long, quand vous ratez un jet de sauvegarde, vous pouvez le réussir à la place.
+    activities: { RlYSyCufWz8ei0Hw: "Bénédiction des Krall" }
+  7z2OY9dEYHLvqq5M:
+    name: "Stratège de guerre"
+    description: |
+      Vous et les alliés à 9 mètres ou moins ajoutez votre modificateur d'Intelligence aux jets d'initiative. Vous avez l'expertise aux tests pour préparer et mener un siège.
+    effects: { HWMKZf0XTwNsEe1b: "Stratège de guerre" }
+  9xA6L9xirepFOlKK:
+    name: "Malédiction ancienne"
+    description: |
+      Vous ressemblez à un vieux vagabond confus : quiconque vous observe avec de la magie de divination ne voit qu'un vieillard inoffensif. Vous avez l'avantage aux jets de sauvegarde contre les sorts et les autres effets magiques.
+  leXFigcTlygUu9wJ:
+    name: "Professeur d’Altaspira"
+    description: |
+      Copier des sorts dans votre grimoire vous demande moitié moins de temps et d'or. Une fois par repos long, par une action bonus, vous récupérez un emplacement de sort de niveau 5 ou inférieur.
+    activities: { fOQz5RVXUHQ76wKv: "Leçon" }
+  BjTCjlTf4Ei5GTcI:
+    name: "Grand Maître de Faux Edge"
+    description: |
+      Vos frappes à mains nues comptent comme magiques. Quand vous touchez par une frappe à mains nues une créature que vous avez déjà touchée ce tour-ci, vous infligez 1d10 dégâts supplémentaires.
+  uDB75x1Y3wg3XHyV:
+    name: "Vagabond contemplatif"
+    description: |
+      Vous avez l'avantage aux jets de sauvegarde de Sagesse. Vous pouvez rester sans nourriture ni eau pendant une semaine sans conséquences.
+  W558NHrhD3F34BHo:
+    name: "Vœu de silence"
+    description: |
+      Vous ne parlez jamais. Vous pouvez communiquer par télépathie avec toute créature à 18 mètres ou moins qui connaît une langue.
+    effects: { XAxuHZccND22r7pM: "Vœu de silence" }
+  jhDSA1QZud9NDZRH:
+    name: "Esprit sondeur"
+    description: |
+      Vous pouvez lancer *Détection des pensées* à volonté, sans dépenser d'emplacement de sort.
+    activities: { C3UPHvTFvnuqWNMe: "Détection des pensées" }
+  HpNs7jmlchNYSarL:
+    name: "Héritière des Baelyn"
+    description: |
+      Vous avez un port royal : avantage aux tests de Charisme (Persuasion) avec les nobles. Ceux qui vous reconnaissent vous traitent en reine, ou vous trahissent.
+  0XRtBNsCJGwdD6JY:
+    name: "Épée de famille"
+    description: |
+      Quand vous touchez avec une arme à deux mains, une fois par tour, vous pouvez relancer un des dés de dégâts et utiliser le nouveau résultat.
+  76yB6cEk6rpy9Njj:
+    name: "Élève du vampire"
+    description: |
+      Des années à la cour d'un vampire vous ont marquée : vous avez la résistance aux dégâts nécrotiques, et *Animation des morts* est toujours préparé pour vous.
+    effects: { oSw2LWc0KjdSWdUc: "Élève du vampire" }
+  mCkabQ1F9tYV3BdF:
+    name: "Fuite du tombeau"
+    description: |
+      Une fois par repos long, par une réaction quand vous êtes agrippée ou entravée, vous vous libérez et vous téléportez jusqu'à 9 mètres dans un espace inoccupé que vous voyez.
+    activities: { JlIdwCcecQD4xhyF: "Fuite" }
+  uQftO9iGk7UhffuV:
+    name: "Héritage askari"
+    description: |
+      Vos quêtes de la Connaissance askari vous ont changée : vous lisez l'askarien et vous avez la résistance aux dégâts de force.
+    effects: { oLQdezodkRcwQhIg: "Héritage askari" }
+  EX6kCDZTcQ2tJSJv:
+    name: "Couverture"
+    description: |
+      Vous avez l'avantage aux tests de Charisme (Tromperie) pour vous faire passer pour une apprentie ou une érudite. Une fois par repos long, vous pouvez lancer *Déguisement* et *Antidétection* sans dépenser d'emplacements de sort.
+    activities: { U9zRl05XA6QbSSzk: "Déguisement", d4m8QqSJQqgQT0vp: "Antidétection" }
+  vmQGPDkuSXheND4v:
+    name: "Chevalier de Melian"
+    description: |
+      Vous avez renié Vel-Shar pour Melian : les clercs et les Moissonneurs de Vel-Shar ont le désavantage aux jets de sauvegarde contre vos sorts.
+  6OVYWfstBMqDjU05:
+    name: "Souvenirs sombres"
+    description: |
+      Vous avez l'avantage aux jets de sauvegarde pour éviter ou mettre fin à l'état effrayé. La première fois que vous assistez à un sacrifice rituel, vous devez réussir un jet de sauvegarde de Sagesse DD 15 ou être effrayé pendant 1 round.
+  aTaSYjASCgRCHnwN:
+    name: "Réseau d'informateurs"
+    description: |
+      Une fois par session, vous apprenez un secret sur une personne ou une organisation grâce à votre réseau d'informateurs. Le MJ décide.
+  QYQqzqirVyCNlJFb:
+    name: "Marionnettiste"
+    description: |
+      Vous avez l'avantage aux tests de Charisme (Persuasion et Tromperie) avec les foules. Une fois par repos long, vous pouvez lancer *Suggestion* sans dépenser d'emplacement de sort.
+    activities: { HFfh9xMIXDpzVzvg: "Suggestion" }
+  kQADOuEg8Pwdvyjo:
+    name: "Inventeur"
+    description: |
+      Vous avez l'expertise avec les outils d'artisan. Une fois par repos long, vous pouvez lancer *Fabrication* sans dépenser d'emplacement de sort.
+    activities: { jvv3vTE3SQGqActv: "Fabrication" }
+  Tuljpl3xTnphGNiv:
+    name: "Collection secrète"
+    description: |
+      Vous cachez une collection d'objets rares dans la Forêt d'Ebor : une accroche pour le MJ.
+  OkwWpo5ibnZZaRQn:
+    name: "Démon soumis"
+    description: |
+      Une fois par repos long, vous libérez l'énergie du démon que vous avez soumis : les alliés à 9 mètres ou moins gagnent des points de vie temporaires égaux à votre niveau et l'avantage à leur prochain jet d'attaque.
+    activities: { gzVLnZzlxt7BH4XC: "Énergie du démon" }
+  clNcIVi9TDBTi6Rc:
+    name: "Ballades énigmatiques"
+    description: |
+      Vos chansons révèlent des vérités cachées. Une fois par repos long, vous pouvez lancer *Mythes et légendes* sans dépenser d'emplacement de sort.
+    activities: { LVgqsxmfBziN2S7z: "Mythes et légendes" }

@@ -358,3 +358,202 @@ documents:
     name: Prophecy of the Five
     description: |
       You foresaw the Arrival of the Five on Aumyr and the beginning of a new Age. Your prophecies, kept by the Tradition, can guide entire campaigns: the DM decides.
+  WVz0JDQtjAxhVEiA:
+    name: "Voice of the Great Mother"
+    description: |
+      You speak with the spirits of creation. You can cast *Speak with Animals* and *Speak with Plants* at will, without expending a spell slot. Once per Long Rest you can cast *Commune with Nature* without expending a spell slot.
+    activities: { d4Gt37p60ZD5eubG: "Speak with Animals", MZg1ynqVMwkfwYbo: "Speak with Plants", 6TlydSDQofkFeG4n: "Commune with Nature" }
+  daLGHpsaGQ8YvGka:
+    name: "Keeper of the Halls of Memory"
+    description: |
+      You discovered the Halls of Memory, the Askari archive of Meentum. You can read Askarian. Once per Long Rest you can cast *Legend Lore* without expending a spell slot and without components, only on Askari places and objects.
+    activities: { rlSRcBZHLL1JY62d: "Legend Lore" }
+    effects: { AjcsIgm6z21SyGIj: "Keeper of the Halls of Memory" }
+  dXTI0JIwbe8Eln0A:
+    name: "First Warrior"
+    description: |
+      General of the Army and First Warrior of Khoralis: allies within 30 feet who can see you have Advantage on saving throws to avoid or end the Frightened condition.
+  dXGZ8FQ60sdnu1UE:
+    name: "Escort of the Matriarch"
+    description: |
+      As a Reaction when an ally within 5 feet of you is hit, you reduce the damage by 1d10 + your level. Against Fiends your attacks deal an extra 1d8 Radiant damage, once per turn.
+    activities: { ze8Dl0AausV2jevm: "Escort" }
+  Yim3LQ8nFOmlClPp:
+    name: "King of the Pits"
+    description: |
+      You have Advantage on Charisma (Intimidation) checks. When you reduce a creature to 0 Hit Points, you gain Temporary Hit Points equal to 1d10 + your Constitution modifier.
+  a6DRf3ZS0MX3k7DL:
+    name: "Commander of the Black Shields"
+    description: |
+      You command the militia of Pendor. In the city, as an action, you can call 2d4 Black Shield warriors, who arrive within 1 minute.
+    activities: { djxNkTTs9qfz1s3M: "Call the Black Shields" }
+  iv1ALJz6P9ZaXPTq:
+    name: "Woman of a Thousand Faces"
+    description: |
+      You can cast *Disguise Self* at will, without expending a spell slot. You have Advantage on Charisma (Deception) checks to maintain a false identity.
+    activities: { MlpZnH8X4McwyRyE: "Disguise Self" }
+  NfXYlJQWSSGOnjh7:
+    name: "Silent Strike"
+    description: |
+      Once per turn, when you hit a creature that hasn't seen you, the blow doesn't reveal your position and you deal an extra 2d6 damage (in addition to Sneak Attack).
+  hU5vWO0kRZc5ClO0:
+    name: "Ancestral Fortune"
+    description: |
+      Once per adventure you can fund an expedition or obtain an expensive nonmagical item, a passage, or an audience. The DM decides.
+  2YjWfqgSzRIERfs7:
+    name: "Antiquarian"
+    description: |
+      An expert on the Natives and the ancient Askari: you can read Askarian and you have Expertise in History. As an action you can recognize the age and origin of an artifact.
+    effects: { 1mIKVJVV8EfQ8G7A: "Antiquarian" }
+  raAPwBGVWTW4ZvCw:
+    name: "Seeking Maps"
+    description: |
+      On a map you drew you can cast *Locate Object* or *Locate Creature* without expending a spell slot, once per Long Rest each; the range is the area shown on the map.
+    activities: { QKOl3m3Hg8x7vscM: "Locate Object", YdhsIBtKmFjzFJ5C: "Locate Creature" }
+  uctQbeRpMnznGCLe:
+    name: "Viriana Workshop"
+    description: |
+      You have Expertise with cartographer's tools, and your maps are worth twice the normal price.
+    effects: { 3K9sSdByoS1sWzAy: "Viriana Workshop" }
+  BM1Qv9710wQrWP9f:
+    name: "Planewalker"
+    description: |
+      You live between the Planes. Once per Long Rest you can cast *Plane Shift* on yourself without expending a spell slot.
+    activities: { LkWOhHLa1j5PhFaJ: "Plane Shift" }
+  ULzUAFN88Qrvbvrl:
+    name: "Survivor"
+    description: |
+      You have Advantage on saving throws against traps. Once per Long Rest, if you drop to 0 Hit Points, you drop to 1 Hit Point instead.
+    activities: { GHcX85o0suHeFlV7: "Still Standing" }
+  HqJpoNqZPPvtdXuS:
+    name: "Ice Sentinel"
+    description: |
+      You have Resistance to Cold damage. Ice and snow aren't Difficult Terrain for you and your group.
+    effects: { euo9giI145qSMrMk: "Ice Sentinel" }
+  KuqpST1psvfDschq:
+    name: "Guide of the Peaks"
+    description: |
+      You and up to eight companions don't get lost and travel at a normal pace in the mountains. You have Advantage on Wisdom (Survival) checks in snowy environments.
+  lD6Bn5MmZriaXLV3:
+    name: "Legendary Escapee"
+    description: |
+      You have Advantage on checks to escape the Grappled and Restrained conditions and shackles and chains. Once per Long Rest you can cast *Knock* without expending a spell slot.
+    activities: { B5ZdLADPN5Gon9Rj: "Knock" }
+  gH1Qpj9tKg3kxYwN:
+    name: "Friend of Dragons"
+    description: |
+      A red dragon wyrmling follows you everywhere, fights with you, and can carry you in flight.
+  qnLbMZu7HizoLg10:
+    name: "Incredible Tales"
+    description: |
+      Once per Long Rest you tell of a feat (true or not) about a place: those who listen have Advantage on their next check related to that place.
+    activities: { kgcML1xSk3VXA8pm: "Tale" }
+  vLdd0SjX9EPnt6Lg:
+    name: "The Black Unicorn Inn"
+    description: |
+      In Nayalis you always know a rumor, a contact, or a job: your inn draws adventurers from all over Aumyr. The DM decides.
+  2m3cvDMVt9ehgWxT:
+    name: "Treasure Hunter"
+    description: |
+      You have Advantage on checks to find hidden treasure and magic items. You know coasts and islands beyond the nautical charts of the Sea of Night.
+  WY9nYQjBR5rKzqqr:
+    name: "Blood of the Krall"
+    description: |
+      A divine blessing runs in the blood of the Krall. Once per Long Rest, when you fail a saving throw, you can succeed instead.
+    activities: { RlYSyCufWz8ei0Hw: "Blessing of the Krall" }
+  7z2OY9dEYHLvqq5M:
+    name: "War Strategist"
+    description: |
+      You and allies within 30 feet add your Intelligence modifier to initiative rolls. You have Expertise on checks to plan and conduct a siege.
+    effects: { HWMKZf0XTwNsEe1b: "War Strategist" }
+  9xA6L9xirepFOlKK:
+    name: "Ancient Curse"
+    description: |
+      You look like a confused old vagrant: anyone observing you with divination magic sees only a harmless old man. You have Advantage on saving throws against spells and other magical effects.
+  leXFigcTlygUu9wJ:
+    name: "Master of Highspire"
+    description: |
+      Copying spells into your spellbook takes you half the time and gold. Once per Long Rest, as a Bonus Action, you regain one spell slot of level 5 or lower.
+    activities: { fOQz5RVXUHQ76wKv: "Lesson" }
+  BjTCjlTf4Ei5GTcI:
+    name: "Grand Master of Faux Edge"
+    description: |
+      Your Unarmed Strikes count as magical. When you hit with an Unarmed Strike a creature you have already hit this turn, you deal an extra 1d10 damage.
+  uDB75x1Y3wg3XHyV:
+    name: "Contemplative Wanderer"
+    description: |
+      You have Advantage on Wisdom saving throws. You can go without food or water for a week with no ill effects.
+  W558NHrhD3F34BHo:
+    name: "Vow of Silence"
+    description: |
+      You never speak. You can communicate telepathically with any creature within 60 feet that knows a language.
+    effects: { XAxuHZccND22r7pM: "Vow of Silence" }
+  jhDSA1QZud9NDZRH:
+    name: "Probing Mind"
+    description: |
+      You can cast *Detect Thoughts* at will, without expending a spell slot.
+    activities: { C3UPHvTFvnuqWNMe: "Detect Thoughts" }
+  HpNs7jmlchNYSarL:
+    name: "Heir of the Baelyns"
+    description: |
+      You have a royal bearing: Advantage on Charisma (Persuasion) checks with nobles. Those who recognize you treat you as a queen, or betray you.
+  0XRtBNsCJGwdD6JY:
+    name: "Family Greatsword"
+    description: |
+      When you hit with a two-handed weapon, once per turn you can reroll one of the damage dice and use the new roll.
+  76yB6cEk6rpy9Njj:
+    name: "Vampire's Pupil"
+    description: |
+      Years at a vampire's court have marked you: you have Resistance to Necrotic damage, and *Animate Dead* is always prepared for you.
+    effects: { oSw2LWc0KjdSWdUc: "Vampire's Pupil" }
+  mCkabQ1F9tYV3BdF:
+    name: "Escape from the Tomb"
+    description: |
+      Once per Long Rest, as a Reaction when you are Grappled or Restrained, you break free and teleport up to 30 feet to an unoccupied space you can see.
+    activities: { JlIdwCcecQD4xhyF: "Escape" }
+  uQftO9iGk7UhffuV:
+    name: "Askari Legacy"
+    description: |
+      Your quests for Askari Knowledge changed you: you can read Askarian and you have Resistance to Force damage.
+    effects: { oLQdezodkRcwQhIg: "Askari Legacy" }
+  EX6kCDZTcQ2tJSJv:
+    name: "Cover"
+    description: |
+      You have Advantage on Charisma (Deception) checks to pass yourself off as an apprentice or scholar. Once per Long Rest you can cast *Disguise Self* and *Nondetection* without expending spell slots.
+    activities: { U9zRl05XA6QbSSzk: "Disguise Self", d4m8QqSJQqgQT0vp: "Nondetection" }
+  vmQGPDkuSXheND4v:
+    name: "Knight of Melian"
+    description: |
+      You renounced Vel-Shar for Melian: clerics and Reapers of Vel-Shar have Disadvantage on saving throws against your spells.
+  6OVYWfstBMqDjU05:
+    name: "Dark Memories"
+    description: |
+      You have Advantage on saving throws to avoid or end the Frightened condition. The first time you witness a ritual sacrifice, you must succeed on a DC 15 Wisdom saving throw or be Frightened for 1 round.
+  aTaSYjASCgRCHnwN:
+    name: "Network of Informants"
+    description: |
+      Once per session you learn a secret about a person or an organization through your network of informants. The DM decides.
+  QYQqzqirVyCNlJFb:
+    name: "Puppeteer"
+    description: |
+      You have Advantage on Charisma (Persuasion and Deception) checks with crowds. Once per Long Rest you can cast *Suggestion* without expending a spell slot.
+    activities: { HFfh9xMIXDpzVzvg: "Suggestion" }
+  kQADOuEg8Pwdvyjo:
+    name: "Inventor"
+    description: |
+      You have Expertise with artisan's tools. Once per Long Rest you can cast *Fabricate* without expending a spell slot.
+    activities: { jvv3vTE3SQGqActv: "Fabricate" }
+  Tuljpl3xTnphGNiv:
+    name: "Secret Collection"
+    description: |
+      You hide a collection of rare items in the Forest of Ebor: a hook for the DM.
+  OkwWpo5ibnZZaRQn:
+    name: "Subjugated Demon"
+    description: |
+      Once per Long Rest you release the energy of the demon you subjugated: allies within 30 feet gain Temporary Hit Points equal to your level and Advantage on their next attack roll.
+    activities: { gzVLnZzlxt7BH4XC: "Demon's Energy" }
+  clNcIVi9TDBTi6Rc:
+    name: "Enigmatic Ballads"
+    description: |
+      Your songs reveal hidden truths. Once per Long Rest you can cast *Legend Lore* without expending a spell slot.
+    activities: { LVgqsxmfBziN2S7z: "Legend Lore" }

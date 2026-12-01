@@ -1,0 +1,129 @@
+{
+  "name": "Antiquario",
+  "type": "feat",
+  "img": "icons/sundries/books/book-open-turquoise.webp",
+  "folder": "yuOIqC9TK8z0Gcv2",
+  "system": {
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Aumyr",
+      "page": "",
+      "license": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identifier": "antiquario",
+    "description": {
+      "value": "<p>Esperto dei Nativi e degli antichi Askari: leggi l'Askarian e hai maestria in Storia. Con un'azione riconosci età e provenienza di un manufatto.</p>",
+      "chat": ""
+    },
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false
+    },
+    "properties": [],
+    "requirements": ""
+  },
+  "effects": [
+    {
+      "_id": "1mIKVJVV8EfQ8G7A",
+      "name": "Antiquario",
+      "img": "icons/sundries/books/book-open-turquoise.webp",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.languages.value",
+            "value": "askari",
+            "type": "add",
+            "phase": "initial",
+            "_id": "qKKPDu9njFyo1lGF",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.skills.his.value",
+            "value": "2",
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "xzns1G1qCnJmwYLb",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796144523257,
+        "modifiedTime": 1796144523257,
+        "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!2YjWfqgSzRIERfs7.1mIKVJVV8EfQ8G7A"
+    }
+  ],
+  "_id": "2YjWfqgSzRIERfs7",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "lGsD2c8lZAS7O1Pr": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796144523257,
+    "modifiedTime": 1796144523264,
+    "lastModifiedBy": "lGsD2c8lZAS7O1Pr",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!2YjWfqgSzRIERfs7"
+}
