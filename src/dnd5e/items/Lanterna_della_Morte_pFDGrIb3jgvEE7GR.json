@@ -249,7 +249,7 @@
     {
       "_id": "lanternaLuceVerd",
       "name": "Luce verde",
-      "img": "icons/magic/light/hand-sparks-glow-green.webp",
+      "img": "icons/magic/light/orb-beams-green.webp",
       "transfer": false,
       "disabled": false,
       "duration": {

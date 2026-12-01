@@ -299,7 +299,7 @@
     {
       "_id": "luceEternaRossa0",
       "name": "Luce rossa",
-      "img": "icons/magic/light/orb-shadow-red.webp",
+      "img": "icons/magic/light/beam-rays-red.webp",
       "transfer": false,
       "disabled": false,
       "duration": {
