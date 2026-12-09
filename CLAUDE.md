@@ -5,6 +5,7 @@ indipendente dal sistema di gioco (oggetti e PNG solo per dnd5e).
 
 I contenuti **non si scrivono in Foundry**: i diari si generano dal Markdown del sito
 `../aumyr-rpg-setting/docs` (repo `bertolinimarco/aumyr-rpg-setting`, VuePress, IT in radice, `en/`, `fr/`).
+Nello stesso repo, in `../aumyr-rpg-setting/atlas`, c'è l'atlante interattivo (atlas.aumyr.world): coordinate dei luoghi in `atlas/src/places.yml` (mappa 4800×3200, la stessa del mondo IT).
 
 ## Comandi
 
