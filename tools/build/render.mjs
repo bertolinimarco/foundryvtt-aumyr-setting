@@ -142,7 +142,8 @@ export function createRenderer(hooks) {
   return {
     /** @param {{self?:string, selfName?:string}} [env]  the page or document being rendered (never linked to itself) */
     render(markdown, env = {}) {
-      let html = md.render(markdown, { ...env });
+      // <AtlasMap … /> map widgets of the site: Foundry has its own maps
+      let html = md.render(markdown.replace(/^<AtlasMap\b[^>]*\/>[ \t]*$/gm, ""), { ...env });
       // Inline HTML images written by hand in the Markdown
       html = html.replace(/(<img\b[^>]*\bsrc=")([^"]+)(")/g, (_, a, src, b) => a + hooks.image(src) + b);
       return html;
