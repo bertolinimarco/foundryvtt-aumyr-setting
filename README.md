@@ -42,7 +42,9 @@ Marco Bertolini (Discord: devberto). Font Asul by Mariela Monsalve (SIL Open Fon
 
 ## Licenza / License
 
-MIT License
+Testi e mappe dell'ambientazione / Setting texts and maps: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), Marco Bertolini ([aumyr.world](https://www.aumyr.world)).
+
+Codice del modulo / Module code: MIT License
 
 Copyright (c) 2024 Bertolini Marco
 
