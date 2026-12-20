@@ -60,4 +60,6 @@ export async function writeDist() {
   await fs.mkdir(C.OUT_DIST, { recursive: true });
   await fs.writeFile(path.join(C.OUT_DIST, "module.json"), `${JSON.stringify(await buildManifest(), null, 2)}\n`);
   for ( const dir of LINKED ) await fs.symlink(path.join("..", dir), path.join(C.OUT_DIST, dir));
+  // The licenses travel with the module: the SRD's CC BY 4.0 asks for its attribution in the work itself
+  await fs.copyFile(path.join(C.ROOT, "LICENSE.md"), path.join(C.OUT_DIST, "LICENSE.md"));
 }

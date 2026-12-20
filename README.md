@@ -44,24 +44,8 @@ Marco Bertolini (Discord: devberto). Font Asul by Mariela Monsalve (SIL Open Fon
 
 Testi e mappe dell'ambientazione / Setting texts and maps: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), Marco Bertolini ([aumyr.world](https://www.aumyr.world)).
 
-Codice del modulo / Module code: MIT License
+Oggetti e PNG per la quinta edizione / Fifth edition items and NPCs (5E compatible):
 
-Copyright (c) 2024 Bertolini Marco
+> This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Codice del modulo / Module code: MIT License. Testo completo e crediti / Full text and credits: [LICENSE.md](LICENSE.md).
